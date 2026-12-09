@@ -59,7 +59,7 @@ export function createGame({canvas}){
   }
   async function start(){
     if(running)return;
-    const indexUrl=new URL("../assets/metadata/index.json",import.meta.url).href;
+    const indexUrl=new URL("../../assets/metadata/index.json",import.meta.url).href;
     data=await assets.loadAnimationAtlas(indexUrl);registry=new AtlasRegistry(data);renderer=new SpriteRenderer(ctx);
     playerAnim=new AnimationController(registry.animation("player","idle"));
     finnAnim=new AnimationController(registry.animation("npc_angler_finn","idle"));
