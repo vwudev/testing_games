@@ -1,0 +1,46 @@
+{
+  "version": "P12.1",
+  "category": "environment",
+  "animations": {
+    "berry_bush_idle": {
+      "src": "../environment/sheets/berry_bush_idle_24f.webp",
+      "frameCount": 24,
+      "columns": 6,
+      "rows": 4,
+      "fps": 30,
+      "loop": true,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 0.8
+    },
+    "berry_bush_harvest": {
+      "src": "../environment/sheets/berry_bush_harvest_30f.webp",
+      "frameCount": 30,
+      "columns": 6,
+      "rows": 5,
+      "fps": 30,
+      "loop": false,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 1.0
+    },
+    "amber_coral_idle": {
+      "src": "../environment/sheets/amber_coral_idle_24f.webp",
+      "frameCount": 24,
+      "columns": 6,
+      "rows": 4,
+      "fps": 30,
+      "loop": true,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 0.8
+    },
+    "green_reed_wind": {
+      "src": "../environment/sheets/green_reed_wind_30f.webp",
+      "frameCount": 30,
+      "columns": 6,
+      "rows": 5,
+      "fps": 30,
+      "loop": true,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 1.0
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "version": "P12.1",
+  "category": "characters/npc/angler_finn",
+  "animations": {
+    "idle": {
+      "src": "../characters/npc/angler_finn/sheets/finn_01_idle_24f.webp",
+      "frameCount": 24,
+      "columns": 6,
+      "rows": 4,
+      "fps": 30,
+      "loop": true,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 0.8
+    },
+    "prepare_fishing_rod": {
+      "src": "../characters/npc/angler_finn/sheets/finn_02_prepare_rod_24f.webp",
+      "frameCount": 24,
+      "columns": 6,
+      "rows": 4,
+      "fps": 30,
+      "loop": false,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 0.8
+    },
+    "cast_fishing_line": {
+      "src": "../characters/npc/angler_finn/sheets/finn_03_cast_line_30f.webp",
+      "frameCount": 30,
+      "columns": 6,
+      "rows": 5,
+      "fps": 30,
+      "loop": false,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 1.0
+    },
+    "fishing_wait": {
+      "src": "../characters/npc/angler_finn/sheets/finn_04_fishing_wait_30f.webp",
+      "frameCount": 30,
+      "columns": 6,
+      "rows": 5,
+      "fps": 30,
+      "loop": true,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 1.0
+    },
+    "detect_fish": {
+      "src": "../characters/npc/angler_finn/sheets/finn_05_detect_fish_24f.webp",
+      "frameCount": 24,
+      "columns": 6,
+      "rows": 4,
+      "fps": 30,
+      "loop": false,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 0.8
+    },
+    "pull_fishing_rod": {
+      "src": "../characters/npc/angler_finn/sheets/finn_06_pull_rod_30f.webp",
+      "frameCount": 30,
+      "columns": 6,
+      "rows": 5,
+      "fps": 30,
+      "loop": false,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 1.0
+    },
+    "return_to_idle": {
+      "src": "../characters/npc/angler_finn/sheets/finn_07_return_to_idle_24f.webp",
+      "frameCount": 24,
+      "columns": 6,
+      "rows": 4,
+      "fps": 30,
+      "loop": false,
+      "readOrder": "left-to-right,top-to-bottom",
+      "durationSeconds": 0.8
+    }
+  }
+}
