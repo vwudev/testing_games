@@ -8,7 +8,8 @@ export function createGame({canvas}){
   const assets=new AssetManager(); let running=false, raf=0, last=0, data, registry, renderer;
   const keys=new Set(), state={x:0,z:0,walk:false,dir:0,mode:"idle",time:0};
   const keydown=e=>{if(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"," "].includes(e.key))e.preventDefault();keys.add(e.key.toLowerCase());};
-  const keyup=e=>keys.delete(e.key.toLowerCase());\n  const bindTouch=()=>document.querySelectorAll("#mobile-controls [data-key]").forEach(btn=>{const k=btn.dataset.key;const down=e=>{e.preventDefault();keys.add(k);};const up=e=>{e.preventDefault();keys.delete(k);};btn.addEventListener("pointerdown",down);btn.addEventListener("pointerup",up);btn.addEventListener("pointercancel",up);btn.addEventListener("pointerleave",up);});
+  const keyup=e=>keys.delete(e.key.toLowerCase());
+  const bindTouch=()=>document.querySelectorAll("#mobile-controls [data-key]").forEach(btn=>{const k=btn.dataset.key;const down=e=>{e.preventDefault();keys.add(k);};const up=e=>{e.preventDefault();keys.delete(k);};btn.addEventListener("pointerdown",down);btn.addEventListener("pointerup",up);btn.addEventListener("pointercancel",up);btn.addEventListener("pointerleave",up);});
   const resize=()=>{const dpr=Math.min(devicePixelRatio||1,2),w=canvas.clientWidth,h=canvas.clientHeight;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);};
   let playerAnim, finnAnim, fishAnim, vfxAnim;
   function drawGround(w,h){
@@ -35,7 +36,8 @@ export function createGame({canvas}){
     const finn=world(-2,1);
     renderer.drawClip(finnAnim.clip,finnAnim.frame,finn.x,finn.y-66,0.62);
     renderer.drawClip(fishAnim.clip,fishAnim.frame,cx+210,cy+145,0.42);
-    const pf=state.walk?(playerAnim.clip===registry.animation("player","run_8dir")?((state.dir*4)+(playerAnim.frame%4)):((state.dir*3)+(playerAnim.frame%3))):playerAnim.frame;\n    renderer.drawClip(playerAnim.clip,pf,p.x,p.y-126,0.72,state.dir===2||state.dir===3);
+    const pf=state.walk?(playerAnim.clip===registry.animation("player","run_8dir")?((state.dir*4)+(playerAnim.frame%4)):((state.dir*3)+(playerAnim.frame%3))):playerAnim.frame;
+    renderer.drawClip(playerAnim.clip,pf,p.x,p.y-126,0.72,state.dir===2||state.dir===3);
     if(vfxAnim.clip&&vfxAnim.elapsed< vfxAnim.clip.frameCount/vfxAnim.clip.fps)
       renderer.drawClip(vfxAnim.clip,vfxAnim.frame,p.x,p.y-80,.48);
     // top HUD
