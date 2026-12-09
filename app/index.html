@@ -1,8 +1,44 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#14251f"><title>Pixel World — Rebuild</title><link rel="stylesheet" href="./styles.css"></head>
-<body><main id="game-shell"><canvas id="world-canvas" aria-label="Pixel World game"></canvas>
-<div id="loading-status">Đang tải nhân vật và atlas…</div>
-<div id="mobile-controls" aria-label="Điều khiển di chuyển">
-<button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div>
-</div><div id="game-label">PIXEL WORLD <span>P12.1 REBUILD</span></div></main>
-<script type="module" src="../src/main.js"></script></body></html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#14251f">
+  <title>Pixel World — Rebuild</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world-canvas" aria-label="Pixel World game"></canvas>
+    <div id="loading-status">Đang tải nhân vật và atlas…</div>
+
+    <!-- Màn hình đặt tên trước khi vào game -->
+    <section id="name-modal" class="modal hidden" aria-label="Đặt tên nhân vật">
+      <form id="name-form" class="modal-card">
+        <h2>ĐẶT TÊN NHÂN VẬT</h2>
+        <p>Nhập tên để lưu vào trình duyệt (`localStorage`)</p>
+        <input id="player-name-input" type="text" maxlength="16" placeholder="Ví dụ: VWU.DEV" autocomplete="off" required />
+        <button type="submit">Bắt đầu phiêu lưu</button>
+      </form>
+    </section>
+
+    <!-- D-pad + nút hành động -->
+    <div id="mobile-controls" aria-label="Điều khiển di chuyển">
+      <button type="button" data-key="w">▲</button>
+      <div>
+        <button type="button" data-key="a">◀</button>
+        <button type="button" data-key="s">▼</button>
+        <button type="button" data-key="d">▶</button>
+      </div>
+    </div>
+
+    <div id="action-controls" aria-label="Điều khiển hành động">
+      <button type="button" data-key="shift">RUN</button>
+      <button type="button" data-action="sparkle">★</button>
+    </div>
+
+    <div id="game-label">PIXEL WORLD <span>P12.1 REBUILD</span></div>
+  </main>
+  <script type="module" src="../src/main.js"></script>
+</body>
+</html>
