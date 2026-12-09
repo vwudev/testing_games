@@ -23,5 +23,5 @@ for atlas_id,rel in index['atlases'].items():
                 errors.append(f'Frame count exceeds grid: {atlas_id}/{name}')
         count+=1
 if errors:
-    print('\\n'.join(errors)); raise SystemExit(1)
+    print('\n'.join(errors)); raise SystemExit(1)
 print(f'OK: {count} animation clips and all atlas image paths validated.')
