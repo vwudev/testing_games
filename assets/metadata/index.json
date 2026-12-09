@@ -1,0 +1,12 @@
+{
+  "version": "P12.1",
+  "visualStandard": "PIXEL WORLD P12 \u2014 MASTER VISUAL STANDARD",
+  "atlases": {
+    "player": "../atlases/player_atlas.json",
+    "npc_angler_finn": "../atlases/npc_angler_finn_atlas.json",
+    "creatures_fish": "../atlases/creatures_atlas.json",
+    "environment": "../atlases/environment_atlas.json",
+    "vfx": "../atlases/vfx_atlas.json",
+    "static": "../atlases/static_atlas.json"
+  }
+}
