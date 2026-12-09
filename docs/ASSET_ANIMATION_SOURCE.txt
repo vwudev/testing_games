@@ -1,0 +1,436 @@
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Berry Bush (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "idle",
+      "description": "Gentle leaf rustle and subtle branch sway",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "name": "harvest",
+      "description": "Progressive disappearance of red berries while maintaining subtle foliage motion",
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 1.00,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 5,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  {
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Amber Coral Plant (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "idle",
+      "description": "Gentle branch sway and subtle organic movement with stationary roots",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Green Reed Cluster (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "wind_sway",
+      "description": "Wind simulation with tall narrow leaves bending gradually left and right before returning naturally, roots and ground anchor stationary",
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 1.00,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 5,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+
+
+}
+
+
+}{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Amber Small Fish (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "swim_cycle",
+      "description": "Complete swimming cycle with natural body flex, tail oscillation, and fin movement",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Blue Fish (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "swim_cycle",
+      "description": "Smooth swimming cycle with natural body flex, tail oscillation, and fin movement",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Golden Fish (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "swim_cycle",
+      "description": "Complete natural swimming cycle with subtle body movement and tail oscillation",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Orange Koi Fish (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "swim_cycle",
+      "description": "Natural koi swimming cycle with smooth tail and flowing fin movement",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Silver-Blue Fish (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "swim_cycle",
+      "description": "Smooth swimming cycle with natural body flex and detailed fin movement",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Fish Shadow Silhouette (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "slow_swim_cycle",
+      "description": "Slow swimming cycle with subtle tail movement and body displacement using a dark translucent silhouette",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Monster Fish Shadow Silhouette (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "heavy_swim_cycle",
+      "description": "30-frame heavy swimming cycle with slow tail movement and subtle body displacement",
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 1.00,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 5,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "NPC_003 Angler Finn (2.5D Isometric)",
+  "animations": [
+    {
+      "sheet_index": 1,
+      "name": "idle",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 2,
+      "name": "prepare_fishing_rod",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 3,
+      "name": "cast_fishing_line",
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 1.00,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 5,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 4,
+      "name": "fishing_wait",
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 1.00,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 5,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 5,
+      "name": "detect_fish",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 6,
+      "name": "pull_fishing_rod",
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 1.00,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 5,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 7,
+      "name": "return_to_idle",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Player Character (2.5D Isometric)",
+  "animations": [
+    {
+      "sheet_index": 1,
+      "name": "idle",
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 1.00,
+      "loop": true,
+      "layout": {
+        "columns": 6,
+        "rows": 5,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 2,
+      "name": "walk_8dir",
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.80,
+      "loop": true,
+      "directions": ["S", "SW", "W", "NW", "N", "NE", "E", "SE"],
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    },
+    {
+      "sheet_index": 3,
+      "name": "run_8dir",
+      "frame_count": 32,
+      "fps": 60,
+      "duration_seconds": 0.533,
+      "loop": true,
+      "directions": ["S", "SW", "W", "NW", "N", "NE", "E", "SE"],
+      "layout": {
+        "columns": 8,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Player Character — Axe Chopping (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "axe_chop",
+      "frame_count": 36,
+      "fps": 30,
+      "duration_seconds": 1.20,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 6,
+        "read_order": "left-to-right, top-to-bottom"
+      },
+      "phases": [
+        { "phase": "prepare", "frames": "1-6", "count": 6 },
+        { "phase": "raise_axe", "frames": "7-14", "count": 8 },
+        { "phase": "swing", "frames": "15-22", "count": 8 },
+        { "phase": "impact", "frames": "23-26", "count": 4 },
+        { "phase": "recovery", "frames": "27-36", "count": 10 }
+      ]
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Player Character — Pickaxe Mining (2.5D Isometric)",
+  "animations": [
+    {
+      "name": "pickaxe_mine",
+      "frame_count": 36,
+      "fps": 30,
+      "duration_seconds": 1.20,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 6,
+        "read_order": "left-to-right, top-to-bottom"
+      },
+      "phases": [
+        { "phase": "prepare", "frames": "1-6", "count": 6 },
+        { "phase": "raise_pickaxe", "frames": "7-14", "count": 8 },
+        { "phase": "swing", "frames": "15-22", "count": 8 },
+        { "phase": "impact", "frames": "23-26", "count": 4 },
+        { "phase": "recovery", "frames": "27-36", "count": 10 }
+      ]
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Sparkle VFX (2.5D Pixel Art)",
+  "animations": [
+    {
+      "name": "sparkle_burst",
+      "frame_count": 24,
+      "fps": 60,
+      "duration_seconds": 0.40,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 4,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+{
+  "standard": "PIXEL WORLD P12 — MASTER VISUAL STANDARD",
+  "asset": "Impact VFX (2.5D Pixel Art)",
+  "animations": [
+    {
+      "name": "impact_burst",
+      "frame_count": 18,
+      "fps": 60,
+      "duration_seconds": 0.30,
+      "loop": false,
+      "layout": {
+        "columns": 6,
+        "rows": 3,
+        "read_order": "left-to-right, top-to-bottom"
+      }
+    }
+  ]
+}
+
