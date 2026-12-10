@@ -305,13 +305,10 @@ function drawFarmPlot(fp){
   }
 }
 
-// Player animation selector. Sheets: assets/sheets/player_*.webp (see assets/atlas.js, built by tools/build_player_sheets.py).
-//   idle   : player_idle_down / player_idle_up (looping); sideways idle = frame 0 of player_walk_side
-//   walk   : player_walk_down / player_walk_up / player_walk_side
-//   sprint : player_carry_walk_down (down) / player_gather_up (up) / player_walk_side played faster (sideways)
-//   action : player_chop (tree) / player_mine (rock, crystal) / player_gathering (bush, other)
-//   talk   : player_greeting      fishing: player_fish_rod (cast) + player_idle_staff (wait/fight), see js/fishing.js
-// o.flip = "character should look LEFT"; sprites.js mirrors sheets tagged faces:'left' accordingly.
+// Player movement animation: V3.1 measured sheet 04 is an 8x8 grid.
+// Each row is one direction (down, down_left, left, up_left, up,
+// up_right, right, down_right); each row contains eight frames.
+// The sheet is drawn at 0.25 scale and uses the measured per-frame foot pivots.
 const ONCE_FPS_MIN=10,ONCE_FPS_MAX=24,SPRINT_ANIM_RATE=1.5;
 const ACTION_ANIM={tree:'player_chop',rock:'player_mine',crystal:'player_mine'};
 const PLAYER_ANIM={idleDown:'player_idle_down',idleUp:'player_idle_up',walkDown:'player_walk_down',walkUp:'player_walk_up',walkSide:'player_walk_side',
@@ -337,12 +334,15 @@ function playerAnim(){
     }else{
       o.flip=isLeft;
     }
-  }else if(player.walk>0){
-    id='player_walk_'+(player.dir8||'down');
-    o.vert=true;o.scale=0.25;
   }else{
-    id='player_walk_'+(player.dir8||'down');
-    o.idle=true;o.scale=0.25;
+    // V3.1 measured sheet 04: eight rows, one direction per row,
+    // eight frames per row. dir8 values are assigned by the movement
+    // vector map below and match the atlas IDs exactly.
+    const validDirs=['down','down_left','left','up_left','up','up_right','right','down_right'];
+    const dir=validDirs.includes(player.dir8)?player.dir8:'down';
+    id='player_walk_'+dir;
+    o.idle=player.walk<=0;
+    o.scale=0.25;
   }
   o.id=id;
   return o;
@@ -352,7 +352,7 @@ function drawPlayer(){
   const p=screenPos(player.x,player.y),pa=playerAnim(),id=pa.id;
   SP.shadow(ctx,p.x,p.y,15);
   if(id!==player.animId){player.animId=id;player.animT0=elapsed;}
-  const t=pa.idle?0:(pa.once?pa.t:pa.vert?(player.wphase||0):elapsed-player.animT0);
+  const t=pa.idle?0:(pa.once?pa.t:(player.wphase||0));
   if(!SP.anim(ctx,id,t,p.x,p.y,{flip:pa.flip,fps:pa.fps,scale:pa.scale})){
     const sh=SHIRTS[game.profile.shirt]||SHIRTS[0];
     character(player.x,player.y,player.face,player.walk>0,sh.main,sh.dark);

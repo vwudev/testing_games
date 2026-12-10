@@ -34,14 +34,19 @@ function load(id,entry){
         e=Object.assign({},entry,{fw,fh,n,cols,scale:fh/targetH,ax:fw/2,ay:entry.footY!=null?entry.footY:fh}); // footY = sole row inside the cell (default: bottom edge)
         delete e.autoGrid;delete e.targetH;delete e.deMatte;
       }
-      const w=e.fw?e.fw*e.cols:e.w;
-      const h=e.fh?e.fh*(e.row0||0)+e.fh*Math.ceil(e.n/e.cols):e.h;
+      // Animation entries reference a region INSIDE a complete source sheet.
+      // Validate that the required frame rectangle fits; do not require the
+      // source image to equal the dimensions of one animation row. In
+      // particular, row0 selects one of several rows in the same sheet.
+      const isAnim=Number.isInteger(e.fw)&&Number.isInteger(e.fh)&&Number.isInteger(e.cols)&&Number.isInteger(e.n);
+      const requiredW=isAnim?e.fw*e.cols:e.w;
+      const requiredH=isAnim?e.fh*((e.row0||0)+Math.ceil(e.n/e.cols)):e.h;
       const isCrop=Number.isInteger(e.sx)&&Number.isInteger(e.sy)&&Number.isInteger(e.sw)&&Number.isInteger(e.sh);
-      const badW=isCrop?(e.sx<0||e.sw<=0||e.sx+e.sw>im.naturalWidth):(e.fw?im.naturalWidth<w:e.w?im.naturalWidth!==e.w:false);
-      const badH=isCrop?(e.sy<0||e.sh<=0||e.sy+e.sh>im.naturalHeight):(e.fh?im.naturalHeight<h:e.h?im.naturalHeight!==e.h:false);
+      const badW=isCrop?(e.sx<0||e.sw<=0||e.sx+e.sw>im.naturalWidth):(isAnim?requiredW>im.naturalWidth:e.w?im.naturalWidth!==e.w:false);
+      const badH=isCrop?(e.sy<0||e.sh<=0||e.sy+e.sh>im.naturalHeight):(isAnim?requiredH>im.naturalHeight:e.h?im.naturalHeight!==e.h:false);
       if(!im.naturalWidth||!im.naturalHeight||badW||badH){
         A.failed.push(id+' (size mismatch)');
-        console.warn('[assets] invalid size',id,{expected:[w,h],actual:[im.naturalWidth,im.naturalHeight]});
+        console.warn('[assets] invalid size',id,{required:[requiredW,requiredH],actual:[im.naturalWidth,im.naturalHeight]});
       } else {A.images[id]=im;if(id.startsWith('a:'))A.animEntries[id.slice(2)]=e;}
     }
     A.done++;
