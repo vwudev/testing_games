@@ -159,23 +159,40 @@ Object.assign(PW_ATLAS.anims,{
   npc_sheet_06_row_13:{src:'npc/npc_character_sheet_06.webp',fw:176,fh:176,cols:8,n:8,row0:13,mode:'loop',fps:8,scale:176/64,ax:88,ay:176,fax:[91.0,90.5,89.5,88.9,88.0,88.0,88.0,88.0],fay:[172,172,172,173,176,176,176,176]},
   npc_sheet_06_row_14:{src:'npc/npc_character_sheet_06.webp',fw:176,fh:176,cols:8,n:8,row0:14,mode:'loop',fps:8,scale:176/64,ax:88,ay:176,fax:[85.9,77.4,77.0,77.4,88.0,88.0,88.0,88.0],fay:[170,171,171,171,176,176,176,176]},
   npc_sheet_06_row_15:{src:'npc/npc_character_sheet_06.webp',fw:176,fh:176,cols:8,n:8,row0:15,mode:'loop',fps:8,scale:176/64,ax:88,ay:176,fax:[85.4,84.5,86.0,85.9,86.5,85.8,87.0,87.5],fay:[172,172,172,172,172,172,172,172]},
-  npc_sheet_07_row_00:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:0,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[107.2,107.0,108.0,108.0,107.3,108.0,108.3,108.0],fay:[207,207,207,207,207,207,207,207]},
-  npc_sheet_07_row_01:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:1,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[104.8,104.2,105.9,105.2,105.4,105.6,104.9,105.0],fay:[207,207,207,207,207,207,207,207]},
-  npc_sheet_07_row_02:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:2,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[92.2,114.8,103.4,92.6,113.2,93.9,107.0,95.2],fay:[202,202,203,202,202,202,204,202]},
-  npc_sheet_07_row_03:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:3,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[103.0,103.0,104.0,103.8,103.7,103.8,104.3,103.7],fay:[207,207,207,207,207,207,207,207]},
-  npc_sheet_07_row_04:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:4,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[102.8,103.0,104.0,103.7,103.2,104.0,104.5,103.2],fay:[207,207,207,207,207,207,207,207]},
-  npc_sheet_07_row_05:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:5,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[105.4,101.8,101.0,98.4,99.5,93.4,101.1,89.8],fay:[202,203,203,203,203,204,203,204]},
-  npc_sheet_07_row_06:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:6,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[108.0,107.8,108.5,108.7,104.0,104.0,104.0,104.0],fay:[207,207,207,207,208,208,208,208]},
-  npc_sheet_07_row_07:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:7,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[106.8,106.8,107.8,107.8,104.0,104.0,104.0,104.0],fay:[207,207,207,207,208,208,208,208]},
-  npc_sheet_07_row_08:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:8,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[103.0,103.5,105.3,104.3,104.0,104.0,104.0,104.0],fay:[202,202,202,202,208,208,208,208]},
-  npc_sheet_07_row_09:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:9,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[101.5,101.5,102.6,102.1,104.0,104.0,104.0,104.0],fay:[207,207,207,207,208,208,208,208]},
-  npc_sheet_07_row_10:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:10,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[105.2,104.8,106.2,105.8,104.0,104.0,104.0,104.0],fay:[207,207,207,207,208,208,208,208]},
-  npc_sheet_07_row_11:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:11,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[107.6,103.1,108.4,111.8,107.2,110.3,109.7,108.8],fay:[204,203,203,204,203,204,204,204]},
+  npc_sheet_07_row_00:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:0,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[97.0, 97.0, 97.5, 98.5, 98.0, 98.0, 98.5, 98.0],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_01:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:1,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[98.5, 98.0, 99.5, 99.5, 99.0, 99.0, 99.0, 98.5],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_02:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:2,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[106.0, 104.5, 105.5, 105.5, 105.5, 106.0, 106.0, 105.0],fay:[203, 203, 204, 203, 203, 203, 205, 203]},
+  npc_sheet_07_row_03:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:3,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[104.0, 104.0, 105.0, 105.0, 105.0, 105.0, 105.0, 105.0],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_04:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:4,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[108.5, 108.5, 109.5, 110.0, 109.0, 110.0, 110.0, 109.5],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_05:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:5,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[110.0, 110.0, 110.5, 110.0, 110.5, 111.5, 111.0, 110.0],fay:[203, 204, 204, 204, 204, 204, 204, 204]},
+  npc_sheet_07_row_06:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:6,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[97.5, 97.5, 98.0, 98.5, 104.0, 104.0, 104.0, 104.0],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_07:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:7,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[98.5, 98.0, 98.5, 99.5, 104.0, 104.0, 104.0, 104.0],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_08:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:8,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[104.0, 104.0, 105.0, 105.0, 104.0, 104.0, 104.0, 104.0],fay:[203, 203, 203, 202, 208, 208, 208, 208]},
+  npc_sheet_07_row_09:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:9,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[110.5, 111.0, 112.0, 111.5, 104.0, 104.0, 104.0, 104.0],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_10:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:10,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[109.0, 109.0, 110.0, 110.0, 104.0, 104.0, 104.0, 104.0],fay:[208, 208, 208, 208, 208, 208, 208, 208]},
+  npc_sheet_07_row_11:{src:'npc/npc_character_sheet_07.webp',fw:208,fh:208,cols:8,n:8,row0:11,mode:'loop',fps:8,scale:208/64,ax:104,ay:208,fax:[99.0, 98.0, 99.0, 99.0, 99.0, 110.5, 99.0, 97.5],fay:[204, 204, 204, 205, 204, 205, 205, 205]},
 });
-// Current NPC render-path aliases (semantic labels are integration choices, not source metadata).
+// Semantic NPC aliases. Grid measured from source sheets:
+// sheet 04/07 = 8x12 cells of 208px; rows 0-3 walk, 4-7 talk, 8-11 idle.
+// sheet 05/06 = 8x16 cells of 176px; directional rows are explicitly aliased below.
 Object.assign(PW_ATLAS.anims,{
-  moss_idle: PW_ATLAS.anims.npc_sheet_01_row_08 || PW_ATLAS.anims.npc_sheet_01_row_00,
-  npc_angler_finn_fishing: PW_ATLAS.anims.npc_sheet_05_row_00,
+  // Elder Moss: white-haired elder on sheet 07. Source inspection found sheets 04 and 07 are pixel-identical duplicates; sheet 01 is the brown-haired worker/Bram.
+  moss_walk_down: PW_ATLAS.anims.npc_sheet_07_row_00,
+  moss_walk_left: PW_ATLAS.anims.npc_sheet_07_row_01,
+  moss_walk_up: PW_ATLAS.anims.npc_sheet_07_row_02,
+  moss_walk_right: PW_ATLAS.anims.npc_sheet_07_row_03,
+  moss_talk_down: PW_ATLAS.anims.npc_sheet_07_row_04,
+  moss_talk_left: PW_ATLAS.anims.npc_sheet_07_row_05,
+  moss_talk_up: PW_ATLAS.anims.npc_sheet_07_row_06,
+  moss_talk_right: PW_ATLAS.anims.npc_sheet_07_row_07,
+  moss_idle: PW_ATLAS.anims.npc_sheet_07_row_08,
+  // Finn uses the blue-clad NPC sheet 05. The supplied sheet has no visible fishing-rod pose;
+  // use its idle/walk/greeting frames without pretending a fishing animation exists.
+  npc_angler_finn_fishing: PW_ATLAS.anims.npc_sheet_05_row_08,
+  npc_angler_finn_idle: PW_ATLAS.anims.npc_sheet_05_row_08,
+  npc_angler_finn_walk: PW_ATLAS.anims.npc_sheet_05_row_00,
+  npc_angler_finn_talk: PW_ATLAS.anims.npc_sheet_05_row_15,
+  // Female NPC sheet 06: even rows are walk/idle direction variants; odd rows provide talk poses.
   npc_female_idle_down: PW_ATLAS.anims.npc_sheet_06_row_08,
   npc_female_idle_left: PW_ATLAS.anims.npc_sheet_06_row_10,
   npc_female_idle_up: PW_ATLAS.anims.npc_sheet_06_row_12,
@@ -184,23 +201,38 @@ Object.assign(PW_ATLAS.anims,{
   npc_female_walk_left: PW_ATLAS.anims.npc_sheet_06_row_02,
   npc_female_walk_up: PW_ATLAS.anims.npc_sheet_06_row_04,
   npc_female_walk_right: PW_ATLAS.anims.npc_sheet_06_row_06,
+  npc_female_talk_down: PW_ATLAS.anims.npc_sheet_06_row_09,
+  npc_female_talk_left: PW_ATLAS.anims.npc_sheet_06_row_11,
+  npc_female_talk_up: PW_ATLAS.anims.npc_sheet_06_row_13,
+  npc_female_talk_right: PW_ATLAS.anims.npc_sheet_06_row_15,
   npc_female_run_down: PW_ATLAS.anims.npc_sheet_06_row_00,
   npc_female_run_left: PW_ATLAS.anims.npc_sheet_06_row_02,
   npc_female_run_up: PW_ATLAS.anims.npc_sheet_06_row_04,
   npc_female_run_right: PW_ATLAS.anims.npc_sheet_06_row_06,
-  npc_male_idle_down: PW_ATLAS.anims.npc_sheet_04_row_08,
-  npc_male_idle_left: PW_ATLAS.anims.npc_sheet_04_row_09,
-  npc_male_idle_up: PW_ATLAS.anims.npc_sheet_04_row_10,
-  npc_male_idle_right: PW_ATLAS.anims.npc_sheet_04_row_11,
+  // Bram remains on sheet 04; add all three modes instead of aliasing Elder Moss to him.
   npc_male_walk_down: PW_ATLAS.anims.npc_sheet_04_row_00,
   npc_male_walk_left: PW_ATLAS.anims.npc_sheet_04_row_01,
   npc_male_walk_up: PW_ATLAS.anims.npc_sheet_04_row_02,
   npc_male_walk_right: PW_ATLAS.anims.npc_sheet_04_row_03,
+  npc_male_talk_down: PW_ATLAS.anims.npc_sheet_04_row_04,
+  npc_male_talk_left: PW_ATLAS.anims.npc_sheet_04_row_05,
+  npc_male_talk_up: PW_ATLAS.anims.npc_sheet_04_row_06,
+  npc_male_talk_right: PW_ATLAS.anims.npc_sheet_04_row_07,
+  npc_male_idle_down: PW_ATLAS.anims.npc_sheet_04_row_08,
+  npc_male_idle_left: PW_ATLAS.anims.npc_sheet_04_row_09,
+  npc_male_idle_up: PW_ATLAS.anims.npc_sheet_04_row_10,
+  npc_male_idle_right: PW_ATLAS.anims.npc_sheet_04_row_11,
   npc_male_run_down: PW_ATLAS.anims.npc_sheet_04_row_00,
   npc_male_run_left: PW_ATLAS.anims.npc_sheet_04_row_01,
   npc_male_run_up: PW_ATLAS.anims.npc_sheet_04_row_02,
-  npc_male_run_right: PW_ATLAS.anims.npc_sheet_04_row_03,
+  npc_male_run_right: PW_ATLAS.anims.npc_sheet_04_row_03
 });
+// Explicit one-frame idle aliases: preserve each direction's own measured foot pivot.
+for(const d of ['down','down_left','left','up_left','up','up_right','right','down_right']){
+  const src=PW_ATLAS.anims['player_walk_'+d];
+  if(src) PW_ATLAS.anims['player_idle_'+d]=Object.assign({},src,{n:1,mode:'loop',fps:1,
+    fax:src.fax?[src.fax[0]]:undefined,fay:src.fay?[src.fay[0]]:undefined});
+}
 Object.assign(PW_ATLAS.stills,{
   terrain_ground_000:{src:'environment/ground_terrain_tiles.webp',sx:693,sy:29,sw:103,sh:81,w:103,h:81,ax:51.5,ay:34.8,scale:1},
   terrain_ground_001:{src:'environment/ground_terrain_tiles.webp',sx:805,sy:32,sw:104,sh:78,w:104,h:78,ax:52,ay:33.5,scale:1},
@@ -430,4 +462,10 @@ PW_ATLAS.terrain={
  stone:['terrain_ground_050','terrain_ground_051','terrain_ground_052','terrain_ground_053','terrain_ground_054','terrain_ground_055','terrain_ground_056','terrain_ground_057','terrain_ground_058','terrain_ground_059'],
  water:['terrain_water_000','terrain_water_001','terrain_water_002','terrain_water_003','terrain_water_004','terrain_water_005','terrain_water_006','terrain_water_007','terrain_water_008','terrain_water_009','terrain_water_010','terrain_water_011','terrain_water_012','terrain_water_013','terrain_water_014','terrain_water_015','terrain_water_016','terrain_water_017','terrain_water_018','terrain_water_019','terrain_water_020','terrain_water_021','terrain_water_022','terrain_water_023','terrain_water_024','terrain_water_025','terrain_water_026','terrain_water_027','terrain_water_028','terrain_water_029','terrain_water_030','terrain_water_031']
 };
+})();
+
+/* V3.1 measured fauna atlas: each frame is cropped from its actual alpha bounds. */
+(function(){
+const A=window.PW_ATLAS=window.PW_ATLAS||{stills:{},anims:{}};
+Object.assign(A.anims,{"animal_deer_walk":{"src":"animals/deer_sprite_sheet.webp","fw":1,"fh":1,"cols":1,"n":32,"frames":[[54,2,226,303,113.0,303],[390,2,228,303,114.0,303],[726,6,228,299,114.0,299],[1061,1,228,304,114.0,304],[42,324,252,276,126.0,276],[379,324,251,276,125.5,276],[708,324,258,276,129.0,276],[1045,324,257,276,128.5,276],[1385,324,253,276,126.5,276],[1710,324,264,276,132.0,276],[2058,324,252,276,126.0,276],[2395,324,251,277,125.5,277],[48,628,245,279,122.5,279],[382,645,249,250,124.5,250],[717,628,249,279,124.5,279],[1030,612,276,280,138.0,280],[1352,621,302,257,151.0,257],[1700,648,290,259,145.0,259],[2059,650,257,257,128.5,257],[2377,628,267,276,133.5,276],[37,910,259,302,129.5,302],[354,986,307,227,153.5,227],[702,1031,282,181,141.0,181],[1038,1031,284,182,142.0,182],[1361,1030,299,183,149.5,183],[1710,1031,282,182,141.0,182],[2053,921,273,292,136.5,292],[2389,910,258,303,129.0,303],[53,1212,229,300,114.5,300],[391,1219,229,293,114.5,293],[727,1221,228,291,114.0,291],[1046,1234,252,278,126.0,278]],"mode":"loop","fps":8,"scale":0.28},"animal_rabbit_walk":{"src":"animals/rabbit_sprite_sheet.webp","fw":1,"fh":1,"cols":1,"n":32,"frames":[[52,45,218,235,109.0,235],[388,45,237,235,118.5,235],[724,45,236,235,118.0,235],[1060,45,235,235,117.5,235],[46,364,246,214,123.0,214],[376,362,255,216,127.5,216],[712,360,256,218,128.0,218],[1049,359,256,219,128.0,219],[1386,360,256,218,128.0,218],[1721,356,257,222,128.5,222],[2056,355,257,223,128.5,223],[2394,356,254,222,127.0,222],[46,683,246,200,123.0,200],[376,660,254,224,127.0,224],[706,624,266,260,133.0,260],[1032,644,287,204,143.5,204],[1368,679,291,205,145.5,205],[1723,665,256,219,128.0,219],[2056,683,253,201,126.5,201],[2398,684,247,199,123.5,199],[43,1019,245,165,122.5,165],[379,1023,248,161,124.0,161],[715,1023,249,161,124.5,161],[1051,1023,249,161,124.5,161],[1388,1024,248,160,124.0,160],[1723,1012,252,172,126.0,172],[2065,956,233,229,116.5,229],[2403,950,221,235,110.5,235],[52,1252,220,236,110.0,236],[408,1222,181,270,90.5,270],[724,1252,220,236,110.0,236],[1059,1265,230,223,115.0,223]],"mode":"loop","fps":9,"scale":0.26},"animal_chicken_walk":{"src":"animals/chicken_sprite_sheet.webp","fw":1,"fh":1,"cols":1,"n":36,"frames":[[28,18,113,130,56.5,130],[196,18,113,130,56.5,130],[364,18,113,130,56.5,130],[532,18,112,130,56.0,130],[28,171,113,128,56.5,128],[196,171,114,127,57.0,127],[365,171,113,128,56.5,128],[532,171,114,127,57.0,127],[700,170,115,128,57.5,128],[869,169,114,129,57.0,129],[1036,168,115,130,57.5,130],[1204,168,115,130,57.5,130],[20,323,128,121,64.0,121],[186,323,132,124,66.0,124],[353,324,133,123,66.5,123],[521,324,133,122,66.5,122],[689,324,134,121,67.0,121],[857,324,134,123,67.0,123],[1025,324,133,121,66.5,121],[1193,324,133,119,66.5,119],[23,481,128,118,64.0,118],[190,481,127,118,63.5,118],[359,481,127,118,63.5,118],[527,481,127,118,63.5,118],[695,481,128,118,64.0,118],[863,481,127,118,63.5,118],[1031,481,128,118,64.0,118],[1199,481,128,118,64.0,118],[28,623,112,129,56.0,129],[196,624,112,127,56.0,127],[363,623,113,129,56.5,129],[529,623,114,128,57.0,128],[695,621,117,131,58.5,131],[861,620,119,131,59.5,131],[1030,620,118,131,59.0,131],[1198,610,117,141,58.5,141]],"mode":"loop","fps":8,"scale":0.32},"animal_fox_walk":{"src":"animals/fox_sprite_sheet.webp","fw":1,"fh":1,"cols":1,"n":32,"frames":[[9,27,140,111,70.0,111],[178,28,139,110,69.5,110],[345,28,141,110,70.5,110],[514,28,141,110,70.5,110],[6,184,149,105,74.5,105],[174,184,150,104,75.0,104],[342,185,151,103,75.5,103],[509,186,151,102,75.5,102],[677,187,153,99,76.5,99],[844,187,153,101,76.5,101],[1012,187,155,99,77.5,99],[1180,187,154,101,77.0,101],[5,346,155,91,77.5,91],[173,343,155,89,77.5,89],[340,348,157,85,78.5,85],[508,350,157,87,78.5,87],[676,348,155,89,77.5,89],[844,344,156,93,78.0,93],[1013,344,155,87,77.5,87],[1180,347,155,90,77.5,90],[6,511,150,78,75.0,78],[174,511,150,78,75.0,78],[343,511,149,78,74.5,78],[510,511,150,78,75.0,78],[679,511,149,78,74.5,78],[847,511,149,78,74.5,78],[1015,511,149,78,74.5,78],[1183,511,149,78,74.5,78],[9,632,140,111,70.0,111],[176,630,140,113,70.0,113],[342,628,142,115,71.0,115],[511,628,141,115,70.5,115]],"mode":"loop","fps":9,"scale":0.3},"animal_boar_idle":{"src":"animals/animal_sprite_sheet_07.webp","fw":1,"fh":1,"cols":1,"n":4,"frames":[[11,35,145,99,72.5,99],[178,35,145,99,72.5,99],[346,35,145,99,72.5,99],[514,35,145,99,72.5,99]],"mode":"loop","fps":5,"scale":0.42},"animal_boar_walk":{"src":"animals/animal_sprite_sheet_07.webp","fw":1,"fh":1,"cols":1,"n":8,"frames":[[11,186,145,100,72.5,100],[178,186,146,100,73.0,100],[346,186,146,100,73.0,100],[514,186,146,100,73.0,100],[682,186,146,99,73.0,99],[850,186,146,100,73.0,100],[1018,186,147,100,73.5,100],[1186,186,147,100,73.5,100]],"mode":"loop","fps":9,"scale":0.42},"animal_boar_charge":{"src":"animals/animal_sprite_sheet_07.webp","fw":1,"fh":1,"cols":1,"n":8,"frames":[[3,339,158,95,79.0,95],[168,339,162,94,81.0,94],[342,338,157,95,78.5,95],[509,338,159,97,79.5,97],[676,338,160,96,80.0,96],[842,338,161,95,80.5,95],[1011,338,161,97,80.5,97],[1179,338,159,97,79.5,97]],"mode":"loop","fps":14,"scale":0.44},"animal_boar_attack":{"src":"animals/animal_sprite_sheet_07.webp","fw":1,"fh":1,"cols":1,"n":8,"frames":[[11,643,147,97,73.5,97],[177,644,149,96,74.5,96],[341,646,155,95,77.5,95],[511,640,153,99,76.5,99],[677,635,155,104,77.5,104],[845,632,155,107,77.5,107],[1012,631,156,108,78.0,108],[1177,610,160,129,80.0,129]],"mode":"once","fps":14,"scale":0.44},"animal_aquatic_01_swim":{"src":"animals/animal_sprite_sheet_01.webp","fw":1,"fh":1,"cols":1,"n":12,"frames":[[2,270,123,114,61.5,114],[127,263,121,126,60.5,126],[250,258,121,134,60.5,134],[379,254,111,138,55.5,138],[500,248,122,146,61.0,146],[623,244,122,144,61.0,144],[751,250,122,144,61.0,144],[872,249,122,146,61.0,146],[998,270,115,124,57.5,124],[1123,259,117,134,58.5,134],[1249,262,111,131,55.5,131],[1370,270,123,114,61.5,114]],"mode":"loop","fps":7,"scale":0.3},"animal_fish_green_swim":{"src":"animals/animal_sprite_sheet_02.webp","fw":1,"fh":1,"cols":1,"n":12,"frames":[[5,288,116,63,58.0,63],[129,287,115,65,57.5,65],[252,292,119,61,59.5,61],[379,286,103,67,51.5,67],[504,288,113,66,56.5,66],[627,293,116,61,58.0,61],[750,289,113,65,56.5,65],[877,284,105,67,52.5,67],[1001,298,102,66,51.0,66],[1126,299,103,66,51.5,66],[1249,290,115,59,57.5,59],[1373,288,115,63,57.5,63]],"mode":"loop","fps":7,"scale":0.3},"animal_fish_blue_swim":{"src":"animals/animal_sprite_sheet_03.webp","fw":1,"fh":1,"cols":1,"n":12,"frames":[[6,285,111,75,55.5,75],[130,284,107,76,53.5,76],[253,283,113,79,56.5,79],[378,279,117,70,58.5,70],[503,280,118,70,59.0,70],[628,285,111,75,55.5,75],[752,285,111,75,55.5,75],[877,279,104,83,52.0,83],[1001,282,95,91,47.5,91],[1128,284,93,89,46.5,89],[1250,285,116,75,58.0,75],[1374,285,111,75,55.5,75]],"mode":"loop","fps":7,"scale":0.3},"animal_fish_silver_swim":{"src":"animals/animal_sprite_sheet_04.webp","fw":1,"fh":1,"cols":1,"n":12,"frames":[[6,293,111,63,55.5,63],[130,290,105,66,52.5,66],[254,289,109,68,54.5,68],[378,287,113,62,56.5,62],[503,287,113,62,56.5,62],[628,293,111,63,55.5,63],[752,292,110,64,55.0,64],[877,287,104,71,52.0,71],[1002,290,94,78,47.0,78],[1128,290,93,78,46.5,78],[1250,293,111,63,55.5,63],[1374,293,111,63,55.5,63]],"mode":"loop","fps":7,"scale":0.3},"animal_fish_gold_swim":{"src":"animals/animal_sprite_sheet_05.webp","fw":1,"fh":1,"cols":1,"n":12,"frames":[[4,289,116,67,58.0,67],[128,288,110,68,55.0,68],[252,287,115,72,57.5,72],[378,283,116,70,58.0,70],[503,284,116,69,58.0,69],[626,289,116,67,58.0,67],[750,289,116,67,58.0,67],[876,284,109,76,54.5,76],[1000,286,98,83,49.0,83],[1126,286,97,83,48.5,83],[1248,289,116,67,58.0,67],[1372,289,117,67,58.5,67]],"mode":"loop","fps":7,"scale":0.3},"animal_aquatic_02_swim":{"src":"animals/aquatic_creature_swim_sheet.webp","fw":1,"fh":1,"cols":1,"n":12,"frames":[[25,257,71,163,35.5,163],[149,255,84,150,42.0,150],[275,255,79,150,39.5,150],[397,257,80,155,40.0,155],[523,253,76,155,38.0,155],[646,253,76,154,38.0,154],[771,253,76,154,38.0,154],[890,257,79,155,39.5,155],[1013,258,82,154,41.0,154],[1140,255,79,151,39.5,151],[1261,255,83,150,41.5,150],[1397,257,72,163,36.0,163]],"mode":"loop","fps":7,"scale":0.3}});
 })();
