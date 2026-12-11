@@ -112,7 +112,7 @@ class WorldMap{
 
     // 2. Angler Finn — Western Mirror Lake Pier Approach
     this.anglerNpc={
-      x:34.2,y:48.2,name:'Angler Finn',
+      x:34.2,y:48.2,name:'Angler Finn',walk:0,talking:false,
       lines:[
         'Ahoy! The West and East lakes teem with 9 species of fish.',
         'Craft a Fishing Rod at the village campfire (2 Wood + 1 Stone), face the shoreline, and press E or Space to cast!',
@@ -384,7 +384,11 @@ class WorldMap{
     for(let y=0;y<MAP;y++){
       for(let x=0;x<MAP;x++){
         const h=hash(x,y);
-        let type=h%19===0?'stone':(h%2?'grass':'grass2');
+        // Large-scale material patches: avoid per-tile salt-and-pepper mixing.
+        const macro=hash(Math.floor(x/7),Math.floor(y/7))%100;
+        const inNorthGrove=(x>=6&&x<=40&&y>=7&&y<=40)||(x>=60&&x<=94&&y>=7&&y<=40);
+        const inSouthQuarry=(x>=8&&x<=42&&y>=68&&y<=94)||(x>=58&&x<=92&&y>=68&&y<=94);
+        let type=inSouthQuarry&&macro<28?'stone':(inNorthGrove&&macro<62?'grass2':'grass');
 
         const inPlaza=x>=45&&x<=55&&y>=45&&y<=55;
         const onNorthRoad=Math.abs(x-50)<=1&&y>=17&&y<=45;
@@ -577,32 +581,49 @@ class WorldMap{
         if(inWater(nx,ny)){a.x=nx;a.y=ny;}
         a.flip=a.vx<0;
       }else{
-        // Peaceful wildlife wanders; when approached it flees instead of attacking.
+        // Peaceful wildlife state machine: idle -> look -> walk; close approach -> run away.
         const pdx=a.x-player.x,pdy=a.y-player.y,near=Math.abs(pdx)<=2.5&&Math.abs(pdy)<=2.5;
-        if(near){const l=Math.max(.001,Math.hypot(pdx,pdy)),nx=a.x+pdx/l*1.05*dt,ny=a.y+pdy/l*1.05*dt;
-          if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(pdx-pdy)<0;}a.state='walk';a.timer=1;
-        }else{
-          if(a.timer<=0){const r=a.rng,ang=r()*Math.PI*2,rad=.6+r()*2.2;a.tx=a.homeX+Math.cos(ang)*rad;a.ty=a.homeY+Math.sin(ang)*rad;a.timer=3+r()*4;a.state='walk';}
-          if(a.state==='walk'){const dx=a.tx-a.x,dy=a.ty-a.y,l=Math.hypot(dx,dy);if(l<.12){a.state='idle';}
-            else{const nx=a.x+dx/l*.48*dt,ny=a.y+dy/l*.48*dt;if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(dx-dy)<0;}}}
+        if(near){
+          const l=Math.max(.001,Math.hypot(pdx,pdy)),nx=a.x+pdx/l*1.05*dt,ny=a.y+pdy/l*1.05*dt;
+          if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(pdx-pdy)<0;}
+          a.state='run';a.timer=.65;
+        }else if(a.state==='run'){
+          a.state='idle';a.timer=1.2+a.rng()*1.2;
+        }else if(a.state==='idle'){
+          if(a.timer<=0){a.state='look';a.timer=.55+a.rng()*.9;}
+        }else if(a.state==='look'){
+          if(a.timer<=0){
+            if(a.rng()<.28){a.state='idle';a.timer=1.5+a.rng()*2.5;}
+            else{const r=a.rng,ang=r()*Math.PI*2,rad=.6+r()*2.2;a.tx=a.homeX+Math.cos(ang)*rad;a.ty=a.homeY+Math.sin(ang)*rad;a.timer=2.5+r()*3.5;a.state='walk';}
+          }
+        }else if(a.state==='walk'){
+          const dx=a.tx-a.x,dy=a.ty-a.y,l=Math.hypot(dx,dy);
+          if(l<.12||a.timer<=0){a.state='idle';a.timer=1.5+a.rng()*3;}
+          else{const nx=a.x+dx/l*.48*dt,ny=a.y+dy/l*.48*dt;if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(dx-dy)<0;}}
         }
       }
     }
 
     for(const d of this.deer){
       d.timer-=dt;
-      if(d.state==='idle'){
-        if(d.timer<=0){
-          const r=d.rng,a=r()*6.283,m=1+r()*3.0;
-          d.tx=Math.max(4,Math.min(MAP-4,d.hx+Math.cos(a)*m));
-          d.ty=Math.max(4,Math.min(MAP-4,d.hy+Math.sin(a)*m));
-          d.state='walk';d.timer=8;
-        }
-      }else{
+      const pdx=d.x-player.x,pdy=d.y-player.y,near=Math.abs(pdx)<=3&&Math.abs(pdy)<=3;
+      if(near){
+        const l=Math.max(.001,Math.hypot(pdx,pdy)),nx=d.x+pdx/l*1.35*dt,ny=d.y+pdy/l*1.35*dt;
+        if(!this.blockedAt(nx,ny)){d.x=nx;d.y=ny;d.flip=(pdx-pdy)<0;}
+        d.state='run';d.timer=.8;
+      }else if(d.state==='run'){
+        d.state='idle';d.timer=1.4+d.rng()*1.5;
+      }else if(d.state==='idle'&&d.timer<=0){
+        d.state='look';d.timer=.7+d.rng()*1.0;
+      }else if(d.state==='look'&&d.timer<=0){
+        const r=d.rng,a=r()*6.283,m=1+r()*3.0;
+        d.tx=Math.max(4,Math.min(MAP-4,d.hx+Math.cos(a)*m));
+        d.ty=Math.max(4,Math.min(MAP-4,d.hy+Math.sin(a)*m));d.state='walk';d.timer=5+r()*3;
+      }else if(d.state==='walk'){
         const dx=d.tx-d.x,dy=d.ty-d.y,l=Math.hypot(dx,dy);
         if(l<.12||d.timer<=0){d.state='idle';d.timer=2+d.rng()*4;continue;}
-        const sp=0.9*dt,nx=d.x+dx/l*sp,ny=d.y+dy/l*sp;
-        if(this.blockedAt(nx,ny)||distIso({x:nx,y:ny},player)<22){d.state='idle';d.timer=1.5+d.rng()*2;continue;}
+        const nx=d.x+dx/l*.9*dt,ny=d.y+dy/l*.9*dt;
+        if(this.blockedAt(nx,ny)){d.state='idle';d.timer=1.5+d.rng()*2;continue;}
         d.x=nx;d.y=ny;const sx=(dx-dy);if(Math.abs(sx)>.05)d.flip=sx<0;
       }
     }

@@ -380,9 +380,11 @@ function drawNpc(){
 
 function drawAngler(){
   const p=screenPos(anglerNpc.x,anglerNpc.y);SP.shadow(ctx,p.x,p.y,15);
-  if(!SP.anim(ctx,'npc_angler_finn_fishing',elapsed,p.x,p.y,{phase:0.4}))character(anglerNpc.x,anglerNpc.y,'down',false,'#2563eb','#1e3a8a');
+  const key=anglerNpc.talking?'npc_angler_finn_talk':(anglerNpc.walk>0?'npc_angler_finn_walk':'npc_angler_finn_idle');
+  if(!SP.anim(ctx,key,anglerNpc.talking?elapsed:0,p.x,p.y,{phase:anglerNpc.talking?0.15:0}))
+    character(anglerNpc.x,anglerNpc.y,'down',false,'#d97706','#92400e');
   ctx.font='bold 9px ui-monospace,monospace';ctx.textAlign='center';ctx.lineWidth=3;ctx.strokeStyle=C.outline;
-  ctx.strokeText(anglerNpc.name,Math.round(p.x),Math.round(p.y)-66);ctx.fillStyle='#7dd3fc';ctx.fillText(anglerNpc.name,Math.round(p.x),Math.round(p.y)-66);ctx.textAlign='left';
+  ctx.strokeText(anglerNpc.name,Math.round(p.x),Math.round(p.y)-66);ctx.fillStyle='#fdba74';ctx.fillText(anglerNpc.name,Math.round(p.x),Math.round(p.y)-66);ctx.textAlign='left';
 }
 
 // 4-Directional Animated Female NPC (npc_female_idle_*, npc_female_walk_*, npc_female_run_*)
@@ -411,12 +413,13 @@ function drawMaleNpc(){
 
 function drawDeer(d){
   const p=screenPos(d.x,d.y);SP.shadow(ctx,p.x,p.y,16);
-  SP.anim(ctx,'animal_deer_walk',elapsed,p.x,p.y,{phase:d.id*1.7,flip:d.flip,scale:.28});
+  SP.anim(ctx,'animal_deer_'+(d.state==='run'?'run':d.state==='walk'?'walk':d.state==='look'?'look':'idle'),d.state==='idle'?0:elapsed,p.x,p.y,{phase:d.id*1.7,flip:d.flip,scale:.28});
 }
 
 function drawAnimal(a){
   const p=screenPos(a.x,a.y),fish=a.species.startsWith('fish_')||a.species.startsWith('aquatic_');
-  const id=a.species==='boar'?(a.state==='attack'?'animal_boar_attack':a.state==='charge'?'animal_boar_charge':a.state==='walk'?'animal_boar_walk':'animal_boar_idle'):fish?`animal_${a.species}_swim`:`animal_${a.species}_walk`;
+  const id=a.species==='boar'?(a.state==='attack'?'animal_boar_attack':a.state==='charge'?'animal_boar_charge':a.state==='walk'?'animal_boar_walk':'animal_boar_idle'):
+    fish?`animal_${a.species}_swim`:`animal_${a.species}_${['idle','look','walk','run','settle'].includes(a.state)?a.state:'idle'}`;
   const radius=fish?10:a.species==='boar'?24:a.species==='deer'?18:13;
   SP.shadow(ctx,p.x,p.y,radius,fish?.10:.22);
   const scale=fish?.22:a.species==='boar'?.42:a.species==='rabbit'?.26:a.species==='fox'?.30:a.species==='chicken'?.32:.28;
