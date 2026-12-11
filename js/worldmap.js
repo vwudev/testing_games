@@ -271,24 +271,24 @@ class WorldMap{
     };
 
     // 4 Organized Village Cottages surrounding the Central Plaza
-    add({kind:'house',x:41.5,y:41.5,still:'house_starter',bias:.9,shadow:78,clear:3.5,col:grid(3,19)});
-    add({kind:'house',x:58.5,y:41.5,still:'house_starter',bias:.9,shadow:78,clear:3.5,col:grid(3,19)});
-    add({kind:'house',x:41.5,y:57.5,still:'house_starter',bias:.9,shadow:78,clear:3.5,col:grid(3,19)});
-    add({kind:'house',x:58.5,y:57.5,still:'house_starter',bias:.9,shadow:78,clear:3.5,col:grid(3,19)});
+    add({kind:'house',x:41.5,y:41.5,still:'house_starter',bias:.9,shadow:54,clear:3.5,col:grid(3,19)});
+    add({kind:'house',x:58.5,y:41.5,still:'house_starter',bias:.9,shadow:54,clear:3.5,col:grid(3,19)});
+    add({kind:'house',x:41.5,y:57.5,still:'house_starter',bias:.9,shadow:54,clear:3.5,col:grid(3,19)});
+    add({kind:'house',x:58.5,y:57.5,still:'house_starter',bias:.9,shadow:54,clear:3.5,col:grid(3,19)});
 
     // Village Perimeter Fences (using STR_005_WOODEN_FENCE_SET / fence_set)
     for(let k=0;k<4;k++){
-      add({kind:'fence',x:45.2+k,y:40.8,still:'fence',animSheet:'fence_set',cell:k%2,clear:.6,col:[[0,0,10]]});
-      add({kind:'fence',x:45.2+k,y:58.2,still:'fence',animSheet:'fence_set',cell:k%2,clear:.6,col:[[0,0,10]]});
+      add({kind:'fence',x:45.2+k,y:40.8,still:'fence',clear:.6,col:[[0,0,10]]});
+      add({kind:'fence',x:45.2+k,y:58.2,still:'fence',clear:.6,col:[[0,0,10]]});
     }
 
     // Central Campfire Crafting Hub (animated campfire sheet)
-    add({kind:'campfire',x:50.0,y:48.2,clear:1.2,col:[[0,0,10]],prompt:'Craft at campfire',reach:48,onUse:callbacks.openCraft});
+    add({kind:'campfire',x:50.0,y:48.2,clear:1.2,col:[[0,0,16]],prompt:'Craft at campfire',reach:48,onUse:callbacks.openCraft});
     this.flies.push({x:51.0,y:47.4});
 
     // Northern Sacred Grove — Giant World Tree & Ancient Shrine
-    add({kind:'world_tree',x:50,y:11.5,still:'tree_ancient',scale:2.35,shadow:135,clear:4.5,col:grid(3,24)});
-    add({kind:'shrine',x:50,y:17,still:'shrine',scale:1.45,shadow:62,clear:3.0,col:[[0,0,26]],prompt:'Examine shrine',promptFn:callbacks.shrinePrompt,onUse:callbacks.shrineUse,reach:54,idx:0,
+    add({kind:'world_tree',x:50,y:11.5,still:'tree_ancient',scale:1.25,shadow:66,clear:4.5,col:grid(3,24)});
+    add({kind:'shrine',x:50,y:17,still:'shrine',scale:1,shadow:34,clear:3.0,col:[[0,0,18]],prompt:'Examine shrine',promptFn:callbacks.shrinePrompt,onUse:callbacks.shrineUse,reach:54,idx:0,
       lines:[
         'The crystal hums beneath the towering World Tree. Ancient roots coil around the stone altar.',
         'Faint emerald sparks drift upward, resonating with the waters of the East and West lakes.',
@@ -298,16 +298,16 @@ class WorldMap{
     this.flies.push({x:50,y:16},{x:48,y:13},{x:52,y:13});
 
     // Flanking Guardian Trees
-    add({kind:'ancient',x:42,y:14.5,still:'tree_ancient',scale:1.25,shadow:74,clear:3,col:[[0,0,18]]});
-    add({kind:'ancient',x:58,y:14.5,still:'tree_ancient',scale:1.25,shadow:74,clear:3,col:[[0,0,18]]});
-    add({kind:'ancient',x:16,y:20,still:'tree_ancient',shadow:64,clear:3,col:[[0,0,18]]});
-    add({kind:'ancient',x:84,y:20,still:'tree_ancient',shadow:64,clear:3,col:[[0,0,18]]});
+    add({kind:'ancient',x:42,y:14.5,still:'tree_ancient',scale:1,shadow:48,clear:3,col:[[0,0,18]]});
+    add({kind:'ancient',x:58,y:14.5,still:'tree_ancient',scale:1,shadow:48,clear:3,col:[[0,0,18]]});
+    add({kind:'ancient',x:16,y:20,still:'tree_ancient',shadow:44,clear:3,col:[[0,0,18]]});
+    add({kind:'ancient',x:84,y:20,still:'tree_ancient',shadow:44,clear:3,col:[[0,0,18]]});
 
     // Scenic Rock Clusters
     for(let i=0,n=0;i<260&&n<14;i++){
       const x=6+rng()*(MAP-12),y=6+rng()*(MAP-12);
       if(this.clearOf(x,y,3.2)&&this.decor.every(d=>Math.hypot(d.x-x,d.y-y)>2.5)){
-        add({kind:'rocks',x,y,still:'rock_cluster',shadow:36,clear:2.5,col:[[0,0,15]],flip:rng()<.5});
+        add({kind:'rocks',x,y,still:'rock_cluster',shadow:22,clear:2.5,col:[[0,0,15]],flip:rng()<.5});
         n++;
       }
     }
@@ -461,7 +461,7 @@ class WorldMap{
     const floraTypes=['flora_fern_small','flora_fern_large','flora_yellow_flower','flora_purple_flower','flora_wildflowers','flora_mushroom_red','flora_mushroom_brown','flora_mushroom_glow'];
     for(let i=0;i<72;i++){
       const p=freeInZone(6,94,7,94,1.7);
-      if(p)this.decor.push({...p,kind:'flora',flora:floraTypes[i%floraTypes.length],scale:i%9===0?1.12:1,flip:(i&1)===1});
+      if(p)this.decor.push({...p,kind:'flora',flora:floraTypes[i%floraTypes.length],scale:i%9===0?1.05:1,flip:(i&1)===1});
     }
 
     // Crystal Ore Veins (South Crystal Bank & Northern Foothills)

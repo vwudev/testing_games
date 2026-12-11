@@ -1,5 +1,5 @@
-/* Pixel World — Native Atlas Fishing System & Fish Shadow Engine (js/fishing.js)
-   Synchronized with assets/sheets/player_idle_staff.webp & player_fish_rod.webp. */
+/* Pixel World — Native Atlas Fishing System & Fish Shadow Engine (js/fishing.js).
+   Player rod poses are registered from measured player_character_sheet_03.webp frames in assets/atlas.js. */
 (function(){
 'use strict';
 const PW=window.PW=window.PW||{};
@@ -579,7 +579,7 @@ class FishingSystem{
     const pxX=74,pxY=136;
     if(SP){
       SP.shadow(c,pxX,pxY,15);
-      SP.anim(c,activeAnim,elapsed,pxX,pxY,{flip:false});
+      SP.anim(c,activeAnim,elapsed,pxX,pxY,{flip:false,scale:.1});
     }
     c.fillStyle='#4ade80';c.font='bold 10px ui-monospace,monospace';
     c.fillText(activeAnim,16,158);

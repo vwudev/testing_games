@@ -203,8 +203,7 @@ function drawBridges(){
   for(const b of BRIDGES){
     const p=screenPos(b.x,b.y);
     if(p.x<-220||p.x>W+220||p.y<-140||p.y>H+140)continue;
-    if(SP.anim(ctx,'bridge_set',0,p.x,p.y,{cell:b.dir==='ns'?0:1,scale:1.2}))continue;
-    if(b.dir==='ns'&&SP.still(ctx,'bridge',p.x,p.y,{scale:1.25}))continue;
+    if(b.dir==='ns'&&SP.still(ctx,'bridge',p.x,p.y,{scale:1}))continue;
     const q=[[b.x-b.hw,b.y-b.hh],[b.x+b.hw,b.y-b.hh],[b.x+b.hw,b.y+b.hh],[b.x-b.hw,b.y+b.hh]].map(([x,y])=>{
       const a=screenPos(x,y);return[a.x,a.y];
     });
@@ -241,13 +240,12 @@ function character(x,y,face,walk,main=C.cloth,dark=C.clothDark){
 }
 const ph=(x,y,len)=>(hash(x*7+3,y*13+5)%1000)/1000*len;
 
-// 3 Tree Animations (tree_small_sway, tree_medium_sway, tree_large_sway) + Animated Stump (tree_stump_anim)
+// 3 Tree Animations (measured tree sway sheets); depleted stumps retain the procedural fallback.
 function drawTree(x,y,depleted,flip,variant=1){
   const p=screenPos(x,y);
   if(depleted){
-    SP.shadow(ctx,p.x,p.y,18);
-    if(!SP.anim(ctx,'tree_stump_anim',elapsed,p.x,p.y,{phase:ph(x,y,3),flip}))
-      if(!SP.still(ctx,'tree_stump',p.x,p.y,{flip}))spriteTree(x,y,true);
+    SP.shadow(ctx,p.x,p.y,14);
+    spriteTree(x,y,true);
     return;
   }
   const treeKey=variant===0?'tree_small_sway':variant===2?'tree_large_sway':'tree_medium_sway';
@@ -266,7 +264,7 @@ function drawRock(o){
 
 // Berry bush uses the dedicated 8-frame berry-bearing strip from tree_top_variants_sheet.webp.
 function drawBush(o){
-  const p=screenPos(o.x,o.y),d=o.charges===0;SP.shadow(ctx,p.x,p.y,d?12:27);
+  const p=screenPos(o.x,o.y),d=o.charges===0;SP.shadow(ctx,p.x,p.y,d?10:24);
   if(d){
     if(!SP.still(ctx,'bush_berry_depleted',p.x,p.y,{alpha:.96,scale:1.12}))spriteBush(o.x,o.y,true);
     return;
@@ -277,7 +275,7 @@ function drawBush(o){
 // Decorative flora are static crops from the environment plant sheet; each is grounded at its measured bbox bottom.
 function drawFlora(o){
   const p=screenPos(o.x,o.y),id=o.flora||'flora_fern_small';
-  const radius=id==='flora_fern_small'?9:id.includes('mushroom')?13:17;
+  const radius=id==='flora_fern_small'?8:id.includes('mushroom')?10:14;
   SP.shadow(ctx,p.x,p.y,radius,.18);
   if(!SP.still(ctx,id,p.x,p.y,{flip:!!o.flip,scale:o.scale||1})){
     const w=radius*1.5;pixel(Math.round(p.x-w/2),Math.round(p.y-radius),w,radius,C.leaf);
@@ -286,28 +284,27 @@ function drawFlora(o){
 
 function drawCrystal(o){
   const p=screenPos(o.x,o.y),stage=Math.max(0,Math.min(3,3-(o.charges||0))),flip=(hash(o.x,o.y)&1)===1;
-  SP.shadow(ctx,p.x,p.y,stage===3?10:26);
+  SP.shadow(ctx,p.x,p.y,stage===3?9:20);
   if(stage<3)SP.glow(ctx,p.x,p.y-22,44,.13+.05*Math.sin(elapsed*3+o.x),'rgba(110,235,225,1)');
   const id='ore_crystal_stage_'+stage;
   if(!SP.still(ctx,id,p.x,p.y,{flip,scale:stage===3?.9:1}))spriteCrystal(o.x,o.y,stage===3);
 }
 
 function drawFarmPlot(fp){
+  // Farm tiles/crop sprites have no verified measurement sheet in the repo;
+  // preserve the original procedural renderer instead of calling absent atlas IDs.
   const p=screenPos(fp.x,fp.y);
-  const soilKey=fp.soil==='watered'?'tile_farm_watered':fp.soil==='plowed'?'tile_farm_plowed':'tile_farm_empty';
-  if(!SP.anim(ctx,soilKey,0,p.x,p.y,{cell:0})){
-    const fill=fp.soil==='watered'?'#4a2f1d':fp.soil==='plowed'?'#6e472b':'#8a5d3b';
-    const border=fp.soil==='watered'?'#1e3a5f':'#2a1a10';
-    poly([[p.x,p.y-13],[p.x+26,p.y],[p.x,p.y+13],[p.x-26,p.y]],fill,border);
-  }
+  const fill=fp.soil==='watered'?'#4a2f1d':fp.soil==='plowed'?'#6e472b':'#8a5d3b';
+  const border=fp.soil==='watered'?'#1e3a5f':'#2a1a10';
+  poly([[p.x,p.y-13],[p.x+26,p.y],[p.x,p.y+13],[p.x-26,p.y]],fill,border);
   if(fp.stage===1){
-    if(!SP.anim(ctx,'crop_seeds',elapsed,p.x,p.y))pixel(p.x-2,p.y-4,4,4,'#38bdf8');
+    pixel(p.x-2,p.y-4,4,4,'#38bdf8');
   }else if(fp.stage===2){
-    if(!SP.anim(ctx,'crop_sprout',elapsed,p.x,p.y,{phase:fp.id*0.5}))pixel(p.x-3,p.y-8,6,8,'#4ade80');
+    pixel(p.x-3,p.y-8,6,8,'#4ade80');
   }else if(fp.stage===3){
-    if(!SP.anim(ctx,'crop_mature',elapsed,p.x,p.y,{phase:fp.id*0.5}))pixel(p.x-4,p.y-12,8,12,'#22c55e');
+    pixel(p.x-4,p.y-12,8,12,'#22c55e');
   }else if(fp.stage===4){
-    if(!SP.anim(ctx,'crop_harvest',elapsed,p.x,p.y,{phase:fp.id*0.5}))pixel(p.x-5,p.y-14,10,14,'#f59e0b');
+    pixel(p.x-5,p.y-14,10,14,'#f59e0b');
     SP.glow(ctx,p.x,p.y-12,24,0.16+0.06*Math.sin(elapsed*4+fp.id),'rgba(250,204,21,1)');
   }
 }
@@ -336,6 +333,7 @@ function playerAnim(){
 
   if(player.dialogue){
     id=PA.greeting;
+    o.scale=0.25; // player_greeting aliases the measured sheet_01 idle row
     o.flip=isLeft;
   }else if(a){
     const actKey=a.anim;
@@ -344,6 +342,8 @@ function playerAnim(){
       o.once=true;o.t=a.time;o.fps=AS.anim(id).e.fps||Math.max(ONCE_FPS_MIN,Math.min(ONCE_FPS_MAX,AS.anim(id).e.n/Math.max(.05,a.total)));
       o.scale=64/AS.anim(id).e.fw;o.flip=!!a.flip;
     }else{
+      // The fallback alias is the measured 704px gather pose; preserve the same 48–50px body scale.
+      o.scale=AS.anim(id)?64/AS.anim(id).e.fw:0.090909;
       o.flip=isLeft;
     }
   }else{
@@ -412,7 +412,7 @@ function drawMaleNpc(){
 }
 
 function drawDeer(d){
-  const p=screenPos(d.x,d.y);SP.shadow(ctx,p.x,p.y,16);
+  const p=screenPos(d.x,d.y);SP.shadow(ctx,p.x,p.y,18);
   SP.anim(ctx,'animal_deer_'+(d.state==='run'?'run':d.state==='walk'?'walk':d.state==='look'?'look':'idle'),d.state==='idle'?0:elapsed,p.x,p.y,{phase:d.id*1.7,flip:d.flip,scale:.28});
 }
 
@@ -420,7 +420,7 @@ function drawAnimal(a){
   const p=screenPos(a.x,a.y),fish=a.species.startsWith('fish_')||a.species.startsWith('aquatic_');
   const id=a.species==='boar'?(a.state==='attack'?'animal_boar_attack':a.state==='charge'?'animal_boar_charge':a.state==='walk'?'animal_boar_walk':'animal_boar_idle'):
     fish?`animal_${a.species}_swim`:`animal_${a.species}_${['idle','look','walk','run','settle'].includes(a.state)?a.state:'idle'}`;
-  const radius=fish?10:a.species==='boar'?24:a.species==='deer'?18:13;
+  const radius=fish?10:a.species==='boar'?24:a.species==='deer'?18:a.species==='fox'?10:a.species==='rabbit'?8:8;
   SP.shadow(ctx,p.x,p.y,radius,fish?.10:.22);
   const scale=fish?.22:a.species==='boar'?.42:a.species==='rabbit'?.26:a.species==='fox'?.30:a.species==='chicken'?.32:.28;
   const animTime=a.state==='attack'?Math.max(0,.42-a.attackT):elapsed;
@@ -433,14 +433,15 @@ function drawStruct(s){
   const p=screenPos(s.x,s.y);
   if(s.kind==='world_tree'||s.kind==='ancient'){
     const key=s.kind==='world_tree'?'world_tree_awake':'world_tree_idle';
-    SP.shadow(ctx,p.x,p.y,s.kind==='world_tree'?82:52,.24);
+    SP.shadow(ctx,p.x,p.y,s.kind==='world_tree'?66:42,.24);
     if(SP.anim(ctx,key,elapsed,p.x,p.y,{phase:ph(s.x,s.y,2.5),scale:s.kind==='world_tree'?1.25:1.0}))return;
   }
   if(s.kind==='campfire'){
     SP.shadow(ctx,p.x,p.y,18);
     SP.still(ctx,'item_log',p.x-9,p.y+1,{});
     SP.still(ctx,'item_log',p.x+9,p.y+2,{flip:true});
-    SP.anim(ctx,'campfire',elapsed,p.x,p.y-3);
+    SP.still(ctx,'campfire',p.x,p.y-3,{});
+    SP.glow(ctx,p.x,p.y-16,34,.16+.05*Math.sin(elapsed*7),'rgba(255,155,60,1)');
     return;
   }
   if(s.shadow)SP.shadow(ctx,p.x,p.y+2,s.shadow,.22);
@@ -585,7 +586,7 @@ function draw(){
     drawFishing();
 
     for(const s of WM.structs)if(s.kind==='campfire'&&onScreen(s.x,s.y)){const p=screenPos(s.x,s.y);SP.glow(ctx,p.x,p.y-12,95,.22+.05*Math.sin(elapsed*9));}
-    WM.flies.forEach((f,i)=>{if(onScreen(f.x,f.y)){const p=screenPos(f.x,f.y);SP.anim(ctx,'fireflies',elapsed,p.x,p.y-26,{phase:i*.37,alpha:.9});}});
+    WM.flies.forEach((f,i)=>{if(onScreen(f.x,f.y)){const p=screenPos(f.x,f.y),pulse=.45+.35*Math.sin(elapsed*3.4+i*1.9);SP.glow(ctx,p.x,p.y-26,5,pulse,'rgba(140,255,190,1)');pixel(p.x-1,p.y-27,2,2,'#caffb2');}});
     for(const f of fx){const p=screenPos(f.x,f.y),k=f.t/.6;SP.still(ctx,'vfx_spark',p.x,p.y-22,{scale:(f.big?.9:.45)+.8*k,alpha:1-k});}
     vignette();
     if(PW.dungeon&&PW.dungeon.GateManager)PW.dungeon.GateManager.drawRadarIndicator(ctx,player);
