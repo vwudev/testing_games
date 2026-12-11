@@ -8,6 +8,31 @@
 const PW_ATLAS=window.PW_ATLAS=window.PW_ATLAS||{stills:{},anims:{},sheets:[]};
 PW_ATLAS.stills=PW_ATLAS.stills||{};
 PW_ATLAS.anims=PW_ATLAS.anims||{};
+// Tree sway animations: measured source frames and ground pivots from the actual RGBA sheets.
+// Each source is an 8-column strip; conifer/broadleaf use the top 378px row,
+// while deciduous uses full-height 756px cells. Frame scale keeps trees visibly
+// larger than the player (player render scale is 0.25 of its 256px cell).
+Object.assign(PW_ATLAS.anims,{
+  tree_small_sway:{
+    src:'environment/conifer_tree_sheet.webp',fw:168,fh:378,cols:8,n:8,row0:0,
+    mode:'loop',fps:6,scale:3.0,ax:84,ay:352,
+    fax:[83.1,82.4,84.1,84.7,82.7,83.6,83.3,84.9],
+    fay:[351,351,351,351,351,351,351,351]
+  },
+  tree_medium_sway:{
+    src:'environment/broadleaf_tree_canopy_sheet.webp',fw:168,fh:378,cols:8,n:8,row0:0,
+    mode:'loop',fps:6,scale:2.5,ax:84,ay:331,
+    fax:[80.4,82.2,81.0,82.0,79.7,81.5,80.8,82.2],
+    fay:[330,330,330,330,330,329,330,330]
+  },
+  tree_large_sway:{
+    src:'environment/deciduous_tree_sheet.webp',fw:168,fh:756,cols:8,n:8,row0:0,
+    mode:'loop',fps:6,scale:2.0,ax:84,ay:492,
+    fax:[80.2,80.5,78.5,78.8,80.0,80.5,79.4,77.6],
+    fay:[491,491,491,491,491,491,491,491]
+  }
+});
+
 Object.assign(PW_ATLAS.anims,{
   player_walk_down: {src:'player/player_character_sheet_04.webp',fw:256,fh:256,cols:8,n:8,row0:0,ax:128,ay:256,scale:1,fax:[125.94, 103.3, 101.47, 150.51, 124.53, 150.65, 130.66, 126.2],fay:[253, 255, 254, 254, 255, 254, 246, 253]},
   player_walk_down_left: {src:'player/player_character_sheet_04.webp',fw:256,fh:256,cols:8,n:8,row0:1,ax:128,ay:256,scale:1,fax:[123.39, 125.38, 144.25, 123.1, 132.25, 133.0, 123.18, 122.24],fay:[254, 254, 253, 253, 251, 255, 254, 254]},
@@ -343,7 +368,37 @@ Object.assign(PW_ATLAS.stills,{
   terrain_water_080:{src:'environment/water_terrain_tiles.webp',sx:693,sy:764,sw:103,sh:70,w:103,h:70,ax:51.5,ay:30.1,scale:1},
   terrain_water_081:{src:'environment/water_terrain_tiles.webp',sx:806,sy:764,sw:102,sh:70,w:102,h:70,ax:51,ay:30.1,scale:1}
 });
-PW_ATLAS.sheets=Array.from(new Set([...(PW_ATLAS.sheets||[]),'player/player_character_sheet_04.webp','player/player_character_sheet_02.webp','player/player_character_sheet_08.webp','player/player_character_sheet_09.webp','environment/ground_terrain_tiles.webp','environment/water_terrain_tiles.webp','npc/npc_character_sheet_01.webp','npc/npc_character_sheet_02.webp','npc/npc_character_sheet_03.webp','npc/npc_character_sheet_04.webp','npc/npc_character_sheet_05.webp','npc/npc_character_sheet_06.webp','npc/npc_character_sheet_07.webp']));
+
+// Resource nodes: source crops measured from alpha-connected components (alpha > 32).
+Object.assign(PW_ATLAS.stills,{
+  ore_stone_stage_0:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:304,sy:28,sw:120,sh:99,w:120,h:99,ax:60,ay:99,scale:1},
+  ore_stone_stage_1:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:511,sy:33,sw:126,sh:94,w:126,h:94,ax:63,ay:94,scale:1},
+  ore_stone_stage_2:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:713,sy:54,sw:126,sh:70,w:126,h:70,ax:63,ay:70,scale:1},
+  ore_stone_stage_3:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:937,sy:56,sw:87,sh:65,w:87,h:65,ax:43.5,ay:65,scale:1},
+  ore_coal_stage_0:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:304,sy:149,sw:120,sh:99,w:120,h:99,ax:60,ay:99,scale:1},
+  ore_coal_stage_1:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:511,sy:154,sw:126,sh:94,w:126,h:94,ax:63,ay:94,scale:1},
+  ore_coal_stage_2:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:713,sy:174,sw:126,sh:70,w:126,h:70,ax:63,ay:70,scale:1},
+  ore_coal_stage_3:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:937,sy:177,sw:87,sh:64,w:87,h:64,ax:43.5,ay:64,scale:1},
+  ore_copper_stage_0:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:304,sy:270,sw:120,sh:99,w:120,h:99,ax:60,ay:99,scale:1},
+  ore_copper_stage_1:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:511,sy:275,sw:126,sh:94,w:126,h:94,ax:63,ay:94,scale:1},
+  ore_copper_stage_2:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:713,sy:295,sw:126,sh:71,w:126,h:71,ax:63,ay:71,scale:1},
+  ore_copper_stage_3:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:937,sy:298,sw:87,sh:65,w:87,h:65,ax:43.5,ay:65,scale:1},
+  ore_iron_stage_0:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:304,sy:390,sw:121,sh:99,w:121,h:99,ax:60.5,ay:99,scale:1},
+  ore_iron_stage_1:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:511,sy:396,sw:126,sh:94,w:126,h:94,ax:63,ay:94,scale:1},
+  ore_iron_stage_2:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:713,sy:416,sw:126,sh:71,w:126,h:71,ax:63,ay:71,scale:1},
+  ore_iron_stage_3:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:937,sy:418,sw:87,sh:65,w:87,h:65,ax:43.5,ay:65,scale:1},
+  ore_gold_stage_0:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:304,sy:510,sw:121,sh:100,w:121,h:100,ax:60.5,ay:100,scale:1},
+  ore_gold_stage_1:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:511,sy:516,sw:127,sh:99,w:127,h:99,ax:63.5,ay:99,scale:1},
+  ore_gold_stage_2:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:713,sy:536,sw:127,sh:71,w:127,h:71,ax:63.5,ay:71,scale:1},
+  ore_gold_stage_3:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:937,sy:539,sw:87,sh:65,w:87,h:65,ax:43.5,ay:65,scale:1},
+  ore_crystal_stage_0:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:309,sy:626,sw:109,sh:110,w:109,h:110,ax:54.5,ay:110,scale:1},
+  ore_crystal_stage_1:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:516,sy:629,sw:121,sh:111,w:121,h:111,ax:60.5,ay:111,scale:1},
+  ore_crystal_stage_2:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:713,sy:659,sw:127,sh:72,w:127,h:72,ax:63.5,ay:72,scale:1},
+  ore_crystal_stage_3:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:939,sy:655,sw:82,sh:74,w:82,h:74,ax:41,ay:74,scale:1},
+  bush_berry:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:290,sy:20,sw:95,sh:96,w:95,h:96,ax:47.5,ay:96,scale:1.15},
+  bush_berry_depleted:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:1194,sy:72,sw:66,sh:43,w:66,h:43,ax:33,ay:43,scale:1.05}
+});
+PW_ATLAS.sheets=Array.from(new Set([...(PW_ATLAS.sheets||[]),'player/player_character_sheet_04.webp','player/player_character_sheet_02.webp','player/player_character_sheet_08.webp','player/player_character_sheet_09.webp','environment/ground_terrain_tiles.webp','environment/water_terrain_tiles.webp','npc/npc_character_sheet_01.webp','npc/npc_character_sheet_02.webp','npc/npc_character_sheet_03.webp','npc/npc_character_sheet_04.webp','npc/npc_character_sheet_05.webp','npc/npc_character_sheet_06.webp','npc/npc_character_sheet_07.webp','environment/plant_and_shrub_variants_sheet.webp','resources/rock_ore_and_crystal_sheet.webp']));
 
 // Ground/water families selected by visible material bands in the source sheets.
 PW_ATLAS.terrain={
