@@ -251,7 +251,7 @@ function drawTree(x,y,depleted,flip,variant=1){
     return;
   }
   const treeKey=variant===0?'tree_small_sway':variant===2?'tree_large_sway':'tree_medium_sway';
-  const shRad=variant===0?28:variant===2?42:35;
+  const shRad=variant===0?36:variant===2?52:44;
   SP.shadow(ctx,p.x,p.y,shRad);
   if(!SP.anim(ctx,treeKey,elapsed,p.x,p.y,{phase:ph(x,y,5),flip}))
     if(!SP.still(ctx,'tree_oak',p.x,p.y,{flip}))spriteTree(x,y,false);
@@ -264,16 +264,24 @@ function drawRock(o){
   if(!SP.still(ctx,id,p.x,p.y,{flip,scale:stage===3?.9:1}))spriteRock(o.x,o.y,stage===3);
 }
 
-// Berry shrub source art has static plant variants, not a dedicated berry-bearing animation strip.
-// Animate the intact shrub with a subtle anchored sway; depleted state uses the measured short plant crop.
+// Berry bush uses the dedicated 8-frame berry-bearing strip from tree_top_variants_sheet.webp.
 function drawBush(o){
-  const p=screenPos(o.x,o.y),d=o.charges===0;SP.shadow(ctx,p.x,p.y,d?12:24);
+  const p=screenPos(o.x,o.y),d=o.charges===0;SP.shadow(ctx,p.x,p.y,d?12:27);
   if(d){
-    if(!SP.still(ctx,'bush_berry_depleted',p.x,p.y,{alpha:.9}))spriteBush(o.x,o.y,true);
+    if(!SP.still(ctx,'bush_berry_depleted',p.x,p.y,{alpha:.96,scale:1.12}))spriteBush(o.x,o.y,true);
     return;
   }
-  const sway=Math.sin(elapsed*2.15+ph(o.x,o.y,6))*0.035;
-  if(!SP.still(ctx,'bush_berry',p.x,p.y,{sway}))spriteBush(o.x,o.y,false);
+  if(!SP.anim(ctx,'bush_berry_sway',elapsed,p.x,p.y,{phase:ph(o.x,o.y,1.6)}))spriteBush(o.x,o.y,false);
+}
+
+// Decorative flora are static crops from the environment plant sheet; each is grounded at its measured bbox bottom.
+function drawFlora(o){
+  const p=screenPos(o.x,o.y),id=o.flora||'flora_fern_small';
+  const radius=id==='flora_fern_small'?9:id.includes('mushroom')?13:17;
+  SP.shadow(ctx,p.x,p.y,radius,.18);
+  if(!SP.still(ctx,id,p.x,p.y,{flip:!!o.flip,scale:o.scale||1})){
+    const w=radius*1.5;pixel(Math.round(p.x-w/2),Math.round(p.y-radius),w,radius,C.leaf);
+  }
 }
 
 function drawCrystal(o){
@@ -410,6 +418,11 @@ function drawDeer(d){
 // Campfire Animation (campfire) + Fence Set (fence_set) + Structures
 function drawStruct(s){
   const p=screenPos(s.x,s.y);
+  if(s.kind==='world_tree'||s.kind==='ancient'){
+    const key=s.kind==='world_tree'?'world_tree_awake':'world_tree_idle';
+    SP.shadow(ctx,p.x,p.y,s.kind==='world_tree'?82:52,.24);
+    if(SP.anim(ctx,key,elapsed,p.x,p.y,{phase:ph(s.x,s.y,2.5),scale:s.kind==='world_tree'?1.25:1.0}))return;
+  }
   if(s.kind==='campfire'){
     SP.shadow(ctx,p.x,p.y,18);
     SP.still(ctx,'item_log',p.x-9,p.y+1,{});
@@ -536,7 +549,7 @@ function draw(){
     for(let i=0;i<renderQueue.length;i++){
       const item=renderQueue[i],o=item.o;
       switch(item.t){
-        case 0:drawTree(o.x,o.y,false,(hash(o.y,o.x)&1)===1,o.variant);break;
+        case 0:if(o.kind==='flora')drawFlora(o);else drawTree(o.x,o.y,false,(hash(o.y,o.x)&1)===1,o.variant);break;
         case 1:
           if(o.kind==='tree')drawTree(o.x,o.y,o.charges===0,(hash(o.y,o.x)&1)===1,o.variant);
           else if(o.kind==='rock')drawRock(o);

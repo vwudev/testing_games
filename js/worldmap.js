@@ -404,6 +404,13 @@ class WorldMap{
     // Perimeter Scenic Trees (Small / Medium / Large Sway Animations)
     for(let i=0;i<30;i++){const p=freeInZone(5,95,6,94,4.4);if(p)this.decor.push({...p,kind:'tree',variant:i%3});}
 
+    // World flora from plant_and_shrub_variants_sheet.webp (measured static crops).
+    const floraTypes=['flora_fern_small','flora_fern_large','flora_yellow_flower','flora_purple_flower','flora_wildflowers','flora_mushroom_red','flora_mushroom_brown','flora_mushroom_glow'];
+    for(let i=0;i<72;i++){
+      const p=freeInZone(6,94,7,94,1.7);
+      if(p)this.decor.push({...p,kind:'flora',flora:floraTypes[i%floraTypes.length],scale:i%9===0?1.12:1,flip:(i&1)===1});
+    }
+
     // Crystal Ore Veins (South Crystal Bank & Northern Foothills)
     const crystalSpots=[
       [43,72],[57,72],[47,77],[53,79],[37,75],[63,75],
