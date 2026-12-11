@@ -1,0 +1,14 @@
+{
+  "anims": 146,
+  "stills": 172,
+  "npcSheets": 7,
+  "npcRows": 104,
+  "terrain": {
+    "grass": 30,
+    "grass2": 20,
+    "dirt": 40,
+    "stone": 10,
+    "water": 32
+  },
+  "errors": []
+}

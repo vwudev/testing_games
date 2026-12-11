@@ -1,0 +1,149 @@
+{
+  "status": "188/188 assets",
+  "geometry": [
+    {
+      "id": "player_chop_right",
+      "loaded": true,
+      "frame": [
+        512,
+        512
+      ],
+      "grid": [
+        8,
+        8,
+        0
+      ],
+      "mode": "once",
+      "source": [
+        4096,
+        1024
+      ]
+    },
+    {
+      "id": "player_chop_left",
+      "loaded": true,
+      "frame": [
+        512,
+        512
+      ],
+      "grid": [
+        8,
+        8,
+        1
+      ],
+      "mode": "once",
+      "source": [
+        4096,
+        1024
+      ]
+    },
+    {
+      "id": "player_mine_right",
+      "loaded": true,
+      "frame": [
+        512,
+        512
+      ],
+      "grid": [
+        8,
+        8,
+        0
+      ],
+      "mode": "once",
+      "source": [
+        4096,
+        1024
+      ]
+    },
+    {
+      "id": "player_mine_left",
+      "loaded": true,
+      "frame": [
+        512,
+        512
+      ],
+      "grid": [
+        8,
+        8,
+        1
+      ],
+      "mode": "once",
+      "source": [
+        4096,
+        1024
+      ]
+    },
+    {
+      "id": "player_fish_cast",
+      "loaded": true,
+      "frame": [
+        704,
+        704
+      ],
+      "grid": [
+        8,
+        8,
+        0
+      ],
+      "mode": "once",
+      "source": [
+        5632,
+        704
+      ]
+    },
+    {
+      "id": "player_fish_loop",
+      "loaded": true,
+      "frame": [
+        704,
+        704
+      ],
+      "grid": [
+        8,
+        8,
+        0
+      ],
+      "mode": "loop",
+      "source": [
+        5632,
+        704
+      ]
+    },
+    {
+      "id": "player_gather_berry",
+      "loaded": true,
+      "frame": [
+        704,
+        704
+      ],
+      "grid": [
+        8,
+        8,
+        0
+      ],
+      "mode": "once",
+      "source": [
+        5632,
+        704
+      ]
+    },
+    {
+      "id": "player_attack_sword",
+      "loaded": true,
+      "frame": [
+        512,
+        512
+      ],
+      "grid": [
+        8,
+        16,
+        0
+      ],
+      "mode": "once",
+      "source": [
+        4096,
+        1024
+      ]
+    }
+  ]
+}
