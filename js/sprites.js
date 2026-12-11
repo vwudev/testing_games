@@ -13,10 +13,11 @@ S.variant=function(id,kind){const key=id+':'+kind;if(VAR[key])return VAR[key];co
 S.still=function(ctx,id,x,y,o){
   o=o||{};const s=(o.variant&&S.variant(id,o.variant))||A.still(id);if(!s)return false;const e=s.e,k=(o.scale||1)/(e.scale||1),w=e.w*k,h=e.h*k,sx=e.sx||0,sy=e.sy||0,sw=e.sw||e.w,sh=e.sh||e.h;
   ctx.imageSmoothingEnabled=false;
-  if(!o.flip&&o.alpha==null&&!o.filter){ctx.drawImage(s.im,sx,sy,sw,sh,Math.round(x)-e.ax*k,Math.round(y)-e.ay*k,w,h);return true;} // fast path: no save/restore
+  if(!o.flip&&o.alpha==null&&!o.filter&&o.sway==null){ctx.drawImage(s.im,sx,sy,sw,sh,Math.round(x)-e.ax*k,Math.round(y)-e.ay*k,w,h);return true;} // fast path: no save/restore
   const f=o.flip?-1:1;
   ctx.save();if(o.alpha!=null)ctx.globalAlpha=o.alpha;if(o.filter&&'filter' in ctx)ctx.filter=o.filter;
-  ctx.translate(Math.round(x),Math.round(y));if(f<0)ctx.scale(-1,1);
+  ctx.translate(Math.round(x),Math.round(y));if(o.sway!=null)ctx.rotate(Number(o.sway)||0);if(f<0)ctx.scale(-1,1);
+  ctx.imageSmoothingEnabled=false;
   ctx.drawImage(s.im,sx,sy,sw,sh,-e.ax*k,-e.ay*k,w,h);ctx.restore();return true;
 };
 // Draw frame of an animation. t = seconds; o.phase offsets the loop.

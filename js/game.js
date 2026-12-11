@@ -258,30 +258,30 @@ function drawTree(x,y,depleted,flip,variant=1){
 }
 
 function drawRock(o){
-  const p=screenPos(o.x,o.y),d=o.charges===0,flip=(hash(o.x,o.y)&1)===1;
-  SP.shadow(ctx,p.x,p.y,d?10:22);
-  if(!SP.anim(ctx,'ore_item_set',0,p.x,p.y,d?{cell:0,scale:.55,variant:'dim'}:{cell:0,flip}))
-    if(!SP.still(ctx,'rock_boulder',p.x,p.y,d?{scale:.45,variant:'dim'}:{flip}))spriteRock(o.x,o.y,d);
+  const p=screenPos(o.x,o.y),stage=Math.max(0,Math.min(3,3-(o.charges||0))),flip=(hash(o.x,o.y)&1)===1;
+  SP.shadow(ctx,p.x,p.y,stage===3?10:22);
+  const id='ore_stone_stage_'+stage;
+  if(!SP.still(ctx,id,p.x,p.y,{flip,scale:stage===3?.9:1}))spriteRock(o.x,o.y,stage===3);
 }
 
-// Berry Bush Animation (bush_sway)
+// Berry shrub source art has static plant variants, not a dedicated berry-bearing animation strip.
+// Animate the intact shrub with a subtle anchored sway; depleted state uses the measured short plant crop.
 function drawBush(o){
-  const p=screenPos(o.x,o.y),d=o.charges===0;SP.shadow(ctx,p.x,p.y,d?18:24);
+  const p=screenPos(o.x,o.y),d=o.charges===0;SP.shadow(ctx,p.x,p.y,d?12:24);
   if(d){
-    if(!SP.anim(ctx,'bush_sway',0,p.x,p.y,{cell:0,scale:.82,alpha:.78,variant:'grey'}))
-      if(!SP.still(ctx,'bush_berry',p.x,p.y,{scale:.85,alpha:.8,variant:'grey'}))spriteBush(o.x,o.y,true);
+    if(!SP.still(ctx,'bush_berry_depleted',p.x,p.y,{alpha:.9}))spriteBush(o.x,o.y,true);
     return;
   }
-  if(!SP.anim(ctx,'bush_sway',elapsed,p.x,p.y,{phase:ph(o.x,o.y,4)}))
-    if(!SP.still(ctx,'bush_berry',p.x,p.y))spriteBush(o.x,o.y,false);
+  const sway=Math.sin(elapsed*2.15+ph(o.x,o.y,6))*0.035;
+  if(!SP.still(ctx,'bush_berry',p.x,p.y,{sway}))spriteBush(o.x,o.y,false);
 }
 
 function drawCrystal(o){
-  const p=screenPos(o.x,o.y),d=o.charges===0,flip=(hash(o.x,o.y)&1)===1;
-  SP.shadow(ctx,p.x,p.y,d?12:26);
-  if(!d)SP.glow(ctx,p.x,p.y-22,44,.13+.05*Math.sin(elapsed*3+o.x),'rgba(110,235,225,1)');
-  if(!SP.anim(ctx,'ore_item_set',0,p.x,p.y,d?{cell:1,scale:.6,variant:'grey'}:{cell:1,flip}))
-    if(!SP.still(ctx,'crystal_ore',p.x,p.y,d?{scale:.6,variant:'grey'}:{flip}))spriteCrystal(o.x,o.y,d);
+  const p=screenPos(o.x,o.y),stage=Math.max(0,Math.min(3,3-(o.charges||0))),flip=(hash(o.x,o.y)&1)===1;
+  SP.shadow(ctx,p.x,p.y,stage===3?10:26);
+  if(stage<3)SP.glow(ctx,p.x,p.y-22,44,.13+.05*Math.sin(elapsed*3+o.x),'rgba(110,235,225,1)');
+  const id='ore_crystal_stage_'+stage;
+  if(!SP.still(ctx,id,p.x,p.y,{flip,scale:stage===3?.9:1}))spriteCrystal(o.x,o.y,stage===3);
 }
 
 function drawFarmPlot(fp){
