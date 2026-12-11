@@ -1,0 +1,9832 @@
+{
+ "composites": [
+  {
+   "file": "animals/animals_atlas_01.webp",
+   "size": [
+    7505,
+    2932
+   ],
+   "atlas_json_size": [
+    7505,
+    2932
+   ],
+   "regions": [
+    {
+     "asset": "animals/deer_sprite_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      2688,
+      1512
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.9,
+     "rgb_max_diff": 69,
+     "anchor": [
+      1344.0,
+      1512
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/rabbit_sprite_sheet.webp",
+     "xywh": [
+      2700,
+      4,
+      2688,
+      1512
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.45,
+     "rgb_max_diff": 57,
+     "anchor": [
+      1344.0,
+      1512
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/animal_sprite_sheet_01.webp",
+     "xywh": [
+      5396,
+      4,
+      1493,
+      640
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.02,
+     "rgb_max_diff": 63,
+     "anchor": [
+      746.5,
+      640
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/animal_sprite_sheet_02.webp",
+     "xywh": [
+      4,
+      1524,
+      1493,
+      640
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.53,
+     "rgb_max_diff": 48,
+     "anchor": [
+      746.5,
+      640
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/animal_sprite_sheet_03.webp",
+     "xywh": [
+      1505,
+      1524,
+      1493,
+      640
+     ],
+     "exact_match": false,
+     "alpha_exact": true,
+     "rgb_mean_diff": 10.26,
+     "rgb_max_diff": 63,
+     "anchor": [
+      746.5,
+      640
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/animal_sprite_sheet_04.webp",
+     "xywh": [
+      3006,
+      1524,
+      1493,
+      640
+     ],
+     "exact_match": false,
+     "alpha_exact": true,
+     "rgb_mean_diff": 8.44,
+     "rgb_max_diff": 58,
+     "anchor": [
+      746.5,
+      640
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/animal_sprite_sheet_05.webp",
+     "xywh": [
+      4507,
+      1524,
+      1493,
+      640
+     ],
+     "exact_match": false,
+     "alpha_exact": true,
+     "rgb_mean_diff": 9.19,
+     "rgb_max_diff": 61,
+     "anchor": [
+      746.5,
+      640
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/aquatic_creature_swim_sheet.webp",
+     "xywh": [
+      6008,
+      1524,
+      1493,
+      640
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.39,
+     "rgb_max_diff": 57,
+     "anchor": [
+      746.5,
+      640
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/animal_sprite_sheet_07.webp",
+     "xywh": [
+      4,
+      2172,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.68,
+     "rgb_max_diff": 51,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/chicken_sprite_sheet.webp",
+     "xywh": [
+      1356,
+      2172,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.29,
+     "rgb_max_diff": 79,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "animals/fox_sprite_sheet.webp",
+     "xywh": [
+      2708,
+      2172,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.81,
+     "rgb_max_diff": 81,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "buildings/buildings_atlas_01.webp",
+   "size": [
+    2320,
+    872
+   ],
+   "atlas_json_size": [
+    2320,
+    872
+   ],
+   "regions": [
+    {
+     "asset": "buildings/building_parts_bridges_doors_windows_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.28,
+     "rgb_max_diff": 50,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "buildings/village_house_variants_sheet.webp",
+     "xywh": [
+      1164,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.6,
+     "rgb_max_diff": 53,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "environment/environment_atlas_01.webp",
+   "size": [
+    8112,
+    1636
+   ],
+   "atlas_json_size": [
+    8112,
+    1636
+   ],
+   "regions": [
+    {
+     "asset": "environment/broadleaf_tree_canopy_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.49,
+     "rgb_max_diff": 55,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "environment/conifer_tree_sheet.webp",
+     "xywh": [
+      1356,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.91,
+     "rgb_max_diff": 48,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "environment/deciduous_tree_sheet.webp",
+     "xywh": [
+      2708,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.41,
+     "rgb_max_diff": 69,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "environment/glowing_tree_and_foliage_sheet.webp",
+     "xywh": [
+      4060,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.33,
+     "rgb_max_diff": 66,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "environment/plant_and_shrub_variants_sheet.webp",
+     "xywh": [
+      5412,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.04,
+     "rgb_max_diff": 57,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "environment/tree_top_variants_sheet.webp",
+     "xywh": [
+      6764,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.87,
+     "rgb_max_diff": 56,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "environment/ground_terrain_tiles.webp",
+     "xywh": [
+      4,
+      768,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.19,
+     "rgb_max_diff": 56,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "environment/water_terrain_tiles.webp",
+     "xywh": [
+      1164,
+      768,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.54,
+     "rgb_max_diff": 60,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "furniture/furniture_atlas_01.webp",
+   "size": [
+    1160,
+    872
+   ],
+   "atlas_json_size": [
+    1160,
+    872
+   ],
+   "regions": [
+    {
+     "asset": "furniture/furniture_and_workstations_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.83,
+     "rgb_max_diff": 52,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "interactive/interactive_atlas_01.webp",
+   "size": [
+    2320,
+    872
+   ],
+   "atlas_json_size": [
+    2320,
+    872
+   ],
+   "regions": [
+    {
+     "asset": "interactive/lamps_portals_and_special_props_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.97,
+     "rgb_max_diff": 52,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "interactive/world_interaction_props_sheet.webp",
+     "xywh": [
+      1164,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.09,
+     "rgb_max_diff": 54,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "items/items_atlas_01.webp",
+   "size": [
+    1160,
+    872
+   ],
+   "atlas_json_size": [
+    1160,
+    872
+   ],
+   "regions": [
+    {
+     "asset": "items/general_items_and_props_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.39,
+     "rgb_max_diff": 51,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "npc/npc_atlas_01.webp",
+   "size": [
+    7184,
+    5328
+   ],
+   "atlas_json_size": [
+    7184,
+    5328
+   ],
+   "regions": [
+    {
+     "asset": "npc/npc_character_sheet_02.webp",
+     "xywh": [
+      4,
+      4,
+      1408,
+      2816
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.91,
+     "rgb_max_diff": 91,
+     "anchor": [
+      704.0,
+      2816
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "npc/npc_character_sheet_03.webp",
+     "xywh": [
+      1420,
+      4,
+      1408,
+      2816
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.13,
+     "rgb_max_diff": 77,
+     "anchor": [
+      704.0,
+      2816
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "npc/npc_character_sheet_05.webp",
+     "xywh": [
+      2836,
+      4,
+      1408,
+      2816
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.58,
+     "rgb_max_diff": 72,
+     "anchor": [
+      704.0,
+      2816
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "npc/npc_character_sheet_06.webp",
+     "xywh": [
+      4252,
+      4,
+      1408,
+      2816
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 7.0,
+     "rgb_max_diff": 71,
+     "anchor": [
+      704.0,
+      2816
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "npc/npc_character_sheet_01.webp",
+     "xywh": [
+      5668,
+      4,
+      1512,
+      2688
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.84,
+     "rgb_max_diff": 65,
+     "anchor": [
+      756.0,
+      2688
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "npc/npc_character_sheet_04.webp",
+     "xywh": [
+      4,
+      2828,
+      1664,
+      2496
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.66,
+     "rgb_max_diff": 78,
+     "anchor": [
+      832.0,
+      2496
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "npc/npc_character_sheet_07.webp",
+     "xywh": [
+      1676,
+      2828,
+      1664,
+      2496
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.64,
+     "rgb_max_diff": 78,
+     "anchor": [
+      832.0,
+      2496
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "npc/monster_creature_sheet.webp",
+     "xywh": [
+      3348,
+      2828,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.29,
+     "rgb_max_diff": 59,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "player/player_atlas_01.webp",
+   "size": [
+    7576,
+    7736
+   ],
+   "atlas_json_size": [
+    7576,
+    7736
+   ],
+   "regions": [
+    {
+     "asset": "player/player_character_sheet_03.webp",
+     "xywh": [
+      4,
+      4,
+      5632,
+      704
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.74,
+     "rgb_max_diff": 67,
+     "anchor": [
+      2816.0,
+      704
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_05.webp",
+     "xywh": [
+      4,
+      716,
+      5632,
+      704
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.72,
+     "rgb_max_diff": 69,
+     "anchor": [
+      2816.0,
+      704
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_06.webp",
+     "xywh": [
+      4,
+      1428,
+      5632,
+      704
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.75,
+     "rgb_max_diff": 75,
+     "anchor": [
+      2816.0,
+      704
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_08.webp",
+     "xywh": [
+      4,
+      2140,
+      5632,
+      704
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.93,
+     "rgb_max_diff": 69,
+     "anchor": [
+      2816.0,
+      704
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_02.webp",
+     "xywh": [
+      4,
+      2852,
+      4096,
+      1024
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.56,
+     "rgb_max_diff": 72,
+     "anchor": [
+      2048.0,
+      1024
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_07.webp",
+     "xywh": [
+      4,
+      3884,
+      4096,
+      1024
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.93,
+     "rgb_max_diff": 70,
+     "anchor": [
+      2048.0,
+      1024
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_09.webp",
+     "xywh": [
+      4,
+      4916,
+      4096,
+      1024
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.64,
+     "rgb_max_diff": 70,
+     "anchor": [
+      2048.0,
+      1024
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_01.webp",
+     "xywh": [
+      4108,
+      4916,
+      1408,
+      2816
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.98,
+     "rgb_max_diff": 71,
+     "anchor": [
+      704.0,
+      2816
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "player/player_character_sheet_04.webp",
+     "xywh": [
+      5524,
+      4916,
+      2048,
+      2048
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 6.41,
+     "rgb_max_diff": 70,
+     "anchor": [
+      1024.0,
+      2048
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "resources/resources_atlas_01.webp",
+   "size": [
+    1352,
+    764
+   ],
+   "atlas_json_size": [
+    1352,
+    764
+   ],
+   "regions": [
+    {
+     "asset": "resources/rock_ore_and_crystal_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.4,
+     "rgb_max_diff": 56,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "structures/structures_atlas_01.webp",
+   "size": [
+    1160,
+    872
+   ],
+   "atlas_json_size": [
+    1160,
+    872
+   ],
+   "regions": [
+    {
+     "asset": "structures/fences_walls_and_floor_tiles_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.78,
+     "rgb_max_diff": 53,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  },
+  {
+   "file": "vfx/vfx_atlas_01.webp",
+   "size": [
+    2512,
+    872
+   ],
+   "atlas_json_size": [
+    2512,
+    872
+   ],
+   "regions": [
+    {
+     "asset": "vfx/fire_and_flame_effects_sheet.webp",
+     "xywh": [
+      4,
+      4,
+      1344,
+      756
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 4.66,
+     "rgb_max_diff": 47,
+     "anchor": [
+      672.0,
+      756
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    },
+    {
+     "asset": "vfx/magic_and_particle_effects_sheet.webp",
+     "xywh": [
+      1356,
+      4,
+      1152,
+      864
+     ],
+     "exact_match": true,
+     "alpha_exact": true,
+     "rgb_mean_diff": 5.81,
+     "rgb_max_diff": 57,
+     "anchor": [
+      576.0,
+      864
+     ],
+     "frame_layout": "preserved_intact_not_sliced"
+    }
+   ],
+   "dims_match_json": true,
+   "out_of_bounds": [],
+   "overlaps": []
+  }
+ ],
+ "sheets": [
+  {
+   "file": "buildings/building_parts_bridges_doors_windows_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 29,
+   "tiny_artifacts": 4,
+   "edge_touching": 0,
+   "ground": 8,
+   "components": [
+    {
+     "bbox": [
+      15,
+      12,
+      147,
+      14
+     ],
+     "area": 1277,
+     "anchor": [
+      88.5,
+      19.0
+     ],
+     "footprint_w": 146,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.621
+    },
+    {
+     "bbox": [
+      36,
+      35,
+      221,
+      114
+     ],
+     "area": 11662,
+     "anchor": [
+      146.5,
+      92.0
+     ],
+     "footprint_w": 20,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.463
+    },
+    {
+     "bbox": [
+      304,
+      42,
+      149,
+      105
+     ],
+     "area": 7348,
+     "anchor": [
+      383.0,
+      147
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.47
+    },
+    {
+     "bbox": [
+      461,
+      55,
+      143,
+      59
+     ],
+     "area": 5117,
+     "anchor": [
+      532.5,
+      84.5
+     ],
+     "footprint_w": 25,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.606
+    },
+    {
+     "bbox": [
+      612,
+      65,
+      143,
+      62
+     ],
+     "area": 5045,
+     "anchor": [
+      683.5,
+      96.0
+     ],
+     "footprint_w": 21,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.569
+    },
+    {
+     "bbox": [
+      791,
+      22,
+      337,
+      125
+     ],
+     "area": 19637,
+     "anchor": [
+      959.5,
+      84.5
+     ],
+     "footprint_w": 86,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.466
+    },
+    {
+     "bbox": [
+      27,
+      151,
+      246,
+      132
+     ],
+     "area": 18693,
+     "anchor": [
+      150.0,
+      217.0
+     ],
+     "footprint_w": 61,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.576
+    },
+    {
+     "bbox": [
+      327,
+      147,
+      366,
+      136
+     ],
+     "area": 17521,
+     "anchor": [
+      510.0,
+      215.0
+     ],
+     "footprint_w": 66,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.352
+    },
+    {
+     "bbox": [
+      15,
+      300,
+      420,
+      13
+     ],
+     "area": 3471,
+     "anchor": [
+      225.0,
+      306.5
+     ],
+     "footprint_w": 420,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.636
+    },
+    {
+     "bbox": [
+      93,
+      325,
+      90,
+      100
+     ],
+     "area": 8105,
+     "anchor": [
+      138.0,
+      425
+     ],
+     "footprint_w": 82,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.901
+    },
+    {
+     "bbox": [
+      381,
+      325,
+      91,
+      110
+     ],
+     "area": 8355,
+     "anchor": [
+      428.0,
+      435
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.835
+    },
+    {
+     "bbox": [
+      664,
+      325,
+      108,
+      111
+     ],
+     "area": 9671,
+     "anchor": [
+      758.5,
+      436
+     ],
+     "footprint_w": 23,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.807
+    },
+    {
+     "bbox": [
+      898,
+      360,
+      18,
+      45
+     ],
+     "area": 622,
+     "anchor": [
+      907.5,
+      405
+     ],
+     "footprint_w": 15,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.768
+    },
+    {
+     "bbox": [
+      928,
+      341,
+      55,
+      82
+     ],
+     "area": 4186,
+     "anchor": [
+      956.0,
+      423
+     ],
+     "footprint_w": 54,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.928
+    },
+    {
+     "bbox": [
+      996,
+      325,
+      90,
+      100
+     ],
+     "area": 4369,
+     "anchor": [
+      1041.0,
+      425
+     ],
+     "footprint_w": 82,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.485
+    },
+    {
+     "bbox": [
+      85,
+      449,
+      106,
+      118
+     ],
+     "area": 11840,
+     "anchor": [
+      138.0,
+      567
+     ],
+     "footprint_w": 106,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.947
+    },
+    {
+     "bbox": [
+      373,
+      448,
+      107,
+      126
+     ],
+     "area": 12138,
+     "anchor": [
+      426.5,
+      574
+     ],
+     "footprint_w": 107,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.9
+    },
+    {
+     "bbox": [
+      658,
+      448,
+      108,
+      119
+     ],
+     "area": 10203,
+     "anchor": [
+      712.0,
+      567
+     ],
+     "footprint_w": 108,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.794
+    },
+    {
+     "bbox": [
+      946,
+      447,
+      116,
+      120
+     ],
+     "area": 10056,
+     "anchor": [
+      1004.0,
+      567
+     ],
+     "footprint_w": 116,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.722
+    },
+    {
+     "bbox": [
+      40,
+      586,
+      203,
+      124
+     ],
+     "area": 21605,
+     "anchor": [
+      141.5,
+      710
+     ],
+     "footprint_w": 203,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.858
+    },
+    {
+     "bbox": [
+      329,
+      586,
+      204,
+      124
+     ],
+     "area": 20239,
+     "anchor": [
+      430.5,
+      710
+     ],
+     "footprint_w": 203,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.8
+    },
+    {
+     "bbox": [
+      619,
+      586,
+      204,
+      124
+     ],
+     "area": 18774,
+     "anchor": [
+      720.5,
+      710
+     ],
+     "footprint_w": 203,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.742
+    },
+    {
+     "bbox": [
+      872,
+      610,
+      85,
+      94
+     ],
+     "area": 5040,
+     "anchor": [
+      915.0,
+      704
+     ],
+     "footprint_w": 84,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.631
+    },
+    {
+     "bbox": [
+      966,
+      591,
+      119,
+      119
+     ],
+     "area": 5247,
+     "anchor": [
+      1025.5,
+      710
+     ],
+     "footprint_w": 119,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.371
+    },
+    {
+     "bbox": [
+      1094,
+      607,
+      45,
+      95
+     ],
+     "area": 1525,
+     "anchor": [
+      1117.5,
+      702
+     ],
+     "footprint_w": 43,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.357
+    },
+    {
+     "bbox": [
+      37,
+      730,
+      200,
+      125
+     ],
+     "area": 22182,
+     "anchor": [
+      136.5,
+      855
+     ],
+     "footprint_w": 197,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.887
+    },
+    {
+     "bbox": [
+      325,
+      724,
+      201,
+      131
+     ],
+     "area": 22206,
+     "anchor": [
+      425.0,
+      855
+     ],
+     "footprint_w": 198,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.843
+    },
+    {
+     "bbox": [
+      614,
+      730,
+      201,
+      125
+     ],
+     "area": 21517,
+     "anchor": [
+      713.5,
+      855
+     ],
+     "footprint_w": 197,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.856
+    },
+    {
+     "bbox": [
+      904,
+      720,
+      200,
+      135
+     ],
+     "area": 20133,
+     "anchor": [
+      1003.0,
+      855
+     ],
+     "footprint_w": 196,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.746
+    }
+   ]
+  },
+  {
+   "file": "buildings/village_house_variants_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 19,
+   "tiny_artifacts": 2,
+   "edge_touching": 0,
+   "ground": 3,
+   "components": [
+    {
+     "bbox": [
+      14,
+      11,
+      99,
+      14
+     ],
+     "area": 869,
+     "anchor": [
+      63.5,
+      18.0
+     ],
+     "footprint_w": 99,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.627
+    },
+    {
+     "bbox": [
+      51,
+      39,
+      184,
+      158
+     ],
+     "area": 20682,
+     "anchor": [
+      128.5,
+      197
+     ],
+     "footprint_w": 113,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.711
+    },
+    {
+     "bbox": [
+      324,
+      25,
+      208,
+      178
+     ],
+     "area": 26723,
+     "anchor": [
+      414.5,
+      203
+     ],
+     "footprint_w": 151,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.722
+    },
+    {
+     "bbox": [
+      619,
+      28,
+      201,
+      176
+     ],
+     "area": 25055,
+     "anchor": [
+      708.0,
+      204
+     ],
+     "footprint_w": 102,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.708
+    },
+    {
+     "bbox": [
+      889,
+      13,
+      229,
+      202
+     ],
+     "area": 32623,
+     "anchor": [
+      982.0,
+      215
+     ],
+     "footprint_w": 144,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.705
+    },
+    {
+     "bbox": [
+      14,
+      227,
+      254,
+      196
+     ],
+     "area": 27468,
+     "anchor": [
+      136.0,
+      423
+     ],
+     "footprint_w": 100,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.552
+    },
+    {
+     "bbox": [
+      302,
+      237,
+      259,
+      179
+     ],
+     "area": 27491,
+     "anchor": [
+      437.0,
+      416
+     ],
+     "footprint_w": 178,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.593
+    },
+    {
+     "bbox": [
+      604,
+      214,
+      227,
+      202
+     ],
+     "area": 27165,
+     "anchor": [
+      707.0,
+      416
+     ],
+     "footprint_w": 156,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.592
+    },
+    {
+     "bbox": [
+      878,
+      228,
+      260,
+      200
+     ],
+     "area": 33466,
+     "anchor": [
+      1011.0,
+      428
+     ],
+     "footprint_w": 98,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.644
+    },
+    {
+     "bbox": [
+      13,
+      443,
+      106,
+      13
+     ],
+     "area": 935,
+     "anchor": [
+      66.0,
+      449.5
+     ],
+     "footprint_w": 106,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.679
+    },
+    {
+     "bbox": [
+      23,
+      452,
+      254,
+      187
+     ],
+     "area": 30219,
+     "anchor": [
+      138.0,
+      639
+     ],
+     "footprint_w": 132,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.636
+    },
+    {
+     "bbox": [
+      321,
+      446,
+      218,
+      194
+     ],
+     "area": 30937,
+     "anchor": [
+      412.0,
+      640
+     ],
+     "footprint_w": 108,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.732
+    },
+    {
+     "bbox": [
+      603,
+      454,
+      239,
+      177
+     ],
+     "area": 26417,
+     "anchor": [
+      711.5,
+      631
+     ],
+     "footprint_w": 123,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.624
+    },
+    {
+     "bbox": [
+      894,
+      449,
+      224,
+      187
+     ],
+     "area": 27669,
+     "anchor": [
+      995.0,
+      636
+     ],
+     "footprint_w": 104,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.661
+    },
+    {
+     "bbox": [
+      13,
+      658,
+      65,
+      14
+     ],
+     "area": 557,
+     "anchor": [
+      45.5,
+      665.0
+     ],
+     "footprint_w": 64,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.612
+    },
+    {
+     "bbox": [
+      49,
+      658,
+      190,
+      204
+     ],
+     "area": 20542,
+     "anchor": [
+      144.0,
+      862
+     ],
+     "footprint_w": 72,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.53
+    },
+    {
+     "bbox": [
+      370,
+      663,
+      127,
+      190
+     ],
+     "area": 18052,
+     "anchor": [
+      429.5,
+      853
+     ],
+     "footprint_w": 95,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.748
+    },
+    {
+     "bbox": [
+      614,
+      661,
+      216,
+      191
+     ],
+     "area": 22811,
+     "anchor": [
+      738.0,
+      852
+     ],
+     "footprint_w": 84,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.553
+    },
+    {
+     "bbox": [
+      886,
+      673,
+      242,
+      177
+     ],
+     "area": 27289,
+     "anchor": [
+      997.0,
+      850
+     ],
+     "footprint_w": 152,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.637
+    }
+   ]
+  },
+  {
+   "file": "furniture/furniture_and_workstations_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 19,
+   "tiny_artifacts": 0,
+   "edge_touching": 0,
+   "ground": 1,
+   "components": [
+    {
+     "bbox": [
+      62,
+      49,
+      163,
+      137
+     ],
+     "area": 11148,
+     "anchor": [
+      133.5,
+      186
+     ],
+     "footprint_w": 17,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.499
+    },
+    {
+     "bbox": [
+      388,
+      42,
+      88,
+      141
+     ],
+     "area": 6599,
+     "anchor": [
+      434.0,
+      183
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.532
+    },
+    {
+     "bbox": [
+      619,
+      21,
+      203,
+      184
+     ],
+     "area": 20261,
+     "anchor": [
+      740.0,
+      205
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.542
+    },
+    {
+     "bbox": [
+      950,
+      19,
+      116,
+      186
+     ],
+     "area": 17064,
+     "anchor": [
+      976.0,
+      205
+     ],
+     "footprint_w": 48,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.791
+    },
+    {
+     "bbox": [
+      82,
+      227,
+      125,
+      197
+     ],
+     "area": 18749,
+     "anchor": [
+      116.5,
+      424
+     ],
+     "footprint_w": 49,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.761
+    },
+    {
+     "bbox": [
+      357,
+      225,
+      149,
+      198
+     ],
+     "area": 18803,
+     "anchor": [
+      408.0,
+      423
+     ],
+     "footprint_w": 68,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.637
+    },
+    {
+     "bbox": [
+      622,
+      242,
+      196,
+      167
+     ],
+     "area": 19915,
+     "anchor": [
+      675.0,
+      409
+     ],
+     "footprint_w": 50,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.608
+    },
+    {
+     "bbox": [
+      888,
+      256,
+      239,
+      162
+     ],
+     "area": 21619,
+     "anchor": [
+      1008.5,
+      418
+     ],
+     "footprint_w": 55,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.558
+    },
+    {
+     "bbox": [
+      83,
+      444,
+      124,
+      194
+     ],
+     "area": 18074,
+     "anchor": [
+      117.0,
+      638
+     ],
+     "footprint_w": 52,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.751
+    },
+    {
+     "bbox": [
+      379,
+      472,
+      104,
+      148
+     ],
+     "area": 8028,
+     "anchor": [
+      431.5,
+      620
+     ],
+     "footprint_w": 37,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.522
+    },
+    {
+     "bbox": [
+      963,
+      451,
+      90,
+      177
+     ],
+     "area": 7769,
+     "anchor": [
+      1007.5,
+      628
+     ],
+     "footprint_w": 47,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.488
+    },
+    {
+     "bbox": [
+      684,
+      489,
+      88,
+      109
+     ],
+     "area": 6852,
+     "anchor": [
+      728.5,
+      598
+     ],
+     "footprint_w": 51,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.714
+    },
+    {
+     "bbox": [
+      51,
+      662,
+      192,
+      188
+     ],
+     "area": 20917,
+     "anchor": [
+      114.5,
+      850
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.579
+    },
+    {
+     "bbox": [
+      367,
+      691,
+      133,
+      151
+     ],
+     "area": 11153,
+     "anchor": [
+      441.5,
+      842
+     ],
+     "footprint_w": 91,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.555
+    },
+    {
+     "bbox": [
+      634,
+      657,
+      168,
+      198
+     ],
+     "area": 23181,
+     "anchor": [
+      696.5,
+      855
+     ],
+     "footprint_w": 61,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.697
+    },
+    {
+     "bbox": [
+      914,
+      667,
+      188,
+      183
+     ],
+     "area": 17025,
+     "anchor": [
+      984.0,
+      850
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.495
+    },
+    {
+     "bbox": [
+      136,
+      832,
+      16,
+      9
+     ],
+     "area": 76,
+     "anchor": [
+      141.5,
+      841
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.528
+    },
+    {
+     "bbox": [
+      155,
+      826,
+      19,
+      13
+     ],
+     "area": 106,
+     "anchor": [
+      167.5,
+      839
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.429
+    },
+    {
+     "bbox": [
+      181,
+      800,
+      45,
+      24
+     ],
+     "area": 436,
+     "anchor": [
+      203.5,
+      812.0
+     ],
+     "footprint_w": 12,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.404
+    }
+   ]
+  },
+  {
+   "file": "interactive/lamps_portals_and_special_props_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 37,
+   "tiny_artifacts": 3,
+   "edge_touching": 1,
+   "ground": 2,
+   "components": [
+    {
+     "bbox": [
+      29,
+      13,
+      134,
+      124
+     ],
+     "area": 7177,
+     "anchor": [
+      96.0,
+      137
+     ],
+     "footprint_w": 134,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.432
+    },
+    {
+     "bbox": [
+      217,
+      13,
+      143,
+      126
+     ],
+     "area": 10267,
+     "anchor": [
+      288.0,
+      139
+     ],
+     "footprint_w": 134,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.57
+    },
+    {
+     "bbox": [
+      407,
+      12,
+      142,
+      139
+     ],
+     "area": 15099,
+     "anchor": [
+      479.0,
+      151
+     ],
+     "footprint_w": 76,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.765
+    },
+    {
+     "bbox": [
+      638,
+      26,
+      68,
+      112
+     ],
+     "area": 4492,
+     "anchor": [
+      671.5,
+      138
+     ],
+     "footprint_w": 37,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.59
+    },
+    {
+     "bbox": [
+      830,
+      20,
+      75,
+      118
+     ],
+     "area": 5110,
+     "anchor": [
+      863.5,
+      138
+     ],
+     "footprint_w": 41,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.577
+    },
+    {
+     "bbox": [
+      1005,
+      0,
+      101,
+      138
+     ],
+     "area": 8991,
+     "anchor": [
+      1056.5,
+      138
+     ],
+     "footprint_w": 79,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.645
+    },
+    {
+     "bbox": [
+      21,
+      187,
+      150,
+      84
+     ],
+     "area": 7439,
+     "anchor": [
+      96.0,
+      271
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.59
+    },
+    {
+     "bbox": [
+      206,
+      189,
+      164,
+      81
+     ],
+     "area": 7320,
+     "anchor": [
+      288.0,
+      229.5
+     ],
+     "footprint_w": 39,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.551
+    },
+    {
+     "bbox": [
+      405,
+      187,
+      150,
+      84
+     ],
+     "area": 7633,
+     "anchor": [
+      480.0,
+      271
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.606
+    },
+    {
+     "bbox": [
+      620,
+      163,
+      104,
+      113
+     ],
+     "area": 4701,
+     "anchor": [
+      685.5,
+      276
+     ],
+     "footprint_w": 43,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.4
+    },
+    {
+     "bbox": [
+      813,
+      163,
+      103,
+      113
+     ],
+     "area": 4868,
+     "anchor": [
+      878.0,
+      276
+     ],
+     "footprint_w": 42,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.418
+    },
+    {
+     "bbox": [
+      860,
+      185,
+      38,
+      23
+     ],
+     "area": 232,
+     "anchor": [
+      893.5,
+      208
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.265
+    },
+    {
+     "bbox": [
+      1004,
+      180,
+      103,
+      96
+     ],
+     "area": 4588,
+     "anchor": [
+      1069.5,
+      276
+     ],
+     "footprint_w": 35,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.464
+    },
+    {
+     "bbox": [
+      41,
+      298,
+      117,
+      130
+     ],
+     "area": 10294,
+     "anchor": [
+      95.5,
+      428
+     ],
+     "footprint_w": 77,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.677
+    },
+    {
+     "bbox": [
+      233,
+      298,
+      118,
+      130
+     ],
+     "area": 10435,
+     "anchor": [
+      287.5,
+      428
+     ],
+     "footprint_w": 77,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.68
+    },
+    {
+     "bbox": [
+      425,
+      298,
+      117,
+      130
+     ],
+     "area": 10317,
+     "anchor": [
+      479.0,
+      428
+     ],
+     "footprint_w": 76,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.678
+    },
+    {
+     "bbox": [
+      617,
+      303,
+      115,
+      122
+     ],
+     "area": 5413,
+     "anchor": [
+      683.5,
+      425
+     ],
+     "footprint_w": 43,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.386
+    },
+    {
+     "bbox": [
+      803,
+      303,
+      123,
+      122
+     ],
+     "area": 5773,
+     "anchor": [
+      878.5,
+      425
+     ],
+     "footprint_w": 43,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.385
+    },
+    {
+     "bbox": [
+      1000,
+      303,
+      115,
+      123
+     ],
+     "area": 6054,
+     "anchor": [
+      1068.5,
+      426
+     ],
+     "footprint_w": 71,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.428
+    },
+    {
+     "bbox": [
+      21,
+      466,
+      152,
+      99
+     ],
+     "area": 6311,
+     "anchor": [
+      123.0,
+      565
+     ],
+     "footprint_w": 14,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.419
+    },
+    {
+     "bbox": [
+      212,
+      468,
+      153,
+      97
+     ],
+     "area": 7151,
+     "anchor": [
+      315.5,
+      565
+     ],
+     "footprint_w": 15,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.482
+    },
+    {
+     "bbox": [
+      585,
+      443,
+      176,
+      127
+     ],
+     "area": 10831,
+     "anchor": [
+      682.5,
+      570
+     ],
+     "footprint_w": 33,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.485
+    },
+    {
+     "bbox": [
+      777,
+      444,
+      176,
+      134
+     ],
+     "area": 12280,
+     "anchor": [
+      849.0,
+      578
+     ],
+     "footprint_w": 80,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.521
+    },
+    {
+     "bbox": [
+      430,
+      485,
+      99,
+      68
+     ],
+     "area": 4457,
+     "anchor": [
+      492.0,
+      553
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.662
+    },
+    {
+     "bbox": [
+      971,
+      484,
+      169,
+      84
+     ],
+     "area": 6679,
+     "anchor": [
+      1055.5,
+      526.0
+     ],
+     "footprint_w": 9,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.47
+    },
+    {
+     "bbox": [
+      62,
+      598,
+      71,
+      108
+     ],
+     "area": 4077,
+     "anchor": [
+      92.0,
+      706
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.532
+    },
+    {
+     "bbox": [
+      254,
+      595,
+      85,
+      111
+     ],
+     "area": 4735,
+     "anchor": [
+      284.0,
+      706
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.502
+    },
+    {
+     "bbox": [
+      445,
+      598,
+      86,
+      108
+     ],
+     "area": 4808,
+     "anchor": [
+      475.5,
+      706
+     ],
+     "footprint_w": 31,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.518
+    },
+    {
+     "bbox": [
+      605,
+      591,
+      134,
+      120
+     ],
+     "area": 11558,
+     "anchor": [
+      672.5,
+      711
+     ],
+     "footprint_w": 131,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.719
+    },
+    {
+     "bbox": [
+      797,
+      591,
+      136,
+      120
+     ],
+     "area": 12377,
+     "anchor": [
+      864.5,
+      711
+     ],
+     "footprint_w": 131,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.758
+    },
+    {
+     "bbox": [
+      989,
+      591,
+      134,
+      120
+     ],
+     "area": 11595,
+     "anchor": [
+      1056.5,
+      711
+     ],
+     "footprint_w": 131,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.721
+    },
+    {
+     "bbox": [
+      63,
+      732,
+      67,
+      126
+     ],
+     "area": 5366,
+     "anchor": [
+      95.5,
+      858
+     ],
+     "footprint_w": 47,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.636
+    },
+    {
+     "bbox": [
+      248,
+      732,
+      83,
+      126
+     ],
+     "area": 6913,
+     "anchor": [
+      288.0,
+      858
+     ],
+     "footprint_w": 48,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.661
+    },
+    {
+     "bbox": [
+      423,
+      720,
+      114,
+      139
+     ],
+     "area": 8880,
+     "anchor": [
+      479.5,
+      859
+     ],
+     "footprint_w": 49,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.56
+    },
+    {
+     "bbox": [
+      618,
+      734,
+      109,
+      125
+     ],
+     "area": 7313,
+     "anchor": [
+      672.5,
+      859
+     ],
+     "footprint_w": 49,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.537
+    },
+    {
+     "bbox": [
+      810,
+      734,
+      109,
+      125
+     ],
+     "area": 7325,
+     "anchor": [
+      864.5,
+      859
+     ],
+     "footprint_w": 49,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.538
+    },
+    {
+     "bbox": [
+      1001,
+      720,
+      109,
+      139
+     ],
+     "area": 10757,
+     "anchor": [
+      1055.5,
+      859
+     ],
+     "footprint_w": 53,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.71
+    }
+   ]
+  },
+  {
+   "file": "interactive/world_interaction_props_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 42,
+   "tiny_artifacts": 0,
+   "edge_touching": 0,
+   "ground": 0,
+   "components": [
+    {
+     "bbox": [
+      70,
+      39,
+      43,
+      148
+     ],
+     "area": 2900,
+     "anchor": [
+      92.0,
+      187
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.456
+    },
+    {
+     "bbox": [
+      163,
+      37,
+      67,
+      150
+     ],
+     "area": 4679,
+     "anchor": [
+      196.5,
+      187
+     ],
+     "footprint_w": 29,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.466
+    },
+    {
+     "bbox": [
+      271,
+      67,
+      73,
+      104
+     ],
+     "area": 5118,
+     "anchor": [
+      307.5,
+      171
+     ],
+     "footprint_w": 45,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.674
+    },
+    {
+     "bbox": [
+      537,
+      57,
+      84,
+      124
+     ],
+     "area": 5609,
+     "anchor": [
+      553.0,
+      181
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.538
+    },
+    {
+     "bbox": [
+      646,
+      68,
+      74,
+      117
+     ],
+     "area": 3596,
+     "anchor": [
+      682.5,
+      185
+     ],
+     "footprint_w": 27,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.415
+    },
+    {
+     "bbox": [
+      1024,
+      57,
+      81,
+      127
+     ],
+     "area": 5857,
+     "anchor": [
+      1038.0,
+      184
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.569
+    },
+    {
+     "bbox": [
+      439,
+      85,
+      67,
+      97
+     ],
+     "area": 3041,
+     "anchor": [
+      467.0,
+      182
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.468
+    },
+    {
+     "bbox": [
+      830,
+      114,
+      40,
+      69
+     ],
+     "area": 1880,
+     "anchor": [
+      850.0,
+      183
+     ],
+     "footprint_w": 22,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.681
+    },
+    {
+     "bbox": [
+      921,
+      83,
+      52,
+      86
+     ],
+     "area": 2394,
+     "anchor": [
+      955.5,
+      169
+     ],
+     "footprint_w": 29,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.535
+    },
+    {
+     "bbox": [
+      41,
+      315,
+      51,
+      68
+     ],
+     "area": 2942,
+     "anchor": [
+      66.0,
+      383
+     ],
+     "footprint_w": 36,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.848
+    },
+    {
+     "bbox": [
+      192,
+      281,
+      86,
+      112
+     ],
+     "area": 6963,
+     "anchor": [
+      253.0,
+      393
+     ],
+     "footprint_w": 36,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.723
+    },
+    {
+     "bbox": [
+      290,
+      303,
+      70,
+      87
+     ],
+     "area": 3958,
+     "anchor": [
+      338.0,
+      390
+     ],
+     "footprint_w": 44,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.65
+    },
+    {
+     "bbox": [
+      487,
+      286,
+      94,
+      106
+     ],
+     "area": 6842,
+     "anchor": [
+      517.0,
+      392
+     ],
+     "footprint_w": 38,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.687
+    },
+    {
+     "bbox": [
+      671,
+      313,
+      71,
+      76
+     ],
+     "area": 4078,
+     "anchor": [
+      706.0,
+      389
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.756
+    },
+    {
+     "bbox": [
+      799,
+      294,
+      101,
+      98
+     ],
+     "area": 4871,
+     "anchor": [
+      830.5,
+      392
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.492
+    },
+    {
+     "bbox": [
+      914,
+      296,
+      98,
+      95
+     ],
+     "area": 5265,
+     "anchor": [
+      941.5,
+      391
+     ],
+     "footprint_w": 17,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.566
+    },
+    {
+     "bbox": [
+      111,
+      326,
+      66,
+      57
+     ],
+     "area": 2904,
+     "anchor": [
+      137.5,
+      383
+     ],
+     "footprint_w": 35,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.772
+    },
+    {
+     "bbox": [
+      417,
+      324,
+      58,
+      64
+     ],
+     "area": 2871,
+     "anchor": [
+      445.5,
+      388
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.773
+    },
+    {
+     "bbox": [
+      592,
+      325,
+      67,
+      65
+     ],
+     "area": 3314,
+     "anchor": [
+      625.0,
+      390
+     ],
+     "footprint_w": 22,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.761
+    },
+    {
+     "bbox": [
+      1026,
+      323,
+      91,
+      66
+     ],
+     "area": 3080,
+     "anchor": [
+      1053.5,
+      389
+     ],
+     "footprint_w": 23,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.513
+    },
+    {
+     "bbox": [
+      546,
+      477,
+      60,
+      134
+     ],
+     "area": 4989,
+     "anchor": [
+      576.5,
+      611
+     ],
+     "footprint_w": 41,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.621
+    },
+    {
+     "bbox": [
+      38,
+      529,
+      57,
+      74
+     ],
+     "area": 2755,
+     "anchor": [
+      67.0,
+      603
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.653
+    },
+    {
+     "bbox": [
+      112,
+      532,
+      80,
+      76
+     ],
+     "area": 4042,
+     "anchor": [
+      138.5,
+      608
+     ],
+     "footprint_w": 19,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.665
+    },
+    {
+     "bbox": [
+      217,
+      536,
+      42,
+      66
+     ],
+     "area": 1919,
+     "anchor": [
+      238.0,
+      602
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.692
+    },
+    {
+     "bbox": [
+      293,
+      514,
+      55,
+      90
+     ],
+     "area": 3283,
+     "anchor": [
+      320.5,
+      604
+     ],
+     "footprint_w": 29,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.663
+    },
+    {
+     "bbox": [
+      453,
+      493,
+      54,
+      117
+     ],
+     "area": 4533,
+     "anchor": [
+      480.0,
+      610
+     ],
+     "footprint_w": 38,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.717
+    },
+    {
+     "bbox": [
+      637,
+      500,
+      64,
+      108
+     ],
+     "area": 4874,
+     "anchor": [
+      672.5,
+      608
+     ],
+     "footprint_w": 53,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.705
+    },
+    {
+     "bbox": [
+      798,
+      530,
+      57,
+      73
+     ],
+     "area": 2720,
+     "anchor": [
+      832.0,
+      603
+     ],
+     "footprint_w": 46,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.654
+    },
+    {
+     "bbox": [
+      872,
+      537,
+      79,
+      67
+     ],
+     "area": 3409,
+     "anchor": [
+      914.0,
+      604
+     ],
+     "footprint_w": 36,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.644
+    },
+    {
+     "bbox": [
+      964,
+      520,
+      66,
+      84
+     ],
+     "area": 3487,
+     "anchor": [
+      989.5,
+      604
+     ],
+     "footprint_w": 31,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.629
+    },
+    {
+     "bbox": [
+      1047,
+      543,
+      72,
+      60
+     ],
+     "area": 2563,
+     "anchor": [
+      1089.5,
+      603
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.593
+    },
+    {
+     "bbox": [
+      33,
+      693,
+      66,
+      118
+     ],
+     "area": 4318,
+     "anchor": [
+      66.0,
+      811
+     ],
+     "footprint_w": 24,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.554
+    },
+    {
+     "bbox": [
+      117,
+      693,
+      66,
+      117
+     ],
+     "area": 4295,
+     "anchor": [
+      148.5,
+      810
+     ],
+     "footprint_w": 27,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.556
+    },
+    {
+     "bbox": [
+      202,
+      693,
+      67,
+      117
+     ],
+     "area": 4343,
+     "anchor": [
+      233.0,
+      810
+     ],
+     "footprint_w": 16,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.554
+    },
+    {
+     "bbox": [
+      285,
+      693,
+      74,
+      113
+     ],
+     "area": 4106,
+     "anchor": [
+      323.5,
+      806
+     ],
+     "footprint_w": 15,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.491
+    },
+    {
+     "bbox": [
+      416,
+      708,
+      63,
+      104
+     ],
+     "area": 2583,
+     "anchor": [
+      422.0,
+      812
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.394
+    },
+    {
+     "bbox": [
+      503,
+      708,
+      65,
+      104
+     ],
+     "area": 2829,
+     "anchor": [
+      508.0,
+      812
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.418
+    },
+    {
+     "bbox": [
+      588,
+      708,
+      65,
+      105
+     ],
+     "area": 2873,
+     "anchor": [
+      593.0,
+      813
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.421
+    },
+    {
+     "bbox": [
+      673,
+      709,
+      66,
+      103
+     ],
+     "area": 3023,
+     "anchor": [
+      679.0,
+      812
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.445
+    },
+    {
+     "bbox": [
+      959,
+      710,
+      161,
+      102
+     ],
+     "area": 10122,
+     "anchor": [
+      1039.5,
+      812
+     ],
+     "footprint_w": 143,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.616
+    },
+    {
+     "bbox": [
+      790,
+      735,
+      76,
+      77
+     ],
+     "area": 3973,
+     "anchor": [
+      827.5,
+      812
+     ],
+     "footprint_w": 51,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.679
+    },
+    {
+     "bbox": [
+      875,
+      726,
+      75,
+      86
+     ],
+     "area": 4211,
+     "anchor": [
+      912.5,
+      812
+     ],
+     "footprint_w": 53,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.653
+    }
+   ]
+  },
+  {
+   "file": "items/general_items_and_props_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 49,
+   "tiny_artifacts": 15,
+   "edge_touching": 0,
+   "ground": 1,
+   "components": [
+    {
+     "bbox": [
+      28,
+      16,
+      89,
+      115
+     ],
+     "area": 7199,
+     "anchor": [
+      44.0,
+      131
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.703
+    },
+    {
+     "bbox": [
+      172,
+      16,
+      89,
+      115
+     ],
+     "area": 7162,
+     "anchor": [
+      245.0,
+      131
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.7
+    },
+    {
+     "bbox": [
+      315,
+      15,
+      91,
+      119
+     ],
+     "area": 7290,
+     "anchor": [
+      328.5,
+      134
+     ],
+     "footprint_w": 27,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.673
+    },
+    {
+     "bbox": [
+      458,
+      14,
+      91,
+      120
+     ],
+     "area": 7426,
+     "anchor": [
+      472.0,
+      134
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.68
+    },
+    {
+     "bbox": [
+      593,
+      23,
+      109,
+      109
+     ],
+     "area": 9138,
+     "anchor": [
+      647.5,
+      132
+     ],
+     "footprint_w": 31,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.769
+    },
+    {
+     "bbox": [
+      747,
+      14,
+      91,
+      121
+     ],
+     "area": 7467,
+     "anchor": [
+      760.0,
+      135
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.678
+    },
+    {
+     "bbox": [
+      888,
+      29,
+      51,
+      92
+     ],
+     "area": 2257,
+     "anchor": [
+      897.5,
+      121
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.481
+    },
+    {
+     "bbox": [
+      945,
+      37,
+      38,
+      86
+     ],
+     "area": 2708,
+     "anchor": [
+      954.0,
+      123
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.829
+    },
+    {
+     "bbox": [
+      1035,
+      61,
+      89,
+      70
+     ],
+     "area": 3289,
+     "anchor": [
+      1110.5,
+      131
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.528
+    },
+    {
+     "bbox": [
+      16,
+      163,
+      118,
+      112
+     ],
+     "area": 7604,
+     "anchor": [
+      64.5,
+      275
+     ],
+     "footprint_w": 27,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.575
+    },
+    {
+     "bbox": [
+      155,
+      163,
+      117,
+      112
+     ],
+     "area": 7604,
+     "anchor": [
+      224.0,
+      275
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.58
+    },
+    {
+     "bbox": [
+      310,
+      179,
+      98,
+      87
+     ],
+     "area": 3250,
+     "anchor": [
+      320.5,
+      266
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.381
+    },
+    {
+     "bbox": [
+      439,
+      172,
+      129,
+      95
+     ],
+     "area": 6220,
+     "anchor": [
+      499.5,
+      267
+     ],
+     "footprint_w": 25,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.508
+    },
+    {
+     "bbox": [
+      585,
+      186,
+      125,
+      75
+     ],
+     "area": 5456,
+     "anchor": [
+      647.5,
+      261
+     ],
+     "footprint_w": 25,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.582
+    },
+    {
+     "bbox": [
+      729,
+      186,
+      126,
+      74
+     ],
+     "area": 5429,
+     "anchor": [
+      792.0,
+      260
+     ],
+     "footprint_w": 24,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.582
+    },
+    {
+     "bbox": [
+      878,
+      162,
+      119,
+      113
+     ],
+     "area": 7801,
+     "anchor": [
+      927.5,
+      275
+     ],
+     "footprint_w": 29,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.58
+    },
+    {
+     "bbox": [
+      1053,
+      174,
+      54,
+      87
+     ],
+     "area": 3547,
+     "anchor": [
+      1083.5,
+      261
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.755
+    },
+    {
+     "bbox": [
+      937,
+      317,
+      197,
+      216
+     ],
+     "area": 27794,
+     "anchor": [
+      1020.5,
+      533
+     ],
+     "footprint_w": 89,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.653
+    },
+    {
+     "bbox": [
+      8,
+      325,
+      217,
+      223
+     ],
+     "area": 29002,
+     "anchor": [
+      116.0,
+      548
+     ],
+     "footprint_w": 68,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.599
+    },
+    {
+     "bbox": [
+      238,
+      325,
+      218,
+      223
+     ],
+     "area": 28992,
+     "anchor": [
+      346.5,
+      548
+     ],
+     "footprint_w": 67,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.596
+    },
+    {
+     "bbox": [
+      469,
+      325,
+      218,
+      223
+     ],
+     "area": 28873,
+     "anchor": [
+      576.5,
+      548
+     ],
+     "footprint_w": 67,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.594
+    },
+    {
+     "bbox": [
+      695,
+      356,
+      222,
+      203
+     ],
+     "area": 25524,
+     "anchor": [
+      793.0,
+      559
+     ],
+     "footprint_w": 106,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.566
+    },
+    {
+     "bbox": [
+      26,
+      627,
+      42,
+      52
+     ],
+     "area": 1194,
+     "anchor": [
+      49.5,
+      679
+     ],
+     "footprint_w": 35,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.547
+    },
+    {
+     "bbox": [
+      79,
+      625,
+      58,
+      54
+     ],
+     "area": 1858,
+     "anchor": [
+      105.0,
+      679
+     ],
+     "footprint_w": 46,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.593
+    },
+    {
+     "bbox": [
+      146,
+      618,
+      57,
+      61
+     ],
+     "area": 1948,
+     "anchor": [
+      166.5,
+      679
+     ],
+     "footprint_w": 41,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.56
+    },
+    {
+     "bbox": [
+      210,
+      622,
+      58,
+      57
+     ],
+     "area": 968,
+     "anchor": [
+      234.5,
+      679
+     ],
+     "footprint_w": 33,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.293
+    },
+    {
+     "bbox": [
+      312,
+      627,
+      56,
+      50
+     ],
+     "area": 909,
+     "anchor": [
+      318.0,
+      677
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.325
+    },
+    {
+     "bbox": [
+      373,
+      622,
+      54,
+      56
+     ],
+     "area": 1448,
+     "anchor": [
+      397.5,
+      678
+     ],
+     "footprint_w": 47,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.479
+    },
+    {
+     "bbox": [
+      445,
+      624,
+      12,
+      16
+     ],
+     "area": 84,
+     "anchor": [
+      455.0,
+      640
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.438
+    },
+    {
+     "bbox": [
+      470,
+      627,
+      17,
+      25
+     ],
+     "area": 128,
+     "anchor": [
+      479.0,
+      652
+     ],
+     "footprint_w": 16,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.301
+    },
+    {
+     "bbox": [
+      514,
+      627,
+      31,
+      16
+     ],
+     "area": 104,
+     "anchor": [
+      529.5,
+      635.0
+     ],
+     "footprint_w": 8,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.21
+    },
+    {
+     "bbox": [
+      600,
+      618,
+      48,
+      65
+     ],
+     "area": 1259,
+     "anchor": [
+      626.0,
+      683
+     ],
+     "footprint_w": 34,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.404
+    },
+    {
+     "bbox": [
+      660,
+      620,
+      49,
+      60
+     ],
+     "area": 1165,
+     "anchor": [
+      684.5,
+      680
+     ],
+     "footprint_w": 37,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.396
+    },
+    {
+     "bbox": [
+      717,
+      623,
+      64,
+      60
+     ],
+     "area": 1262,
+     "anchor": [
+      742.0,
+      683
+     ],
+     "footprint_w": 46,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.329
+    },
+    {
+     "bbox": [
+      891,
+      629,
+      41,
+      42
+     ],
+     "area": 1225,
+     "anchor": [
+      911.0,
+      671
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.711
+    },
+    {
+     "bbox": [
+      951,
+      623,
+      49,
+      53
+     ],
+     "area": 1695,
+     "anchor": [
+      974.5,
+      676
+     ],
+     "footprint_w": 41,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.653
+    },
+    {
+     "bbox": [
+      1009,
+      619,
+      61,
+      63
+     ],
+     "area": 2011,
+     "anchor": [
+      1040.5,
+      682
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.523
+    },
+    {
+     "bbox": [
+      440,
+      652,
+      20,
+      22
+     ],
+     "area": 158,
+     "anchor": [
+      445.0,
+      674
+     ],
+     "footprint_w": 6,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.359
+    },
+    {
+     "bbox": [
+      472,
+      660,
+      12,
+      12
+     ],
+     "area": 70,
+     "anchor": [
+      481.0,
+      672
+     ],
+     "footprint_w": 6,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.486
+    },
+    {
+     "bbox": [
+      534,
+      650,
+      17,
+      21
+     ],
+     "area": 67,
+     "anchor": [
+      543.0,
+      671
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.188
+    },
+    {
+     "bbox": [
+      792,
+      646,
+      51,
+      32
+     ],
+     "area": 812,
+     "anchor": [
+      802.5,
+      678
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.498
+    },
+    {
+     "bbox": [
+      25,
+      733,
+      94,
+      121
+     ],
+     "area": 5957,
+     "anchor": [
+      60.0,
+      854
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.524
+    },
+    {
+     "bbox": [
+      169,
+      733,
+      94,
+      121
+     ],
+     "area": 6236,
+     "anchor": [
+      221.0,
+      854
+     ],
+     "footprint_w": 44,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.548
+    },
+    {
+     "bbox": [
+      302,
+      737,
+      112,
+      110
+     ],
+     "area": 4817,
+     "anchor": [
+      331.5,
+      847
+     ],
+     "footprint_w": 55,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.391
+    },
+    {
+     "bbox": [
+      448,
+      754,
+      112,
+      84
+     ],
+     "area": 5416,
+     "anchor": [
+      494.0,
+      838
+     ],
+     "footprint_w": 24,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.576
+    },
+    {
+     "bbox": [
+      594,
+      762,
+      111,
+      76
+     ],
+     "area": 4783,
+     "anchor": [
+      639.0,
+      838
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.567
+    },
+    {
+     "bbox": [
+      738,
+      759,
+      108,
+      82
+     ],
+     "area": 5030,
+     "anchor": [
+      790.5,
+      841
+     ],
+     "footprint_w": 23,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.568
+    },
+    {
+     "bbox": [
+      888,
+      755,
+      105,
+      83
+     ],
+     "area": 5507,
+     "anchor": [
+      937.5,
+      838
+     ],
+     "footprint_w": 51,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.632
+    },
+    {
+     "bbox": [
+      1031,
+      755,
+      101,
+      84
+     ],
+     "area": 3804,
+     "anchor": [
+      1048.5,
+      839
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.448
+    }
+   ]
+  },
+  {
+   "file": "npc/monster_creature_sheet.webp",
+   "size": [
+    1344,
+    756
+   ],
+   "sprites": 32,
+   "tiny_artifacts": 1,
+   "edge_touching": 2,
+   "ground": 1,
+   "components": [
+    {
+     "bbox": [
+      0,
+      52,
+      161,
+      96
+     ],
+     "area": 6122,
+     "anchor": [
+      92.0,
+      148
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.396
+    },
+    {
+     "bbox": [
+      182,
+      44,
+      142,
+      105
+     ],
+     "area": 6211,
+     "anchor": [
+      261.5,
+      149
+     ],
+     "footprint_w": 29,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.417
+    },
+    {
+     "bbox": [
+      341,
+      60,
+      162,
+      82
+     ],
+     "area": 5748,
+     "anchor": [
+      422.0,
+      101.0
+     ],
+     "footprint_w": 30,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.433
+    },
+    {
+     "bbox": [
+      524,
+      56,
+      124,
+      97
+     ],
+     "area": 5497,
+     "anchor": [
+      586.0,
+      153
+     ],
+     "footprint_w": 122,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.457
+    },
+    {
+     "bbox": [
+      679,
+      51,
+      154,
+      95
+     ],
+     "area": 6122,
+     "anchor": [
+      764.0,
+      146
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.418
+    },
+    {
+     "bbox": [
+      854,
+      65,
+      139,
+      79
+     ],
+     "area": 5756,
+     "anchor": [
+      921.5,
+      144
+     ],
+     "footprint_w": 129,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.524
+    },
+    {
+     "bbox": [
+      1022,
+      39,
+      141,
+      104
+     ],
+     "area": 6178,
+     "anchor": [
+      1099.0,
+      143
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.421
+    },
+    {
+     "bbox": [
+      1183,
+      51,
+      153,
+      95
+     ],
+     "area": 6113,
+     "anchor": [
+      1268.0,
+      146
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.421
+    },
+    {
+     "bbox": [
+      544,
+      221,
+      88,
+      106
+     ],
+     "area": 7545,
+     "anchor": [
+      587.5,
+      327
+     ],
+     "footprint_w": 61,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.809
+    },
+    {
+     "bbox": [
+      710,
+      236,
+      90,
+      110
+     ],
+     "area": 7902,
+     "anchor": [
+      754.0,
+      346
+     ],
+     "footprint_w": 68,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.798
+    },
+    {
+     "bbox": [
+      32,
+      265,
+      104,
+      81
+     ],
+     "area": 6836,
+     "anchor": [
+      84.0,
+      346
+     ],
+     "footprint_w": 84,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.811
+    },
+    {
+     "bbox": [
+      196,
+      276,
+      112,
+      70
+     ],
+     "area": 6231,
+     "anchor": [
+      252.0,
+      346
+     ],
+     "footprint_w": 90,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.795
+    },
+    {
+     "bbox": [
+      369,
+      245,
+      102,
+      85
+     ],
+     "area": 6953,
+     "anchor": [
+      420.5,
+      330
+     ],
+     "footprint_w": 77,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.802
+    },
+    {
+     "bbox": [
+      868,
+      275,
+      112,
+      71
+     ],
+     "area": 6378,
+     "anchor": [
+      924.0,
+      346
+     ],
+     "footprint_w": 90,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.802
+    },
+    {
+     "bbox": [
+      1041,
+      254,
+      101,
+      92
+     ],
+     "area": 7542,
+     "anchor": [
+      1091.5,
+      346
+     ],
+     "footprint_w": 79,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.812
+    },
+    {
+     "bbox": [
+      1207,
+      265,
+      104,
+      81
+     ],
+     "area": 6832,
+     "anchor": [
+      1259.0,
+      346
+     ],
+     "footprint_w": 82,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.811
+    },
+    {
+     "bbox": [
+      11,
+      408,
+      127,
+      137
+     ],
+     "area": 8638,
+     "anchor": [
+      89.5,
+      545
+     ],
+     "footprint_w": 73,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.496
+    },
+    {
+     "bbox": [
+      179,
+      408,
+      127,
+      137
+     ],
+     "area": 8652,
+     "anchor": [
+      257.0,
+      545
+     ],
+     "footprint_w": 74,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.497
+    },
+    {
+     "bbox": [
+      347,
+      408,
+      127,
+      137
+     ],
+     "area": 8613,
+     "anchor": [
+      426.0,
+      545
+     ],
+     "footprint_w": 74,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.495
+    },
+    {
+     "bbox": [
+      514,
+      408,
+      128,
+      137
+     ],
+     "area": 8656,
+     "anchor": [
+      594.0,
+      545
+     ],
+     "footprint_w": 74,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.494
+    },
+    {
+     "bbox": [
+      683,
+      409,
+      127,
+      136
+     ],
+     "area": 8658,
+     "anchor": [
+      762.0,
+      545
+     ],
+     "footprint_w": 74,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.501
+    },
+    {
+     "bbox": [
+      851,
+      408,
+      127,
+      137
+     ],
+     "area": 8636,
+     "anchor": [
+      930.0,
+      545
+     ],
+     "footprint_w": 74,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.496
+    },
+    {
+     "bbox": [
+      1019,
+      408,
+      127,
+      137
+     ],
+     "area": 8636,
+     "anchor": [
+      1097.5,
+      545
+     ],
+     "footprint_w": 73,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.496
+    },
+    {
+     "bbox": [
+      1187,
+      408,
+      128,
+      137
+     ],
+     "area": 8630,
+     "anchor": [
+      1266.0,
+      545
+     ],
+     "footprint_w": 74,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.492
+    },
+    {
+     "bbox": [
+      0,
+      578,
+      161,
+      170
+     ],
+     "area": 15564,
+     "anchor": [
+      71.0,
+      748
+     ],
+     "footprint_w": 124,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.569
+    },
+    {
+     "bbox": [
+      170,
+      578,
+      158,
+      170
+     ],
+     "area": 15506,
+     "anchor": [
+      239.5,
+      748
+     ],
+     "footprint_w": 123,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.577
+    },
+    {
+     "bbox": [
+      337,
+      579,
+      159,
+      169
+     ],
+     "area": 15484,
+     "anchor": [
+      407.0,
+      748
+     ],
+     "footprint_w": 124,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.576
+    },
+    {
+     "bbox": [
+      505,
+      578,
+      159,
+      170
+     ],
+     "area": 15547,
+     "anchor": [
+      574.0,
+      748
+     ],
+     "footprint_w": 126,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.575
+    },
+    {
+     "bbox": [
+      673,
+      578,
+      159,
+      170
+     ],
+     "area": 15518,
+     "anchor": [
+      743.0,
+      748
+     ],
+     "footprint_w": 124,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.574
+    },
+    {
+     "bbox": [
+      842,
+      578,
+      158,
+      170
+     ],
+     "area": 15512,
+     "anchor": [
+      911.5,
+      748
+     ],
+     "footprint_w": 123,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.578
+    },
+    {
+     "bbox": [
+      1009,
+      579,
+      158,
+      169
+     ],
+     "area": 15508,
+     "anchor": [
+      1079.0,
+      748
+     ],
+     "footprint_w": 124,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.581
+    },
+    {
+     "bbox": [
+      1177,
+      578,
+      159,
+      170
+     ],
+     "area": 15901,
+     "anchor": [
+      1246.0,
+      748
+     ],
+     "footprint_w": 126,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.588
+    }
+   ]
+  },
+  {
+   "file": "player/player_character_sheet_01.webp",
+   "size": [
+    1408,
+    2816
+   ],
+   "sprites": 32,
+   "tiny_artifacts": 5,
+   "edge_touching": 4,
+   "ground": 0,
+   "components": [
+    {
+     "bbox": [
+      98,
+      9,
+      162,
+      340
+     ],
+     "area": 37954,
+     "anchor": [
+      175.5,
+      349
+     ],
+     "footprint_w": 109,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.689
+    },
+    {
+     "bbox": [
+      449,
+      9,
+      164,
+      340
+     ],
+     "area": 38203,
+     "anchor": [
+      527.5,
+      349
+     ],
+     "footprint_w": 109,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.685
+    },
+    {
+     "bbox": [
+      802,
+      9,
+      162,
+      340
+     ],
+     "area": 38030,
+     "anchor": [
+      879.5,
+      349
+     ],
+     "footprint_w": 109,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.69
+    },
+    {
+     "bbox": [
+      1153,
+      9,
+      163,
+      340
+     ],
+     "area": 38075,
+     "anchor": [
+      1231.5,
+      349
+     ],
+     "footprint_w": 109,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.687
+    },
+    {
+     "bbox": [
+      96,
+      363,
+      162,
+      341
+     ],
+     "area": 37701,
+     "anchor": [
+      172.5,
+      704
+     ],
+     "footprint_w": 107,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.682
+    },
+    {
+     "bbox": [
+      447,
+      363,
+      163,
+      341
+     ],
+     "area": 37743,
+     "anchor": [
+      524.0,
+      704
+     ],
+     "footprint_w": 108,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.679
+    },
+    {
+     "bbox": [
+      799,
+      363,
+      161,
+      341
+     ],
+     "area": 37771,
+     "anchor": [
+      875.5,
+      704
+     ],
+     "footprint_w": 107,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.688
+    },
+    {
+     "bbox": [
+      1150,
+      364,
+      163,
+      340
+     ],
+     "area": 37736,
+     "anchor": [
+      1227.5,
+      704
+     ],
+     "footprint_w": 107,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.681
+    },
+    {
+     "bbox": [
+      102,
+      718,
+      162,
+      337
+     ],
+     "area": 33228,
+     "anchor": [
+      167.5,
+      1055
+     ],
+     "footprint_w": 63,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.609
+    },
+    {
+     "bbox": [
+      454,
+      718,
+      162,
+      337
+     ],
+     "area": 33123,
+     "anchor": [
+      519.5,
+      1055
+     ],
+     "footprint_w": 63,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.607
+    },
+    {
+     "bbox": [
+      806,
+      717,
+      161,
+      338
+     ],
+     "area": 33248,
+     "anchor": [
+      871.5,
+      1055
+     ],
+     "footprint_w": 63,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.611
+    },
+    {
+     "bbox": [
+      1157,
+      718,
+      162,
+      337
+     ],
+     "area": 33033,
+     "anchor": [
+      1223.5,
+      1055
+     ],
+     "footprint_w": 63,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.605
+    },
+    {
+     "bbox": [
+      101,
+      1070,
+      153,
+      335
+     ],
+     "area": 35614,
+     "anchor": [
+      173.5,
+      1405
+     ],
+     "footprint_w": 95,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.695
+    },
+    {
+     "bbox": [
+      453,
+      1070,
+      153,
+      335
+     ],
+     "area": 35537,
+     "anchor": [
+      525.5,
+      1405
+     ],
+     "footprint_w": 95,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.693
+    },
+    {
+     "bbox": [
+      805,
+      1070,
+      153,
+      335
+     ],
+     "area": 35554,
+     "anchor": [
+      877.5,
+      1405
+     ],
+     "footprint_w": 95,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.694
+    },
+    {
+     "bbox": [
+      1157,
+      1070,
+      153,
+      335
+     ],
+     "area": 35437,
+     "anchor": [
+      1229.5,
+      1405
+     ],
+     "footprint_w": 95,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.691
+    },
+    {
+     "bbox": [
+      100,
+      1418,
+      152,
+      338
+     ],
+     "area": 36941,
+     "anchor": [
+      175.5,
+      1756
+     ],
+     "footprint_w": 105,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.719
+    },
+    {
+     "bbox": [
+      451,
+      1419,
+      153,
+      337
+     ],
+     "area": 37123,
+     "anchor": [
+      527.5,
+      1756
+     ],
+     "footprint_w": 105,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.72
+    },
+    {
+     "bbox": [
+      804,
+      1418,
+      152,
+      338
+     ],
+     "area": 36948,
+     "anchor": [
+      880.0,
+      1756
+     ],
+     "footprint_w": 106,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.719
+    },
+    {
+     "bbox": [
+      1155,
+      1418,
+      153,
+      338
+     ],
+     "area": 37048,
+     "anchor": [
+      1232.0,
+      1756
+     ],
+     "footprint_w": 106,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.716
+    },
+    {
+     "bbox": [
+      98,
+      1775,
+      151,
+      334
+     ],
+     "area": 35529,
+     "anchor": [
+      179.0,
+      2109
+     ],
+     "footprint_w": 94,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.704
+    },
+    {
+     "bbox": [
+      449,
+      1775,
+      153,
+      334
+     ],
+     "area": 35699,
+     "anchor": [
+      531.0,
+      2109
+     ],
+     "footprint_w": 94,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.699
+    },
+    {
+     "bbox": [
+      802,
+      1775,
+      152,
+      334
+     ],
+     "area": 35519,
+     "anchor": [
+      883.0,
+      2109
+     ],
+     "footprint_w": 94,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.7
+    },
+    {
+     "bbox": [
+      1153,
+      1775,
+      153,
+      334
+     ],
+     "area": 35631,
+     "anchor": [
+      1235.0,
+      2109
+     ],
+     "footprint_w": 94,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.697
+    },
+    {
+     "bbox": [
+      88,
+      2127,
+      162,
+      336
+     ],
+     "area": 33057,
+     "anchor": [
+      184.0,
+      2463
+     ],
+     "footprint_w": 62,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.607
+    },
+    {
+     "bbox": [
+      440,
+      2127,
+      163,
+      337
+     ],
+     "area": 33181,
+     "anchor": [
+      536.0,
+      2464
+     ],
+     "footprint_w": 62,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.604
+    },
+    {
+     "bbox": [
+      792,
+      2127,
+      162,
+      335
+     ],
+     "area": 33065,
+     "anchor": [
+      888.0,
+      2462
+     ],
+     "footprint_w": 62,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.609
+    },
+    {
+     "bbox": [
+      1144,
+      2127,
+      163,
+      335
+     ],
+     "area": 33184,
+     "anchor": [
+      1240.5,
+      2462
+     ],
+     "footprint_w": 63,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.608
+    },
+    {
+     "bbox": [
+      94,
+      2476,
+      163,
+      340
+     ],
+     "area": 37660,
+     "anchor": [
+      178.5,
+      2816
+     ],
+     "footprint_w": 107,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.68
+    },
+    {
+     "bbox": [
+      445,
+      2476,
+      164,
+      340
+     ],
+     "area": 37632,
+     "anchor": [
+      531.0,
+      2816
+     ],
+     "footprint_w": 106,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.675
+    },
+    {
+     "bbox": [
+      797,
+      2476,
+      164,
+      340
+     ],
+     "area": 37723,
+     "anchor": [
+      882.5,
+      2816
+     ],
+     "footprint_w": 107,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.677
+    },
+    {
+     "bbox": [
+      1149,
+      2476,
+      195,
+      340
+     ],
+     "area": 38857,
+     "anchor": [
+      1235.0,
+      2816
+     ],
+     "footprint_w": 106,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.586
+    }
+   ]
+  },
+  {
+   "file": "player/player_character_sheet_03.webp",
+   "size": [
+    5632,
+    704
+   ],
+   "sprites": 8,
+   "tiny_artifacts": 0,
+   "edge_touching": 8,
+   "ground": 0,
+   "components": [
+    {
+     "bbox": [
+      69,
+      0,
+      569,
+      704
+     ],
+     "area": 166100,
+     "anchor": [
+      383.0,
+      704
+     ],
+     "footprint_w": 500,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.415
+    },
+    {
+     "bbox": [
+      773,
+      0,
+      569,
+      704
+     ],
+     "area": 165995,
+     "anchor": [
+      1087.5,
+      704
+     ],
+     "footprint_w": 499,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.414
+    },
+    {
+     "bbox": [
+      1477,
+      0,
+      641,
+      704
+     ],
+     "area": 166824,
+     "anchor": [
+      1830.0,
+      704
+     ],
+     "footprint_w": 576,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.37
+    },
+    {
+     "bbox": [
+      2181,
+      0,
+      569,
+      704
+     ],
+     "area": 165866,
+     "anchor": [
+      2494.5,
+      704
+     ],
+     "footprint_w": 501,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.414
+    },
+    {
+     "bbox": [
+      2884,
+      0,
+      570,
+      704
+     ],
+     "area": 166254,
+     "anchor": [
+      3199.0,
+      704
+     ],
+     "footprint_w": 500,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.414
+    },
+    {
+     "bbox": [
+      3589,
+      0,
+      570,
+      704
+     ],
+     "area": 166333,
+     "anchor": [
+      3903.5,
+      704
+     ],
+     "footprint_w": 501,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.415
+    },
+    {
+     "bbox": [
+      4293,
+      0,
+      573,
+      704
+     ],
+     "area": 165106,
+     "anchor": [
+      4608.0,
+      704
+     ],
+     "footprint_w": 502,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.409
+    },
+    {
+     "bbox": [
+      4997,
+      0,
+      571,
+      704
+     ],
+     "area": 170223,
+     "anchor": [
+      5311.5,
+      704
+     ],
+     "footprint_w": 501,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.423
+    }
+   ]
+  },
+  {
+   "file": "player/player_character_sheet_05.webp",
+   "size": [
+    5632,
+    704
+   ],
+   "sprites": 8,
+   "tiny_artifacts": 1,
+   "edge_touching": 0,
+   "ground": 0,
+   "components": [
+    {
+     "bbox": [
+      177,
+      8,
+      323,
+      684
+     ],
+     "area": 143129,
+     "anchor": [
+      327.5,
+      692
+     ],
+     "footprint_w": 261,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.648
+    },
+    {
+     "bbox": [
+      798,
+      58,
+      439,
+      634
+     ],
+     "area": 150118,
+     "anchor": [
+      1038.5,
+      692
+     ],
+     "footprint_w": 307,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.539
+    },
+    {
+     "bbox": [
+      4374,
+      29,
+      451,
+      664
+     ],
+     "area": 148325,
+     "anchor": [
+      4540.0,
+      693
+     ],
+     "footprint_w": 256,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.495
+    },
+    {
+     "bbox": [
+      5132,
+      9,
+      297,
+      683
+     ],
+     "area": 139723,
+     "anchor": [
+      5278.0,
+      692
+     ],
+     "footprint_w": 212,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.689
+    },
+    {
+     "bbox": [
+      1552,
+      90,
+      499,
+      602
+     ],
+     "area": 144082,
+     "anchor": [
+      1688.0,
+      692
+     ],
+     "footprint_w": 272,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.48
+    },
+    {
+     "bbox": [
+      2251,
+      149,
+      471,
+      540
+     ],
+     "area": 136951,
+     "anchor": [
+      2392.5,
+      689
+     ],
+     "footprint_w": 271,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.538
+    },
+    {
+     "bbox": [
+      2949,
+      157,
+      408,
+      535
+     ],
+     "area": 137865,
+     "anchor": [
+      3168.0,
+      692
+     ],
+     "footprint_w": 378,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.632
+    },
+    {
+     "bbox": [
+      3638,
+      111,
+      448,
+      580
+     ],
+     "area": 143752,
+     "anchor": [
+      3810.0,
+      691
+     ],
+     "footprint_w": 250,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.553
+    }
+   ]
+  },
+  {
+   "file": "structures/fences_walls_and_floor_tiles_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 32,
+   "tiny_artifacts": 2,
+   "edge_touching": 4,
+   "ground": 8,
+   "components": [
+    {
+     "bbox": [
+      41,
+      4,
+      112,
+      101
+     ],
+     "area": 5333,
+     "anchor": [
+      53.0,
+      105
+     ],
+     "footprint_w": 24,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.471
+    },
+    {
+     "bbox": [
+      211,
+      10,
+      99,
+      96
+     ],
+     "area": 4770,
+     "anchor": [
+      220.0,
+      106
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.502
+    },
+    {
+     "bbox": [
+      367,
+      17,
+      132,
+      84
+     ],
+     "area": 6364,
+     "anchor": [
+      433.0,
+      101
+     ],
+     "footprint_w": 132,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.574
+    },
+    {
+     "bbox": [
+      537,
+      18,
+      131,
+      84
+     ],
+     "area": 6303,
+     "anchor": [
+      602.5,
+      102
+     ],
+     "footprint_w": 131,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.573
+    },
+    {
+     "bbox": [
+      703,
+      23,
+      130,
+      80
+     ],
+     "area": 5734,
+     "anchor": [
+      768.0,
+      103
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.551
+    },
+    {
+     "bbox": [
+      874,
+      23,
+      73,
+      80
+     ],
+     "area": 3353,
+     "anchor": [
+      938.0,
+      103
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.574
+    },
+    {
+     "bbox": [
+      998,
+      32,
+      129,
+      65
+     ],
+     "area": 6220,
+     "anchor": [
+      1062.5,
+      64.5
+     ],
+     "footprint_w": 58,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.742
+    },
+    {
+     "bbox": [
+      32,
+      110,
+      123,
+      105
+     ],
+     "area": 6767,
+     "anchor": [
+      49.0,
+      215
+     ],
+     "footprint_w": 34,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.524
+    },
+    {
+     "bbox": [
+      204,
+      113,
+      116,
+      101
+     ],
+     "area": 6310,
+     "anchor": [
+      220.5,
+      214
+     ],
+     "footprint_w": 33,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.539
+    },
+    {
+     "bbox": [
+      359,
+      120,
+      148,
+      89
+     ],
+     "area": 8220,
+     "anchor": [
+      432.5,
+      209
+     ],
+     "footprint_w": 145,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.624
+    },
+    {
+     "bbox": [
+      529,
+      120,
+      146,
+      89
+     ],
+     "area": 8179,
+     "anchor": [
+      602.0,
+      209
+     ],
+     "footprint_w": 144,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.629
+    },
+    {
+     "bbox": [
+      702,
+      130,
+      131,
+      82
+     ],
+     "area": 6997,
+     "anchor": [
+      768.0,
+      212
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.651
+    },
+    {
+     "bbox": [
+      872,
+      129,
+      82,
+      81
+     ],
+     "area": 4335,
+     "anchor": [
+      937.5,
+      210
+     ],
+     "footprint_w": 27,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.653
+    },
+    {
+     "bbox": [
+      981,
+      141,
+      163,
+      64
+     ],
+     "area": 8978,
+     "anchor": [
+      1062.5,
+      173.0
+     ],
+     "footprint_w": 162,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.861
+    },
+    {
+     "bbox": [
+      34,
+      223,
+      118,
+      95
+     ],
+     "area": 2022,
+     "anchor": [
+      46.5,
+      318
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.18
+    },
+    {
+     "bbox": [
+      209,
+      225,
+      105,
+      92
+     ],
+     "area": 1886,
+     "anchor": [
+      218.5,
+      317
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.195
+    },
+    {
+     "bbox": [
+      365,
+      230,
+      135,
+      80
+     ],
+     "area": 2736,
+     "anchor": [
+      432.5,
+      310
+     ],
+     "footprint_w": 131,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.253
+    },
+    {
+     "bbox": [
+      536,
+      239,
+      131,
+      78
+     ],
+     "area": 2680,
+     "anchor": [
+      601.0,
+      317
+     ],
+     "footprint_w": 14,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.262
+    },
+    {
+     "bbox": [
+      703,
+      238,
+      129,
+      77
+     ],
+     "area": 2659,
+     "anchor": [
+      768.0,
+      315
+     ],
+     "footprint_w": 14,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.268
+    },
+    {
+     "bbox": [
+      871,
+      231,
+      80,
+      81
+     ],
+     "area": 1771,
+     "anchor": [
+      938.5,
+      312
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.273
+    },
+    {
+     "bbox": [
+      989,
+      247,
+      147,
+      65
+     ],
+     "area": 5324,
+     "anchor": [
+      1062.5,
+      279.5
+     ],
+     "footprint_w": 36,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.557
+    },
+    {
+     "bbox": [
+      30,
+      326,
+      131,
+      106
+     ],
+     "area": 4876,
+     "anchor": [
+      41.5,
+      432
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.351
+    },
+    {
+     "bbox": [
+      205,
+      329,
+      113,
+      101
+     ],
+     "area": 4393,
+     "anchor": [
+      216.5,
+      430
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.385
+    },
+    {
+     "bbox": [
+      361,
+      337,
+      143,
+      88
+     ],
+     "area": 5483,
+     "anchor": [
+      432.5,
+      425
+     ],
+     "footprint_w": 141,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.436
+    },
+    {
+     "bbox": [
+      533,
+      344,
+      137,
+      86
+     ],
+     "area": 5199,
+     "anchor": [
+      602.0,
+      430
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.441
+    },
+    {
+     "bbox": [
+      699,
+      342,
+      138,
+      86
+     ],
+     "area": 5216,
+     "anchor": [
+      767.5,
+      428
+     ],
+     "footprint_w": 19,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.44
+    },
+    {
+     "bbox": [
+      868,
+      339,
+      83,
+      86
+     ],
+     "area": 3187,
+     "anchor": [
+      940.0,
+      425
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.446
+    },
+    {
+     "bbox": [
+      981,
+      353,
+      163,
+      68
+     ],
+     "area": 6428,
+     "anchor": [
+      1062.5,
+      387.0
+     ],
+     "footprint_w": 23,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.58
+    },
+    {
+     "bbox": [
+      0,
+      439,
+      1152,
+      99
+     ],
+     "area": 57288,
+     "anchor": [
+      576.0,
+      488.5
+     ],
+     "footprint_w": 990,
+     "layer": "ground",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.502
+    },
+    {
+     "bbox": [
+      0,
+      547,
+      1152,
+      99
+     ],
+     "area": 57663,
+     "anchor": [
+      576.0,
+      596.5
+     ],
+     "footprint_w": 991,
+     "layer": "ground",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.506
+    },
+    {
+     "bbox": [
+      0,
+      655,
+      1152,
+      113
+     ],
+     "area": 58189,
+     "anchor": [
+      576.0,
+      711.5
+     ],
+     "footprint_w": 10,
+     "layer": "ground",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.447
+    },
+    {
+     "bbox": [
+      0,
+      763,
+      1152,
+      99
+     ],
+     "area": 57936,
+     "anchor": [
+      576.0,
+      812.5
+     ],
+     "footprint_w": 990,
+     "layer": "ground",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.508
+    }
+   ]
+  },
+  {
+   "file": "vfx/fire_and_flame_effects_sheet.webp",
+   "size": [
+    1344,
+    756
+   ],
+   "sprites": 59,
+   "tiny_artifacts": 53,
+   "edge_touching": 0,
+   "ground": 7,
+   "components": [
+    {
+     "bbox": [
+      187,
+      52,
+      129,
+      80
+     ],
+     "area": 8136,
+     "anchor": [
+      252.0,
+      132
+     ],
+     "footprint_w": 82,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.788
+    },
+    {
+     "bbox": [
+      355,
+      52,
+      129,
+      80
+     ],
+     "area": 8140,
+     "anchor": [
+      420.5,
+      132
+     ],
+     "footprint_w": 81,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.789
+    },
+    {
+     "bbox": [
+      524,
+      52,
+      128,
+      80
+     ],
+     "area": 8114,
+     "anchor": [
+      588.5,
+      132
+     ],
+     "footprint_w": 83,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.792
+    },
+    {
+     "bbox": [
+      692,
+      52,
+      128,
+      80
+     ],
+     "area": 5828,
+     "anchor": [
+      755.5,
+      132
+     ],
+     "footprint_w": 79,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.569
+    },
+    {
+     "bbox": [
+      877,
+      59,
+      95,
+      66
+     ],
+     "area": 3788,
+     "anchor": [
+      940.0,
+      125
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.604
+    },
+    {
+     "bbox": [
+      1055,
+      63,
+      89,
+      58
+     ],
+     "area": 2377,
+     "anchor": [
+      1070.0,
+      121
+     ],
+     "footprint_w": 24,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.46
+    },
+    {
+     "bbox": [
+      1042,
+      90,
+      13,
+      11
+     ],
+     "area": 116,
+     "anchor": [
+      1048.0,
+      101
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.811
+    },
+    {
+     "bbox": [
+      1099,
+      109,
+      17,
+      12
+     ],
+     "area": 155,
+     "anchor": [
+      1106.5,
+      121
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.76
+    },
+    {
+     "bbox": [
+      55,
+      200,
+      58,
+      82
+     ],
+     "area": 3095,
+     "anchor": [
+      84.0,
+      282
+     ],
+     "footprint_w": 44,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.651
+    },
+    {
+     "bbox": [
+      86,
+      178,
+      9,
+      18
+     ],
+     "area": 97,
+     "anchor": [
+      90.0,
+      196
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.599
+    },
+    {
+     "bbox": [
+      222,
+      193,
+      61,
+      89
+     ],
+     "area": 3345,
+     "anchor": [
+      253.0,
+      282
+     ],
+     "footprint_w": 46,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.616
+    },
+    {
+     "bbox": [
+      390,
+      178,
+      61,
+      104
+     ],
+     "area": 3472,
+     "anchor": [
+      420.5,
+      282
+     ],
+     "footprint_w": 49,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.547
+    },
+    {
+     "bbox": [
+      558,
+      190,
+      61,
+      92
+     ],
+     "area": 3361,
+     "anchor": [
+      588.0,
+      282
+     ],
+     "footprint_w": 48,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.599
+    },
+    {
+     "bbox": [
+      578,
+      177,
+      7,
+      15
+     ],
+     "area": 84,
+     "anchor": [
+      582.0,
+      192
+     ],
+     "footprint_w": 6,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.8
+    },
+    {
+     "bbox": [
+      725,
+      190,
+      62,
+      92
+     ],
+     "area": 3498,
+     "anchor": [
+      756.0,
+      282
+     ],
+     "footprint_w": 46,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.613
+    },
+    {
+     "bbox": [
+      892,
+      191,
+      62,
+      91
+     ],
+     "area": 3303,
+     "anchor": [
+      924.0,
+      282
+     ],
+     "footprint_w": 46,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.585
+    },
+    {
+     "bbox": [
+      930,
+      178,
+      7,
+      15
+     ],
+     "area": 74,
+     "anchor": [
+      934.5,
+      193
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.705
+    },
+    {
+     "bbox": [
+      1060,
+      178,
+      63,
+      104
+     ],
+     "area": 3379,
+     "anchor": [
+      1092.5,
+      282
+     ],
+     "footprint_w": 49,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.516
+    },
+    {
+     "bbox": [
+      1230,
+      197,
+      61,
+      85
+     ],
+     "area": 3132,
+     "anchor": [
+      1260.5,
+      282
+     ],
+     "footprint_w": 45,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.604
+    },
+    {
+     "bbox": [
+      1266,
+      184,
+      8,
+      20
+     ],
+     "area": 106,
+     "anchor": [
+      1270.5,
+      204
+     ],
+     "footprint_w": 3,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.662
+    },
+    {
+     "bbox": [
+      236,
+      383,
+      33,
+      48
+     ],
+     "area": 919,
+     "anchor": [
+      252.5,
+      431
+     ],
+     "footprint_w": 21,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.58
+    },
+    {
+     "bbox": [
+      398,
+      358,
+      44,
+      74
+     ],
+     "area": 1787,
+     "anchor": [
+      420.0,
+      432
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.549
+    },
+    {
+     "bbox": [
+      561,
+      357,
+      55,
+      76
+     ],
+     "area": 2475,
+     "anchor": [
+      588.5,
+      433
+     ],
+     "footprint_w": 41,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.592
+    },
+    {
+     "bbox": [
+      595,
+      345,
+      8,
+      17
+     ],
+     "area": 93,
+     "anchor": [
+      600.5,
+      362
+     ],
+     "footprint_w": 3,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.684
+    },
+    {
+     "bbox": [
+      722,
+      341,
+      68,
+      94
+     ],
+     "area": 3615,
+     "anchor": [
+      755.5,
+      435
+     ],
+     "footprint_w": 51,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.566
+    },
+    {
+     "bbox": [
+      890,
+      334,
+      68,
+      101
+     ],
+     "area": 3944,
+     "anchor": [
+      924.5,
+      435
+     ],
+     "footprint_w": 53,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.574
+    },
+    {
+     "bbox": [
+      1057,
+      335,
+      70,
+      100
+     ],
+     "area": 4118,
+     "anchor": [
+      1092.0,
+      435
+     ],
+     "footprint_w": 54,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.588
+    },
+    {
+     "bbox": [
+      1099,
+      326,
+      8,
+      16
+     ],
+     "area": 87,
+     "anchor": [
+      1104.0,
+      342
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.68
+    },
+    {
+     "bbox": [
+      1225,
+      326,
+      70,
+      109
+     ],
+     "area": 4441,
+     "anchor": [
+      1260.0,
+      435
+     ],
+     "footprint_w": 56,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.582
+    },
+    {
+     "bbox": [
+      50,
+      477,
+      70,
+      109
+     ],
+     "area": 4415,
+     "anchor": [
+      84.0,
+      586
+     ],
+     "footprint_w": 56,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.579
+    },
+    {
+     "bbox": [
+      73,
+      400,
+      22,
+      30
+     ],
+     "area": 415,
+     "anchor": [
+      84.0,
+      430
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.629
+    },
+    {
+     "bbox": [
+      222,
+      508,
+      60,
+      77
+     ],
+     "area": 2614,
+     "anchor": [
+      251.5,
+      585
+     ],
+     "footprint_w": 43,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.566
+    },
+    {
+     "bbox": [
+      257,
+      495,
+      8,
+      17
+     ],
+     "area": 96,
+     "anchor": [
+      262.5,
+      512
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.706
+    },
+    {
+     "bbox": [
+      391,
+      527,
+      59,
+      58
+     ],
+     "area": 1827,
+     "anchor": [
+      419.0,
+      585
+     ],
+     "footprint_w": 56,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.534
+    },
+    {
+     "bbox": [
+      556,
+      537,
+      65,
+      48
+     ],
+     "area": 1333,
+     "anchor": [
+      587.0,
+      585
+     ],
+     "footprint_w": 44,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.427
+    },
+    {
+     "bbox": [
+      590,
+      526,
+      9,
+      19
+     ],
+     "area": 105,
+     "anchor": [
+      596.5,
+      545
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.614
+    },
+    {
+     "bbox": [
+      719,
+      553,
+      74,
+      32
+     ],
+     "area": 1432,
+     "anchor": [
+      756.0,
+      569.0
+     ],
+     "footprint_w": 49,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.605
+    },
+    {
+     "bbox": [
+      890,
+      553,
+      67,
+      33
+     ],
+     "area": 1165,
+     "anchor": [
+      923.5,
+      569.5
+     ],
+     "footprint_w": 12,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.527
+    },
+    {
+     "bbox": [
+      376,
+      639,
+      87,
+      100
+     ],
+     "area": 3562,
+     "anchor": [
+      420.5,
+      739
+     ],
+     "footprint_w": 75,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.409
+    },
+    {
+     "bbox": [
+      395,
+      631,
+      15,
+      13
+     ],
+     "area": 137,
+     "anchor": [
+      406.0,
+      644
+     ],
+     "footprint_w": 6,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.703
+    },
+    {
+     "bbox": [
+      558,
+      631,
+      26,
+      20
+     ],
+     "area": 407,
+     "anchor": [
+      572.0,
+      651
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.783
+    },
+    {
+     "bbox": [
+      726,
+      637,
+      23,
+      16
+     ],
+     "area": 128,
+     "anchor": [
+      742.0,
+      653
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.348
+    },
+    {
+     "bbox": [
+      1070,
+      564,
+      46,
+      19
+     ],
+     "area": 275,
+     "anchor": [
+      1093.0,
+      573.5
+     ],
+     "footprint_w": 5,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.315
+    },
+    {
+     "bbox": [
+      40,
+      669,
+      87,
+      70
+     ],
+     "area": 2407,
+     "anchor": [
+      84.5,
+      739
+     ],
+     "footprint_w": 65,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.395
+    },
+    {
+     "bbox": [
+      83,
+      646,
+      25,
+      26
+     ],
+     "area": 471,
+     "anchor": [
+      96.0,
+      672
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.725
+    },
+    {
+     "bbox": [
+      208,
+      654,
+      86,
+      86
+     ],
+     "area": 3075,
+     "anchor": [
+      250.5,
+      740
+     ],
+     "footprint_w": 67,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.416
+    },
+    {
+     "bbox": [
+      228,
+      640,
+      18,
+      17
+     ],
+     "area": 205,
+     "anchor": [
+      233.5,
+      657
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.67
+    },
+    {
+     "bbox": [
+      545,
+      687,
+      85,
+      52
+     ],
+     "area": 2266,
+     "anchor": [
+      587.5,
+      739
+     ],
+     "footprint_w": 61,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.513
+    },
+    {
+     "bbox": [
+      565,
+      662,
+      20,
+      23
+     ],
+     "area": 223,
+     "anchor": [
+      573.0,
+      685
+     ],
+     "footprint_w": 16,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.485
+    },
+    {
+     "bbox": [
+      593,
+      648,
+      27,
+      31
+     ],
+     "area": 597,
+     "anchor": [
+      602.5,
+      679
+     ],
+     "footprint_w": 17,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.713
+    },
+    {
+     "bbox": [
+      713,
+      694,
+      86,
+      45
+     ],
+     "area": 2080,
+     "anchor": [
+      756.0,
+      716.5
+     ],
+     "footprint_w": 55,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.537
+    },
+    {
+     "bbox": [
+      728,
+      662,
+      23,
+      28
+     ],
+     "area": 190,
+     "anchor": [
+      743.5,
+      690
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.295
+    },
+    {
+     "bbox": [
+      755,
+      642,
+      26,
+      33
+     ],
+     "area": 305,
+     "anchor": [
+      768.5,
+      675
+     ],
+     "footprint_w": 7,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.355
+    },
+    {
+     "bbox": [
+      881,
+      708,
+      86,
+      31
+     ],
+     "area": 2062,
+     "anchor": [
+      924.0,
+      723.5
+     ],
+     "footprint_w": 49,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.773
+    },
+    {
+     "bbox": [
+      907,
+      645,
+      9,
+      13
+     ],
+     "area": 80,
+     "anchor": [
+      909.5,
+      658
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.684
+    },
+    {
+     "bbox": [
+      926,
+      658,
+      12,
+      13
+     ],
+     "area": 68,
+     "anchor": [
+      935.0,
+      671
+     ],
+     "footprint_w": 6,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.436
+    },
+    {
+     "bbox": [
+      941,
+      667,
+      17,
+      17
+     ],
+     "area": 131,
+     "anchor": [
+      946.0,
+      684
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.453
+    },
+    {
+     "bbox": [
+      1051,
+      700,
+      84,
+      39
+     ],
+     "area": 2013,
+     "anchor": [
+      1093.0,
+      719.5
+     ],
+     "footprint_w": 55,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.614
+    },
+    {
+     "bbox": [
+      1216,
+      704,
+      87,
+      35
+     ],
+     "area": 2057,
+     "anchor": [
+      1259.5,
+      721.5
+     ],
+     "footprint_w": 49,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.676
+    }
+   ]
+  },
+  {
+   "file": "vfx/magic_and_particle_effects_sheet.webp",
+   "size": [
+    1152,
+    864
+   ],
+   "sprites": 143,
+   "tiny_artifacts": 86,
+   "edge_touching": 1,
+   "ground": 25,
+   "components": [
+    {
+     "bbox": [
+      82,
+      15,
+      28,
+      28
+     ],
+     "area": 381,
+     "anchor": [
+      96.0,
+      43
+     ],
+     "footprint_w": 22,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.486
+    },
+    {
+     "bbox": [
+      85,
+      56,
+      22,
+      31
+     ],
+     "area": 413,
+     "anchor": [
+      96.5,
+      87
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.606
+    },
+    {
+     "bbox": [
+      272,
+      52,
+      31,
+      36
+     ],
+     "area": 691,
+     "anchor": [
+      287.0,
+      88
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.619
+    },
+    {
+     "bbox": [
+      274,
+      12,
+      28,
+      31
+     ],
+     "area": 408,
+     "anchor": [
+      288.0,
+      43
+     ],
+     "footprint_w": 22,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.47
+    },
+    {
+     "bbox": [
+      461,
+      51,
+      37,
+      37
+     ],
+     "area": 822,
+     "anchor": [
+      479.5,
+      88
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.6
+    },
+    {
+     "bbox": [
+      466,
+      9,
+      28,
+      34
+     ],
+     "area": 441,
+     "anchor": [
+      480.0,
+      43
+     ],
+     "footprint_w": 22,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.463
+    },
+    {
+     "bbox": [
+      651,
+      48,
+      43,
+      85
+     ],
+     "area": 1485,
+     "anchor": [
+      672.0,
+      133
+     ],
+     "footprint_w": 24,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.406
+    },
+    {
+     "bbox": [
+      658,
+      8,
+      28,
+      35
+     ],
+     "area": 429,
+     "anchor": [
+      672.0,
+      43
+     ],
+     "footprint_w": 22,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.438
+    },
+    {
+     "bbox": [
+      841,
+      49,
+      47,
+      39
+     ],
+     "area": 635,
+     "anchor": [
+      865.0,
+      88
+     ],
+     "footprint_w": 6,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.346
+    },
+    {
+     "bbox": [
+      850,
+      19,
+      28,
+      24
+     ],
+     "area": 290,
+     "anchor": [
+      864.0,
+      43
+     ],
+     "footprint_w": 22,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.432
+    },
+    {
+     "bbox": [
+      1033,
+      54,
+      16,
+      25
+     ],
+     "area": 137,
+     "anchor": [
+      1038.5,
+      79
+     ],
+     "footprint_w": 7,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.343
+    },
+    {
+     "bbox": [
+      1042,
+      29,
+      28,
+      14
+     ],
+     "area": 234,
+     "anchor": [
+      1056.0,
+      36.0
+     ],
+     "footprint_w": 22,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.597
+    },
+    {
+     "bbox": [
+      1064,
+      50,
+      16,
+      23
+     ],
+     "area": 110,
+     "anchor": [
+      1078.0,
+      73
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.299
+    },
+    {
+     "bbox": [
+      77,
+      144,
+      38,
+      36
+     ],
+     "area": 848,
+     "anchor": [
+      100.0,
+      180
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.62
+    },
+    {
+     "bbox": [
+      85,
+      101,
+      22,
+      31
+     ],
+     "area": 433,
+     "anchor": [
+      96.5,
+      132
+     ],
+     "footprint_w": 15,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.635
+    },
+    {
+     "bbox": [
+      269,
+      145,
+      38,
+      35
+     ],
+     "area": 872,
+     "anchor": [
+      291.5,
+      180
+     ],
+     "footprint_w": 19,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.656
+    },
+    {
+     "bbox": [
+      275,
+      95,
+      25,
+      37
+     ],
+     "area": 526,
+     "anchor": [
+      288.0,
+      132
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.569
+    },
+    {
+     "bbox": [
+      459,
+      143,
+      41,
+      38
+     ],
+     "area": 871,
+     "anchor": [
+      478.0,
+      181
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.559
+    },
+    {
+     "bbox": [
+      467,
+      94,
+      26,
+      39
+     ],
+     "area": 620,
+     "anchor": [
+      480.0,
+      133
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.611
+    },
+    {
+     "bbox": [
+      649,
+      150,
+      43,
+      30
+     ],
+     "area": 578,
+     "anchor": [
+      672.0,
+      180
+     ],
+     "footprint_w": 32,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.448
+    },
+    {
+     "bbox": [
+      850,
+      96,
+      28,
+      36
+     ],
+     "area": 455,
+     "anchor": [
+      864.5,
+      132
+     ],
+     "footprint_w": 19,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.451
+    },
+    {
+     "bbox": [
+      1044,
+      108,
+      24,
+      24
+     ],
+     "area": 202,
+     "anchor": [
+      1056.0,
+      132
+     ],
+     "footprint_w": 14,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.351
+    },
+    {
+     "bbox": [
+      73,
+      189,
+      47,
+      34
+     ],
+     "area": 1169,
+     "anchor": [
+      92.0,
+      223
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.732
+    },
+    {
+     "bbox": [
+      79,
+      235,
+      34,
+      33
+     ],
+     "area": 876,
+     "anchor": [
+      95.0,
+      268
+     ],
+     "footprint_w": 18,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.781
+    },
+    {
+     "bbox": [
+      259,
+      188,
+      59,
+      35
+     ],
+     "area": 1477,
+     "anchor": [
+      287.5,
+      223
+     ],
+     "footprint_w": 39,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.715
+    },
+    {
+     "bbox": [
+      269,
+      233,
+      38,
+      37
+     ],
+     "area": 1125,
+     "anchor": [
+      288.0,
+      270
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.8
+    },
+    {
+     "bbox": [
+      442,
+      231,
+      76,
+      134
+     ],
+     "area": 5451,
+     "anchor": [
+      480.5,
+      365
+     ],
+     "footprint_w": 57,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.535
+    },
+    {
+     "bbox": [
+      445,
+      187,
+      69,
+      37
+     ],
+     "area": 1593,
+     "anchor": [
+      479.5,
+      205.5
+     ],
+     "footprint_w": 48,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.624
+    },
+    {
+     "bbox": [
+      586,
+      231,
+      148,
+      180
+     ],
+     "area": 9532,
+     "anchor": [
+      660.5,
+      411
+     ],
+     "footprint_w": 145,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.358
+    },
+    {
+     "bbox": [
+      644,
+      187,
+      57,
+      38
+     ],
+     "area": 909,
+     "anchor": [
+      671.5,
+      225
+     ],
+     "footprint_w": 47,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.42
+    },
+    {
+     "bbox": [
+      813,
+      230,
+      102,
+      135
+     ],
+     "area": 4686,
+     "anchor": [
+      866.5,
+      365
+     ],
+     "footprint_w": 73,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.34
+    },
+    {
+     "bbox": [
+      836,
+      211,
+      20,
+      13
+     ],
+     "area": 85,
+     "anchor": [
+      847.5,
+      224
+     ],
+     "footprint_w": 15,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.327
+    },
+    {
+     "bbox": [
+      844,
+      160,
+      40,
+      19
+     ],
+     "area": 383,
+     "anchor": [
+      864.0,
+      169.5
+     ],
+     "footprint_w": 34,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.504
+    },
+    {
+     "bbox": [
+      847,
+      197,
+      30,
+      25
+     ],
+     "area": 119,
+     "anchor": [
+      868.5,
+      222
+     ],
+     "footprint_w": 1,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.159
+    },
+    {
+     "bbox": [
+      878,
+      211,
+      12,
+      12
+     ],
+     "area": 67,
+     "anchor": [
+      884.0,
+      223
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.465
+    },
+    {
+     "bbox": [
+      879,
+      189,
+      13,
+      11
+     ],
+     "area": 66,
+     "anchor": [
+      886.5,
+      200
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.462
+    },
+    {
+     "bbox": [
+      1035,
+      167,
+      40,
+      12
+     ],
+     "area": 130,
+     "anchor": [
+      1055.0,
+      173.0
+     ],
+     "footprint_w": 5,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.271
+    },
+    {
+     "bbox": [
+      1037,
+      233,
+      37,
+      38
+     ],
+     "area": 1100,
+     "anchor": [
+      1058.0,
+      271
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.782
+    },
+    {
+     "bbox": [
+      69,
+      287,
+      54,
+      27
+     ],
+     "area": 788,
+     "anchor": [
+      96.0,
+      300.5
+     ],
+     "footprint_w": 33,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.54
+    },
+    {
+     "bbox": [
+      259,
+      287,
+      59,
+      76
+     ],
+     "area": 2875,
+     "anchor": [
+      288.5,
+      363
+     ],
+     "footprint_w": 41,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.641
+    },
+    {
+     "bbox": [
+      1028,
+      278,
+      57,
+      53
+     ],
+     "area": 1112,
+     "anchor": [
+      1055.0,
+      331
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.368
+    },
+    {
+     "bbox": [
+      8,
+      372,
+      173,
+      30
+     ],
+     "area": 3668,
+     "anchor": [
+      94.5,
+      387.0
+     ],
+     "footprint_w": 15,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.707
+    },
+    {
+     "bbox": [
+      73,
+      321,
+      47,
+      41
+     ],
+     "area": 1395,
+     "anchor": [
+      97.0,
+      362
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.724
+    },
+    {
+     "bbox": [
+      202,
+      369,
+      173,
+      38
+     ],
+     "area": 4062,
+     "anchor": [
+      288.5,
+      388.0
+     ],
+     "footprint_w": 19,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.618
+    },
+    {
+     "bbox": [
+      395,
+      366,
+      162,
+      43
+     ],
+     "area": 4103,
+     "anchor": [
+      476.0,
+      387.5
+     ],
+     "footprint_w": 21,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.589
+    },
+    {
+     "bbox": [
+      779,
+      370,
+      96,
+      36
+     ],
+     "area": 1728,
+     "anchor": [
+      827.0,
+      388.0
+     ],
+     "footprint_w": 7,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.5
+    },
+    {
+     "bbox": [
+      872,
+      365,
+      45,
+      45
+     ],
+     "area": 789,
+     "anchor": [
+      896.0,
+      410
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.39
+    },
+    {
+     "bbox": [
+      971,
+      369,
+      69,
+      37
+     ],
+     "area": 756,
+     "anchor": [
+      1005.5,
+      387.5
+     ],
+     "footprint_w": 4,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.296
+    },
+    {
+     "bbox": [
+      1004,
+      326,
+      41,
+      34
+     ],
+     "area": 226,
+     "anchor": [
+      1023.5,
+      360
+     ],
+     "footprint_w": 5,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.162
+    },
+    {
+     "bbox": [
+      1052,
+      325,
+      55,
+      40
+     ],
+     "area": 300,
+     "anchor": [
+      1057.5,
+      365
+     ],
+     "footprint_w": 3,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.136
+    },
+    {
+     "bbox": [
+      55,
+      419,
+      16,
+      16
+     ],
+     "area": 180,
+     "anchor": [
+      62.0,
+      435
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.703
+    },
+    {
+     "bbox": [
+      66,
+      464,
+      13,
+      14
+     ],
+     "area": 91,
+     "anchor": [
+      75.5,
+      478
+     ],
+     "footprint_w": 7,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.5
+    },
+    {
+     "bbox": [
+      73,
+      431,
+      18,
+      15
+     ],
+     "area": 205,
+     "anchor": [
+      81.5,
+      446
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.759
+    },
+    {
+     "bbox": [
+      87,
+      473,
+      17,
+      14
+     ],
+     "area": 120,
+     "anchor": [
+      97.5,
+      487
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.504
+    },
+    {
+     "bbox": [
+      102,
+      435,
+      16,
+      16
+     ],
+     "area": 193,
+     "anchor": [
+      110.5,
+      451
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.754
+    },
+    {
+     "bbox": [
+      120,
+      417,
+      16,
+      16
+     ],
+     "area": 176,
+     "anchor": [
+      128.0,
+      433
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.688
+    },
+    {
+     "bbox": [
+      247,
+      420,
+      17,
+      15
+     ],
+     "area": 180,
+     "anchor": [
+      254.5,
+      435
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.706
+    },
+    {
+     "bbox": [
+      255,
+      463,
+      13,
+      12
+     ],
+     "area": 85,
+     "anchor": [
+      264.0,
+      475
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.545
+    },
+    {
+     "bbox": [
+      264,
+      433,
+      18,
+      14
+     ],
+     "area": 201,
+     "anchor": [
+      273.0,
+      447
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.798
+    },
+    {
+     "bbox": [
+      274,
+      476,
+      15,
+      15
+     ],
+     "area": 128,
+     "anchor": [
+      283.0,
+      491
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.569
+    },
+    {
+     "bbox": [
+      293,
+      469,
+      14,
+      12
+     ],
+     "area": 89,
+     "anchor": [
+      298.0,
+      481
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.53
+    },
+    {
+     "bbox": [
+      295,
+      434,
+      15,
+      16
+     ],
+     "area": 197,
+     "anchor": [
+      303.0,
+      450
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.821
+    },
+    {
+     "bbox": [
+      312,
+      417,
+      16,
+      16
+     ],
+     "area": 188,
+     "anchor": [
+      319.5,
+      433
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.734
+    },
+    {
+     "bbox": [
+      439,
+      423,
+      16,
+      16
+     ],
+     "area": 173,
+     "anchor": [
+      447.0,
+      439
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.676
+    },
+    {
+     "bbox": [
+      444,
+      463,
+      15,
+      12
+     ],
+     "area": 111,
+     "anchor": [
+      454.5,
+      475
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.617
+    },
+    {
+     "bbox": [
+      457,
+      436,
+      17,
+      15
+     ],
+     "area": 196,
+     "anchor": [
+      466.0,
+      451
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.769
+    },
+    {
+     "bbox": [
+      465,
+      476,
+      16,
+      15
+     ],
+     "area": 131,
+     "anchor": [
+      474.5,
+      491
+     ],
+     "footprint_w": 13,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.546
+    },
+    {
+     "bbox": [
+      483,
+      472,
+      15,
+      11
+     ],
+     "area": 91,
+     "anchor": [
+      496.0,
+      483
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.552
+    },
+    {
+     "bbox": [
+      487,
+      430,
+      17,
+      15
+     ],
+     "area": 199,
+     "anchor": [
+      496.0,
+      445
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.78
+    },
+    {
+     "bbox": [
+      505,
+      418,
+      16,
+      14
+     ],
+     "area": 151,
+     "anchor": [
+      513.0,
+      432
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.674
+    },
+    {
+     "bbox": [
+      631,
+      426,
+      15,
+      14
+     ],
+     "area": 147,
+     "anchor": [
+      638.5,
+      440
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.7
+    },
+    {
+     "bbox": [
+      631,
+      462,
+      18,
+      11
+     ],
+     "area": 112,
+     "anchor": [
+      637.0,
+      473
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.566
+    },
+    {
+     "bbox": [
+      644,
+      476,
+      28,
+      16
+     ],
+     "area": 185,
+     "anchor": [
+      659.0,
+      492
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.413
+    },
+    {
+     "bbox": [
+      650,
+      437,
+      15,
+      14
+     ],
+     "area": 170,
+     "anchor": [
+      658.0,
+      451
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.81
+    },
+    {
+     "bbox": [
+      673,
+      468,
+      40,
+      30
+     ],
+     "area": 296,
+     "anchor": [
+      703.0,
+      498
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.247
+    },
+    {
+     "bbox": [
+      679,
+      429,
+      16,
+      14
+     ],
+     "area": 176,
+     "anchor": [
+      687.0,
+      443
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.786
+    },
+    {
+     "bbox": [
+      697,
+      418,
+      16,
+      13
+     ],
+     "area": 149,
+     "anchor": [
+      705.5,
+      431
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.716
+    },
+    {
+     "bbox": [
+      815,
+      463,
+      23,
+      17
+     ],
+     "area": 125,
+     "anchor": [
+      821.0,
+      480
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.32
+    },
+    {
+     "bbox": [
+      823,
+      429,
+      13,
+      13
+     ],
+     "area": 135,
+     "anchor": [
+      830.0,
+      442
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.799
+    },
+    {
+     "bbox": [
+      844,
+      438,
+      13,
+      12
+     ],
+     "area": 121,
+     "anchor": [
+      850.5,
+      450
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.776
+    },
+    {
+     "bbox": [
+      864,
+      467,
+      14,
+      8
+     ],
+     "area": 70,
+     "anchor": [
+      873.0,
+      475
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.625
+    },
+    {
+     "bbox": [
+      872,
+      429,
+      14,
+      12
+     ],
+     "area": 128,
+     "anchor": [
+      879.5,
+      441
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.762
+    },
+    {
+     "bbox": [
+      891,
+      419,
+      13,
+      12
+     ],
+     "area": 130,
+     "anchor": [
+      898.0,
+      431
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.833
+    },
+    {
+     "bbox": [
+      1004,
+      463,
+      25,
+      19
+     ],
+     "area": 111,
+     "anchor": [
+      1008.0,
+      482
+     ],
+     "footprint_w": 8,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.234
+    },
+    {
+     "bbox": [
+      1016,
+      430,
+      12,
+      12
+     ],
+     "area": 122,
+     "anchor": [
+      1022.0,
+      442
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.847
+    },
+    {
+     "bbox": [
+      1037,
+      438,
+      12,
+      12
+     ],
+     "area": 113,
+     "anchor": [
+      1043.0,
+      450
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.785
+    },
+    {
+     "bbox": [
+      1056,
+      467,
+      14,
+      8
+     ],
+     "area": 67,
+     "anchor": [
+      1065.5,
+      475
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.598
+    },
+    {
+     "bbox": [
+      1065,
+      429,
+      12,
+      12
+     ],
+     "area": 117,
+     "anchor": [
+      1071.0,
+      441
+     ],
+     "footprint_w": 10,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.812
+    },
+    {
+     "bbox": [
+      1083,
+      419,
+      12,
+      12
+     ],
+     "area": 112,
+     "anchor": [
+      1089.5,
+      431
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.778
+    },
+    {
+     "bbox": [
+      1083,
+      477,
+      25,
+      19
+     ],
+     "area": 141,
+     "anchor": [
+      1090.5,
+      496
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.297
+    },
+    {
+     "bbox": [
+      66,
+      521,
+      59,
+      19
+     ],
+     "area": 653,
+     "anchor": [
+      95.5,
+      530.5
+     ],
+     "footprint_w": 51,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.583
+    },
+    {
+     "bbox": [
+      67,
+      559,
+      57,
+      22
+     ],
+     "area": 446,
+     "anchor": [
+      95.5,
+      570.0
+     ],
+     "footprint_w": 20,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.356
+    },
+    {
+     "bbox": [
+      109,
+      483,
+      18,
+      13
+     ],
+     "area": 137,
+     "anchor": [
+      116.0,
+      496
+     ],
+     "footprint_w": 14,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.585
+    },
+    {
+     "bbox": [
+      251,
+      557,
+      75,
+      26
+     ],
+     "area": 668,
+     "anchor": [
+      288.5,
+      570.0
+     ],
+     "footprint_w": 15,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.343
+    },
+    {
+     "bbox": [
+      253,
+      513,
+      70,
+      28
+     ],
+     "area": 1038,
+     "anchor": [
+      288.0,
+      527.0
+     ],
+     "footprint_w": 59,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.53
+    },
+    {
+     "bbox": [
+      303,
+      483,
+      18,
+      13
+     ],
+     "area": 136,
+     "anchor": [
+      310.5,
+      496
+     ],
+     "footprint_w": 15,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.581
+    },
+    {
+     "bbox": [
+      437,
+      509,
+      83,
+      33
+     ],
+     "area": 1353,
+     "anchor": [
+      478.5,
+      525.5
+     ],
+     "footprint_w": 63,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.494
+    },
+    {
+     "bbox": [
+      438,
+      555,
+      84,
+      30
+     ],
+     "area": 926,
+     "anchor": [
+      480.0,
+      570.0
+     ],
+     "footprint_w": 22,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.367
+    },
+    {
+     "bbox": [
+      497,
+      483,
+      19,
+      14
+     ],
+     "area": 146,
+     "anchor": [
+      505.0,
+      497
+     ],
+     "footprint_w": 14,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.549
+    },
+    {
+     "bbox": [
+      623,
+      509,
+      98,
+      33
+     ],
+     "area": 1516,
+     "anchor": [
+      672.0,
+      525.5
+     ],
+     "footprint_w": 77,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.469
+    },
+    {
+     "bbox": [
+      628,
+      553,
+      87,
+      33
+     ],
+     "area": 1042,
+     "anchor": [
+      671.5,
+      569.5
+     ],
+     "footprint_w": 26,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.363
+    },
+    {
+     "bbox": [
+      814,
+      508,
+      99,
+      34
+     ],
+     "area": 1113,
+     "anchor": [
+      863.5,
+      525.0
+     ],
+     "footprint_w": 76,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.331
+    },
+    {
+     "bbox": [
+      819,
+      553,
+      89,
+      33
+     ],
+     "area": 917,
+     "anchor": [
+      863.5,
+      569.5
+     ],
+     "footprint_w": 22,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.312
+    },
+    {
+     "bbox": [
+      866,
+      487,
+      13,
+      11
+     ],
+     "area": 75,
+     "anchor": [
+      874.5,
+      498
+     ],
+     "footprint_w": 9,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.524
+    },
+    {
+     "bbox": [
+      889,
+      484,
+      20,
+      14
+     ],
+     "area": 137,
+     "anchor": [
+      898.5,
+      498
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.489
+    },
+    {
+     "bbox": [
+      1010,
+      510,
+      44,
+      32
+     ],
+     "area": 366,
+     "anchor": [
+      1042.0,
+      542
+     ],
+     "footprint_w": 24,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.26
+    },
+    {
+     "bbox": [
+      1012,
+      553,
+      82,
+      33
+     ],
+     "area": 824,
+     "anchor": [
+      1053.0,
+      569.5
+     ],
+     "footprint_w": 30,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.305
+    },
+    {
+     "bbox": [
+      1058,
+      487,
+      15,
+      10
+     ],
+     "area": 79,
+     "anchor": [
+      1067.0,
+      497
+     ],
+     "footprint_w": 12,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.527
+    },
+    {
+     "bbox": [
+      1074,
+      514,
+      27,
+      27
+     ],
+     "area": 164,
+     "anchor": [
+      1082.5,
+      541
+     ],
+     "footprint_w": 17,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.225
+    },
+    {
+     "bbox": [
+      78,
+      607,
+      36,
+      25
+     ],
+     "area": 398,
+     "anchor": [
+      96.0,
+      632
+     ],
+     "footprint_w": 28,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.442
+    },
+    {
+     "bbox": [
+      266,
+      603,
+      44,
+      30
+     ],
+     "area": 668,
+     "anchor": [
+      289.5,
+      633
+     ],
+     "footprint_w": 31,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.506
+    },
+    {
+     "bbox": [
+      452,
+      601,
+      55,
+      32
+     ],
+     "area": 972,
+     "anchor": [
+      480.5,
+      633
+     ],
+     "footprint_w": 43,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.552
+    },
+    {
+     "bbox": [
+      638,
+      600,
+      67,
+      33
+     ],
+     "area": 1111,
+     "anchor": [
+      671.5,
+      616.5
+     ],
+     "footprint_w": 52,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.502
+    },
+    {
+     "bbox": [
+      829,
+      604,
+      70,
+      29
+     ],
+     "area": 905,
+     "anchor": [
+      864.0,
+      618.5
+     ],
+     "footprint_w": 50,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.446
+    },
+    {
+     "bbox": [
+      1021,
+      610,
+      70,
+      23
+     ],
+     "area": 418,
+     "anchor": [
+      1056.0,
+      621.5
+     ],
+     "footprint_w": 45,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.26
+    },
+    {
+     "bbox": [
+      71,
+      643,
+      51,
+      35
+     ],
+     "area": 643,
+     "anchor": [
+      95.0,
+      678
+     ],
+     "footprint_w": 46,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.36
+    },
+    {
+     "bbox": [
+      74,
+      691,
+      44,
+      34
+     ],
+     "area": 518,
+     "anchor": [
+      77.5,
+      725
+     ],
+     "footprint_w": 7,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.346
+    },
+    {
+     "bbox": [
+      260,
+      643,
+      57,
+      37
+     ],
+     "area": 825,
+     "anchor": [
+      287.5,
+      680
+     ],
+     "footprint_w": 51,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.391
+    },
+    {
+     "bbox": [
+      261,
+      691,
+      58,
+      34
+     ],
+     "area": 814,
+     "anchor": [
+      283.5,
+      725
+     ],
+     "footprint_w": 45,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.413
+    },
+    {
+     "bbox": [
+      451,
+      643,
+      61,
+      37
+     ],
+     "area": 909,
+     "anchor": [
+      479.0,
+      680
+     ],
+     "footprint_w": 50,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.403
+    },
+    {
+     "bbox": [
+      452,
+      691,
+      61,
+      34
+     ],
+     "area": 745,
+     "anchor": [
+      473.0,
+      725
+     ],
+     "footprint_w": 40,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.359
+    },
+    {
+     "bbox": [
+      640,
+      691,
+      16,
+      16
+     ],
+     "area": 74,
+     "anchor": [
+      645.5,
+      707
+     ],
+     "footprint_w": 11,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.289
+    },
+    {
+     "bbox": [
+      642,
+      643,
+      62,
+      37
+     ],
+     "area": 1084,
+     "anchor": [
+      670.5,
+      680
+     ],
+     "footprint_w": 51,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.473
+    },
+    {
+     "bbox": [
+      644,
+      689,
+      61,
+      36
+     ],
+     "area": 794,
+     "anchor": [
+      670.5,
+      725
+     ],
+     "footprint_w": 53,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.362
+    },
+    {
+     "bbox": [
+      830,
+      689,
+      68,
+      37
+     ],
+     "area": 861,
+     "anchor": [
+      864.0,
+      707.5
+     ],
+     "footprint_w": 51,
+     "layer": "ground",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.342
+    },
+    {
+     "bbox": [
+      832,
+      643,
+      63,
+      37
+     ],
+     "area": 925,
+     "anchor": [
+      862.5,
+      680
+     ],
+     "footprint_w": 49,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.397
+    },
+    {
+     "bbox": [
+      1008,
+      688,
+      76,
+      83
+     ],
+     "area": 1553,
+     "anchor": [
+      1054.0,
+      771
+     ],
+     "footprint_w": 48,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.246
+    },
+    {
+     "bbox": [
+      1038,
+      656,
+      41,
+      24
+     ],
+     "area": 329,
+     "anchor": [
+      1060.0,
+      680
+     ],
+     "footprint_w": 38,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.334
+    },
+    {
+     "bbox": [
+      1065,
+      689,
+      23,
+      34
+     ],
+     "area": 165,
+     "anchor": [
+      1079.5,
+      723
+     ],
+     "footprint_w": 7,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.211
+    },
+    {
+     "bbox": [
+      77,
+      740,
+      35,
+      28
+     ],
+     "area": 633,
+     "anchor": [
+      101.5,
+      768
+     ],
+     "footprint_w": 19,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.646
+    },
+    {
+     "bbox": [
+      85,
+      786,
+      22,
+      21
+     ],
+     "area": 204,
+     "anchor": [
+      96.5,
+      807
+     ],
+     "footprint_w": 7,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.442
+    },
+    {
+     "bbox": [
+      268,
+      739,
+      41,
+      29
+     ],
+     "area": 727,
+     "anchor": [
+      293.0,
+      768
+     ],
+     "footprint_w": 20,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.611
+    },
+    {
+     "bbox": [
+      273,
+      781,
+      30,
+      30
+     ],
+     "area": 366,
+     "anchor": [
+      289.0,
+      811
+     ],
+     "footprint_w": 4,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.407
+    },
+    {
+     "bbox": [
+      455,
+      734,
+      48,
+      35
+     ],
+     "area": 841,
+     "anchor": [
+      484.5,
+      769
+     ],
+     "footprint_w": 15,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.501
+    },
+    {
+     "bbox": [
+      463,
+      781,
+      35,
+      31
+     ],
+     "area": 425,
+     "anchor": [
+      486.0,
+      812
+     ],
+     "footprint_w": 16,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.392
+    },
+    {
+     "bbox": [
+      644,
+      733,
+      55,
+      37
+     ],
+     "area": 1135,
+     "anchor": [
+      667.5,
+      770
+     ],
+     "footprint_w": 29,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.558
+    },
+    {
+     "bbox": [
+      649,
+      779,
+      46,
+      83
+     ],
+     "area": 1903,
+     "anchor": [
+      672.0,
+      862
+     ],
+     "footprint_w": 44,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.498
+    },
+    {
+     "bbox": [
+      834,
+      732,
+      59,
+      39
+     ],
+     "area": 1163,
+     "anchor": [
+      860.0,
+      771
+     ],
+     "footprint_w": 30,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.505
+    },
+    {
+     "bbox": [
+      840,
+      778,
+      49,
+      84
+     ],
+     "area": 1810,
+     "anchor": [
+      864.0,
+      862
+     ],
+     "footprint_w": 44,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.44
+    },
+    {
+     "bbox": [
+      77,
+      820,
+      38,
+      44
+     ],
+     "area": 1214,
+     "anchor": [
+      96.0,
+      864
+     ],
+     "footprint_w": 26,
+     "layer": "y_sorted",
+     "touches_sheet_edge": true,
+     "opaque_ratio": 0.726
+    },
+    {
+     "bbox": [
+      268,
+      820,
+      41,
+      42
+     ],
+     "area": 1295,
+     "anchor": [
+      287.5,
+      862
+     ],
+     "footprint_w": 37,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.752
+    },
+    {
+     "bbox": [
+      458,
+      820,
+      44,
+      42
+     ],
+     "area": 1374,
+     "anchor": [
+      479.5,
+      862
+     ],
+     "footprint_w": 37,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.744
+    },
+    {
+     "bbox": [
+      1031,
+      814,
+      51,
+      48
+     ],
+     "area": 1497,
+     "anchor": [
+      1055.5,
+      862
+     ],
+     "footprint_w": 37,
+     "layer": "y_sorted",
+     "touches_sheet_edge": false,
+     "opaque_ratio": 0.612
+    }
+   ]
+  }
+ ]
+}

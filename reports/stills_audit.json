@@ -1,0 +1,6972 @@
+[
+ {
+  "id": "terrain_ground_000",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   29,
+   103,
+   81
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   81
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   34.8
+  ],
+  "measured": [
+   51.0,
+   81.0
+  ],
+  "dx": 0.5,
+  "dy": -46.2,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_001",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   805,
+   32,
+   104,
+   78
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   78
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   33.5
+  ],
+  "measured": [
+   53.0,
+   78.0
+  ],
+  "dx": -1.0,
+  "dy": -44.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_002",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   34,
+   103,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   33.1
+  ],
+  "measured": [
+   51.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_003",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   243,
+   38,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   50.5,
+   72.0
+  ],
+  "dx": 1.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_004",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   581,
+   38,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   50.5,
+   72.0
+  ],
+  "dx": 1.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_005",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1031,
+   38,
+   103,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31.4
+  ],
+  "measured": [
+   51.5,
+   73.0
+  ],
+  "dx": 0.0,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_006",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   18,
+   39,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_007",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   131,
+   39,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_008",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   355,
+   39,
+   104,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   30.5
+  ],
+  "measured": [
+   52.0,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_009",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   39,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_010",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   120,
+   103,
+   80
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   80
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   34.4
+  ],
+  "measured": [
+   51.5,
+   80.0
+  ],
+  "dx": 0.0,
+  "dy": -45.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_011",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   806,
+   123,
+   103,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   33.1
+  ],
+  "measured": [
+   51.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_012",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   919,
+   124,
+   101,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   32.7
+  ],
+  "measured": [
+   50.5,
+   76.0
+  ],
+  "dx": 0.0,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_013",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1032,
+   128,
+   101,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   31
+  ],
+  "measured": [
+   49.5,
+   72.0
+  ],
+  "dx": 1.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_014",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   19,
+   129,
+   101,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   30.5
+  ],
+  "measured": [
+   50.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_015",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   129,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_016",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   582,
+   129,
+   101,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   30.5
+  ],
+  "measured": [
+   50.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_017",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   132,
+   130,
+   101,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   30.1
+  ],
+  "measured": [
+   49.0,
+   70.0
+  ],
+  "dx": 1.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_018",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   243,
+   130,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_019",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   356,
+   131,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   51.0,
+   69.0
+  ],
+  "dx": 0.0,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_020",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   210,
+   103,
+   82
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   82
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   35.3
+  ],
+  "measured": [
+   50.5,
+   82.0
+  ],
+  "dx": 1.0,
+  "dy": -46.7,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_021",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   805,
+   213,
+   104,
+   79
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   79
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   34
+  ],
+  "measured": [
+   52.0,
+   79.0
+  ],
+  "dx": 0.0,
+  "dy": -45.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_022",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   214,
+   103,
+   78
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   78
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   33.5
+  ],
+  "measured": [
+   51.0,
+   78.0
+  ],
+  "dx": 0.5,
+  "dy": -44.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_023",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   18,
+   218,
+   103,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31.4
+  ],
+  "measured": [
+   52.0,
+   73.0
+  ],
+  "dx": -0.5,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_024",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1031,
+   218,
+   103,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31.4
+  ],
+  "measured": [
+   51.0,
+   73.0
+  ],
+  "dx": 0.5,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_025",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   219,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   51.0,
+   72.0
+  ],
+  "dx": 0.5,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_026",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   581,
+   219,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   51.0,
+   72.0
+  ],
+  "dx": 0.5,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_027",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   131,
+   220,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_028",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   243,
+   220,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_029",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   355,
+   220,
+   104,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_030",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   303,
+   103,
+   79
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   79
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   34
+  ],
+  "measured": [
+   51.5,
+   79.0
+  ],
+  "dx": 0.0,
+  "dy": -45.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_031",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   806,
+   306,
+   103,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   32.7
+  ],
+  "measured": [
+   51.5,
+   76.0
+  ],
+  "dx": 0.0,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_032",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   307,
+   103,
+   75
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   75
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   32.2
+  ],
+  "measured": [
+   50.5,
+   75.0
+  ],
+  "dx": 1.0,
+  "dy": -42.8,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_033",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   130,
+   311,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   52.0,
+   70.0
+  ],
+  "dx": -0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_034",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   311,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_035",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   18,
+   312,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_036",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   243,
+   312,
+   104,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   29.7
+  ],
+  "measured": [
+   51.0,
+   69.0
+  ],
+  "dx": 1.0,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_037",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   355,
+   312,
+   103,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   29.7
+  ],
+  "measured": [
+   51.0,
+   69.0
+  ],
+  "dx": 0.5,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_038",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   581,
+   312,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   51.0,
+   69.0
+  ],
+  "dx": 0.0,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_039",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1031,
+   312,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_040",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   392,
+   104,
+   81
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   81
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   34.8
+  ],
+  "measured": [
+   51.5,
+   81.0
+  ],
+  "dx": 0.5,
+  "dy": -46.2,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_041",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   805,
+   396,
+   105,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   105,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52.5,
+   33.1
+  ],
+  "measured": [
+   52.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_042",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   396,
+   103,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   33.1
+  ],
+  "measured": [
+   51.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_043",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   17,
+   401,
+   104,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   31
+  ],
+  "measured": [
+   52.5,
+   72.0
+  ],
+  "dx": -0.5,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_044",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   243,
+   401,
+   104,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   31
+  ],
+  "measured": [
+   51.5,
+   72.0
+  ],
+  "dx": 0.5,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_045",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   355,
+   401,
+   104,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   31
+  ],
+  "measured": [
+   52.0,
+   72.0
+  ],
+  "dx": 0.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_046",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   401,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   51.0,
+   72.0
+  ],
+  "dx": 0.5,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_047",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   581,
+   401,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_048",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1031,
+   401,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_049",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   130,
+   402,
+   104,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_050",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   694,
+   482,
+   102,
+   81
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   81
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   34.8
+  ],
+  "measured": [
+   50.5,
+   81.0
+  ],
+  "dx": 0.5,
+  "dy": -46.2,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_051",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   806,
+   486,
+   103,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   33.1
+  ],
+  "measured": [
+   51.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_052",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   487,
+   103,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   32.7
+  ],
+  "measured": [
+   50.5,
+   76.0
+  ],
+  "dx": 1.0,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_053",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   18,
+   492,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 1.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_054",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1031,
+   492,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_055",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   131,
+   493,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   50.5,
+   69.0
+  ],
+  "dx": 0.5,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_056",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   244,
+   493,
+   101,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   30.1
+  ],
+  "measured": [
+   50.0,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_057",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   356,
+   493,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   50.5,
+   69.0
+  ],
+  "dx": 0.5,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_058",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   493,
+   103,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   29.7
+  ],
+  "measured": [
+   51.0,
+   69.0
+  ],
+  "dx": 0.5,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_059",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   582,
+   493,
+   101,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   29.7
+  ],
+  "measured": [
+   49.0,
+   69.0
+  ],
+  "dx": 1.5,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_060",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   574,
+   103,
+   79
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   79
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   34
+  ],
+  "measured": [
+   51.0,
+   79.0
+  ],
+  "dx": 0.5,
+  "dy": -45.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_061",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   806,
+   577,
+   103,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   32.7
+  ],
+  "measured": [
+   52.0,
+   76.0
+  ],
+  "dx": -0.5,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_062",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   577,
+   102,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   32.7
+  ],
+  "measured": [
+   50.5,
+   76.0
+  ],
+  "dx": 0.5,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_063",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   18,
+   583,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_064",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   244,
+   583,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.0,
+   70.0
+  ],
+  "dx": 1.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_065",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   583,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_066",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   581,
+   583,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_067",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1031,
+   583,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_068",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   131,
+   584,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   50.5,
+   69.0
+  ],
+  "dx": 0.5,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_069",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   356,
+   584,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   51.0,
+   69.0
+  ],
+  "dx": 0.0,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_070",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   663,
+   103,
+   80
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   80
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   34.4
+  ],
+  "measured": [
+   52.0,
+   80.0
+  ],
+  "dx": -0.5,
+  "dy": -45.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_071",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   806,
+   668,
+   102,
+   75
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   75
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   32.2
+  ],
+  "measured": [
+   51.0,
+   75.0
+  ],
+  "dx": 0.0,
+  "dy": -42.8,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_072",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   668,
+   104,
+   75
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   75
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   32.2
+  ],
+  "measured": [
+   71.5,
+   75.0
+  ],
+  "dx": -19.5,
+  "dy": -42.8,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_073",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   18,
+   673,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_074",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   131,
+   673,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_075",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   243,
+   673,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_076",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   356,
+   673,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.0,
+   70.0
+  ],
+  "dx": 1.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_077",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   673,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_078",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1032,
+   673,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   30.0,
+   70.0
+  ],
+  "dx": 21.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_079",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   580,
+   674,
+   104,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   29.7
+  ],
+  "measured": [
+   52.0,
+   69.0
+  ],
+  "dx": 0.0,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_080",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   693,
+   753,
+   103,
+   81
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   81
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   34.8
+  ],
+  "measured": [
+   51.5,
+   81.0
+  ],
+  "dx": 0.0,
+  "dy": -46.2,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_081",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   806,
+   758,
+   103,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   33.1
+  ],
+  "measured": [
+   51.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_082",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   918,
+   758,
+   104,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   32.7
+  ],
+  "measured": [
+   51.0,
+   76.0
+  ],
+  "dx": 1.0,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_083",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   18,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": -0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_084",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   131,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   50.0,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_085",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   356,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_086",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   468,
+   763,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_087",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   581,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   50.0,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_088",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   1031,
+   763,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_ground_089",
+  "src": "environment/ground_terrain_tiles.webp",
+  "crop": [
+   243,
+   764,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_000",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   130,
+   38,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   51.5,
+   72.0
+  ],
+  "dx": 0.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_001",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   39,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   51.0,
+   72.0
+  ],
+  "dx": 0.5,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_002",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   39,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_003",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   355,
+   39,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_004",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   39,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.0,
+   71.0
+  ],
+  "dx": 1.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_005",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   39,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_006",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   39,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_007",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   806,
+   39,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_008",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   129,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": -0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_009",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   131,
+   129,
+   101,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_010",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   129,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_011",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   355,
+   130,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_012",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   469,
+   130,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.0,
+   70.0
+  ],
+  "dx": 1.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_013",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   130,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_014",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   130,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_015",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   806,
+   130,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_016",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   131,
+   221,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_017",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   355,
+   221,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_018",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   221,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_019",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   221,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_020",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   221,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_021",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   805,
+   221,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   52.0,
+   70.0
+  ],
+  "dx": -0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_022",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   222,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   52.0,
+   69.0
+  ],
+  "dx": -1.0,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_023",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   222,
+   103,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   29.7
+  ],
+  "measured": [
+   51.5,
+   69.0
+  ],
+  "dx": 0.0,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_024",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   311,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_025",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   311,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_026",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   355,
+   311,
+   104,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_027",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   311,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_028",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   131,
+   312,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_029",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   312,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 1.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_030",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   580,
+   312,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   52.0,
+   70.0
+  ],
+  "dx": -0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_031",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   805,
+   312,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   52.0,
+   70.0
+  ],
+  "dx": -0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_032",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   918,
+   398,
+   102,
+   74
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   74
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31.8
+  ],
+  "measured": [
+   52.0,
+   74.0
+  ],
+  "dx": -1.0,
+  "dy": -42.2,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_033",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   1031,
+   398,
+   103,
+   74
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   74
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31.8
+  ],
+  "measured": [
+   51.0,
+   74.0
+  ],
+  "dx": 0.5,
+  "dy": -42.2,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_034",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   399,
+   102,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31.4
+  ],
+  "measured": [
+   50.5,
+   73.0
+  ],
+  "dx": 0.5,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_035",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   355,
+   399,
+   103,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31.4
+  ],
+  "measured": [
+   51.5,
+   73.0
+  ],
+  "dx": 0.0,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_036",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   399,
+   102,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31.4
+  ],
+  "measured": [
+   51.5,
+   73.0
+  ],
+  "dx": -0.5,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_037",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   399,
+   102,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31.4
+  ],
+  "measured": [
+   50.5,
+   73.0
+  ],
+  "dx": 0.5,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_038",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   399,
+   102,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31.4
+  ],
+  "measured": [
+   51.0,
+   73.0
+  ],
+  "dx": 0.0,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_039",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   806,
+   399,
+   102,
+   73
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   73
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31.4
+  ],
+  "measured": [
+   50.5,
+   73.0
+  ],
+  "dx": 0.5,
+  "dy": -41.6,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_040",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   131,
+   402,
+   101,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_041",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   402,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": -0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_042",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   491,
+   103,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   31
+  ],
+  "measured": [
+   50.0,
+   72.0
+  ],
+  "dx": 1.5,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_043",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   131,
+   491,
+   102,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31
+  ],
+  "measured": [
+   50.0,
+   72.0
+  ],
+  "dx": 1.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_044",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   491,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_045",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   356,
+   491,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_046",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   491,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_047",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   491,
+   102,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31
+  ],
+  "measured": [
+   51.0,
+   72.0
+  ],
+  "dx": 0.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_048",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   491,
+   102,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   31
+  ],
+  "measured": [
+   51.0,
+   72.0
+  ],
+  "dx": 0.0,
+  "dy": -41.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_049",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   805,
+   491,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_050",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   918,
+   491,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_051",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   1031,
+   491,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_052",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   582,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_053",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   583,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_054",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   130,
+   583,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_055",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   355,
+   583,
+   104,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   104,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   52,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_056",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   583,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 1.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_057",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   583,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   50.5,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_058",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   583,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_059",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   805,
+   583,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_060",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   918,
+   583,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_061",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   1031,
+   584,
+   102,
+   69
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   69
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   29.7
+  ],
+  "measured": [
+   51.5,
+   69.0
+  ],
+  "dx": -0.5,
+  "dy": -39.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_062",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   665,
+   102,
+   78
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   78
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   33.5
+  ],
+  "measured": [
+   50.5,
+   78.0
+  ],
+  "dx": 0.5,
+  "dy": -44.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_063",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   665,
+   102,
+   78
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   78
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   33.5
+  ],
+  "measured": [
+   51.0,
+   78.0
+  ],
+  "dx": 0.0,
+  "dy": -44.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_064",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   665,
+   102,
+   78
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   78
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   33.5
+  ],
+  "measured": [
+   51.0,
+   78.0
+  ],
+  "dx": 0.0,
+  "dy": -44.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_065",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   665,
+   102,
+   78
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   78
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   33.5
+  ],
+  "measured": [
+   51.0,
+   78.0
+  ],
+  "dx": 0.0,
+  "dy": -44.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_066",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   806,
+   665,
+   102,
+   78
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   78
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   33.5
+  ],
+  "measured": [
+   50.5,
+   78.0
+  ],
+  "dx": 0.5,
+  "dy": -44.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_067",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   131,
+   666,
+   102,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   33.1
+  ],
+  "measured": [
+   51.0,
+   77.0
+  ],
+  "dx": 0.0,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_068",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   356,
+   666,
+   101,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   101,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   50.5,
+   33.1
+  ],
+  "measured": [
+   50.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_069",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   666,
+   103,
+   77
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   77
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   33.1
+  ],
+  "measured": [
+   51.0,
+   77.0
+  ],
+  "dx": 0.5,
+  "dy": -43.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_070",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   918,
+   667,
+   102,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   32.7
+  ],
+  "measured": [
+   71.0,
+   76.0
+  ],
+  "dx": -20.0,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_071",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   1031,
+   667,
+   102,
+   76
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   76
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   32.7
+  ],
+  "measured": [
+   31.0,
+   76.0
+  ],
+  "dx": 20.0,
+  "dy": -43.3,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_072",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   243,
+   752,
+   102,
+   82
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   82
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   35.3
+  ],
+  "measured": [
+   51.5,
+   82.0
+  ],
+  "dx": -0.5,
+  "dy": -46.7,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_073",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   131,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   50.5,
+   71.0
+  ],
+  "dx": 0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_074",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   356,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   50.0,
+   71.0
+  ],
+  "dx": 1.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_075",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   468,
+   763,
+   103,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_076",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   581,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_077",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   918,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   51.5,
+   71.0
+  ],
+  "dx": -0.5,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_078",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   1031,
+   763,
+   102,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.5
+  ],
+  "measured": [
+   51.0,
+   71.0
+  ],
+  "dx": 0.0,
+  "dy": -40.5,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_079",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   18,
+   764,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.5,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_080",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   693,
+   764,
+   103,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   103,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51.5,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.5,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "terrain_water_081",
+  "src": "environment/water_terrain_tiles.webp",
+  "crop": [
+   806,
+   764,
+   102,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   102,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   51,
+   30.1
+  ],
+  "measured": [
+   51.0,
+   70.0
+  ],
+  "dx": 0.0,
+  "dy": -39.9,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_stone_stage_0",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   304,
+   28,
+   120,
+   99
+  ],
+  "tight": [
+   0,
+   0,
+   120,
+   99
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   60,
+   99
+  ],
+  "measured": [
+   60.5,
+   99.0
+  ],
+  "dx": -0.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_stone_stage_1",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   511,
+   33,
+   126,
+   94
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   94
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   94
+  ],
+  "measured": [
+   67.5,
+   94.0
+  ],
+  "dx": -4.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_stone_stage_2",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   713,
+   54,
+   126,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   70
+  ],
+  "measured": [
+   64.0,
+   70.0
+  ],
+  "dx": -1.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_stone_stage_3",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   937,
+   56,
+   87,
+   65
+  ],
+  "tight": [
+   0,
+   0,
+   87,
+   65
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   43.5,
+   65
+  ],
+  "measured": [
+   49.5,
+   65.0
+  ],
+  "dx": -6.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_coal_stage_0",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   304,
+   149,
+   120,
+   99
+  ],
+  "tight": [
+   0,
+   0,
+   120,
+   99
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   60,
+   99
+  ],
+  "measured": [
+   60.5,
+   99.0
+  ],
+  "dx": -0.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_coal_stage_1",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   511,
+   154,
+   126,
+   94
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   94
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   94
+  ],
+  "measured": [
+   67.5,
+   94.0
+  ],
+  "dx": -4.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_coal_stage_2",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   713,
+   174,
+   126,
+   70
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   70
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   70
+  ],
+  "measured": [
+   64.0,
+   70.0
+  ],
+  "dx": -1.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_coal_stage_3",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   937,
+   177,
+   87,
+   64
+  ],
+  "tight": [
+   0,
+   0,
+   87,
+   64
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   43.5,
+   64
+  ],
+  "measured": [
+   48.0,
+   64.0
+  ],
+  "dx": -4.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_copper_stage_0",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   304,
+   270,
+   120,
+   99
+  ],
+  "tight": [
+   0,
+   0,
+   120,
+   99
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   60,
+   99
+  ],
+  "measured": [
+   61.0,
+   99.0
+  ],
+  "dx": -1.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_copper_stage_1",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   511,
+   275,
+   126,
+   94
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   94
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   94
+  ],
+  "measured": [
+   67.5,
+   94.0
+  ],
+  "dx": -4.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_copper_stage_2",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   713,
+   295,
+   126,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   71
+  ],
+  "measured": [
+   65.0,
+   71.0
+  ],
+  "dx": -2.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_copper_stage_3",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   937,
+   298,
+   87,
+   65
+  ],
+  "tight": [
+   0,
+   0,
+   87,
+   65
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   43.5,
+   65
+  ],
+  "measured": [
+   48.5,
+   65.0
+  ],
+  "dx": -5.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_iron_stage_0",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   304,
+   390,
+   121,
+   99
+  ],
+  "tight": [
+   0,
+   0,
+   121,
+   99
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   60.5,
+   99
+  ],
+  "measured": [
+   60.0,
+   99.0
+  ],
+  "dx": 0.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_iron_stage_1",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   511,
+   396,
+   126,
+   94
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   94
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   94
+  ],
+  "measured": [
+   67.5,
+   94.0
+  ],
+  "dx": -4.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_iron_stage_2",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   713,
+   416,
+   126,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   126,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63,
+   71
+  ],
+  "measured": [
+   65.0,
+   71.0
+  ],
+  "dx": -2.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_iron_stage_3",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   937,
+   418,
+   87,
+   65
+  ],
+  "tight": [
+   0,
+   0,
+   87,
+   65
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   43.5,
+   65
+  ],
+  "measured": [
+   48.5,
+   65.0
+  ],
+  "dx": -5.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_gold_stage_0",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   304,
+   510,
+   121,
+   100
+  ],
+  "tight": [
+   0,
+   0,
+   121,
+   100
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   60.5,
+   100
+  ],
+  "measured": [
+   60.0,
+   100.0
+  ],
+  "dx": 0.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_gold_stage_1",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   511,
+   516,
+   127,
+   99
+  ],
+  "tight": [
+   0,
+   0,
+   127,
+   99
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63.5,
+   99
+  ],
+  "measured": [
+   71.5,
+   99.0
+  ],
+  "dx": -8.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_gold_stage_2",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   713,
+   536,
+   127,
+   71
+  ],
+  "tight": [
+   0,
+   0,
+   127,
+   71
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63.5,
+   71
+  ],
+  "measured": [
+   64.0,
+   71.0
+  ],
+  "dx": -0.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_gold_stage_3",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   937,
+   539,
+   87,
+   65
+  ],
+  "tight": [
+   0,
+   0,
+   87,
+   65
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   43.5,
+   65
+  ],
+  "measured": [
+   49.0,
+   65.0
+  ],
+  "dx": -5.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_crystal_stage_0",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   309,
+   626,
+   109,
+   110
+  ],
+  "tight": [
+   0,
+   0,
+   109,
+   110
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   54.5,
+   110
+  ],
+  "measured": [
+   55.0,
+   110.0
+  ],
+  "dx": -0.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_crystal_stage_1",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   516,
+   629,
+   121,
+   111
+  ],
+  "tight": [
+   0,
+   0,
+   121,
+   111
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   60.5,
+   111
+  ],
+  "measured": [
+   63.5,
+   111.0
+  ],
+  "dx": -3.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_crystal_stage_2",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   713,
+   659,
+   127,
+   72
+  ],
+  "tight": [
+   0,
+   0,
+   127,
+   72
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   63.5,
+   72
+  ],
+  "measured": [
+   64.0,
+   72.0
+  ],
+  "dx": -0.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "ore_crystal_stage_3",
+  "src": "resources/rock_ore_and_crystal_sheet.webp",
+  "crop": [
+   939,
+   655,
+   82,
+   74
+  ],
+  "tight": [
+   0,
+   0,
+   82,
+   74
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   41,
+   74
+  ],
+  "measured": [
+   47.0,
+   74.0
+  ],
+  "dx": -6.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "bush_berry_depleted",
+  "src": "environment/tree_top_variants_sheet.webp",
+  "crop": [
+   346,
+   452,
+   147,
+   146
+  ],
+  "tight": [
+   0,
+   0,
+   147,
+   146
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   73.5,
+   146
+  ],
+  "measured": [
+   73.5,
+   146.0
+  ],
+  "dx": 0.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1.05
+ },
+ {
+  "id": "flora_fern_small",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   92,
+   49,
+   52,
+   64
+  ],
+  "tight": [
+   0,
+   0,
+   52,
+   64
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   26,
+   64
+  ],
+  "measured": [
+   25.0,
+   64.0
+  ],
+  "dx": 1.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "flora_fern_large",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   290,
+   19,
+   95,
+   97
+  ],
+  "tight": [
+   0,
+   0,
+   95,
+   97
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   47.5,
+   97
+  ],
+  "measured": [
+   44.5,
+   97.0
+  ],
+  "dx": 3.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "flora_yellow_flower",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   290,
+   138,
+   95,
+   106
+  ],
+  "tight": [
+   0,
+   0,
+   95,
+   106
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   47.5,
+   106
+  ],
+  "measured": [
+   49.0,
+   106.0
+  ],
+  "dx": -1.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "flora_purple_flower",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   512,
+   137,
+   96,
+   107
+  ],
+  "tight": [
+   0,
+   0,
+   96,
+   107
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   48,
+   107
+  ],
+  "measured": [
+   49.5,
+   107.0
+  ],
+  "dx": -1.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "flora_wildflowers",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   291,
+   268,
+   95,
+   99
+  ],
+  "tight": [
+   0,
+   0,
+   95,
+   99
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   47.5,
+   99
+  ],
+  "measured": [
+   46.5,
+   99.0
+  ],
+  "dx": 1.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "flora_mushroom_red",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   739,
+   390,
+   91,
+   103
+  ],
+  "tight": [
+   0,
+   0,
+   91,
+   103
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   45.5,
+   103
+  ],
+  "measured": [
+   43.5,
+   103.0
+  ],
+  "dx": 2.0,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "flora_mushroom_brown",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   739,
+   517,
+   90,
+   100
+  ],
+  "tight": [
+   0,
+   0,
+   90,
+   100
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   45,
+   100
+  ],
+  "measured": [
+   42.5,
+   100.0
+  ],
+  "dx": 2.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ },
+ {
+  "id": "flora_mushroom_glow",
+  "src": "environment/plant_and_shrub_variants_sheet.webp",
+  "crop": [
+   736,
+   636,
+   97,
+   105
+  ],
+  "tight": [
+   0,
+   0,
+   97,
+   105
+  ],
+  "pad": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "declared": [
+   48.5,
+   105
+  ],
+  "measured": [
+   43.0,
+   105.0
+  ],
+  "dx": 5.5,
+  "dy": 0.0,
+  "flat": false,
+  "scale": 1
+ }
+]
