@@ -1,16 +1,7 @@
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const root=__dirname;
-const dims={
- 'assets/player/player_character_sheet_06.webp':[5632,704],
- 'assets/player/player_character_sheet_07.webp':[4096,1024],
- 'assets/player/player_character_sheet_04.webp':[2048,2048],
- 'assets/player/player_character_sheet_02.webp':[4096,1024],
- 'assets/player/player_character_sheet_08.webp':[5632,704],
- 'assets/player/player_character_sheet_09.webp':[4096,1024],
- 'assets/environment/ground_terrain_tiles.webp':[1152,864],
- 'assets/environment/water_terrain_tiles.webp':[1152,864]
-};
-class FakeImage{set src(v){const d=dims[v];if(d){this.naturalWidth=d[0];this.naturalHeight=d[1];setImmediate(()=>this.onload&&this.onload());}else setImmediate(()=>this.onerror&&this.onerror());}}
+const dims=JSON.parse(fs.readFileSync(path.join(root,'reports/ASSET_IMAGE_DIMENSIONS_V3_2.json'),'utf8'));
+class FakeImage{set src(v){const rel=String(v).replace(/^assets\//,'');const d=dims[rel];if(d){this.naturalWidth=d[0];this.naturalHeight=d[1];setImmediate(()=>this.onload&&this.onload());}else setImmediate(()=>this.onerror&&this.onerror());}}
 const window={PW:{}};const context={window,Image:FakeImage,console,Promise,Set,Array,Object,Number,Math};vm.createContext(context);
 for(const f of ['assets/atlas.js','js/assets.js','js/sprites.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context,{filename:f});
 (async()=>{

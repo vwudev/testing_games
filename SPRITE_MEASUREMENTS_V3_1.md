@@ -18,7 +18,7 @@
 | `player_character_sheet_07.webp` | 4096×1024 | 8×2 | 512×512 |
 | `player_character_sheet_08.webp` | 5632×704 | 8×1 | 704×704 |
 | `player_character_sheet_09.webp` | 4096×1024 | 8×2 | 512×512 |
-| `npc_character_sheet_01.webp` | 1512×2688 | 9×16 | 168×168 |
+| `npc_character_sheet_01.webp` | 1512×2688 | 8×16 | 189×168 |
 | `npc_character_sheet_02.webp` | 1408×2816 | 8×16 | 176×176 |
 | `npc_character_sheet_03.webp` | 1408×2816 | 8×16 | 176×176 |
 | `npc_character_sheet_04.webp` | 1664×2496 | 8×12 | 208×208 |

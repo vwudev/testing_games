@@ -4,7 +4,7 @@
 
 | Sheet | Source size | Grid | Frame size | Rows registered |
 |---|---:|---:|---:|---:|
-| npc_character_sheet_01.webp | 1512×2688 | 9×16 | 168×168 | 16 |
+| npc_character_sheet_01.webp | 1512×2688 | 8×16 | 189×168 | 16 |
 | npc_character_sheet_02.webp | 1408×2816 | 8×16 | 176×176 | 16 |
 | npc_character_sheet_03.webp | 1408×2816 | 8×16 | 176×176 | 16 |
 | npc_character_sheet_04.webp | 1664×2496 | 8×12 | 208×208 | 12 |
