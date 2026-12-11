@@ -15,22 +15,29 @@ PW_ATLAS.anims=PW_ATLAS.anims||{};
 Object.assign(PW_ATLAS.anims,{
   tree_small_sway:{
     src:'environment/conifer_tree_sheet.webp',fw:168,fh:378,cols:8,n:8,row0:0,
-    mode:'loop',fps:6,scale:3.0,ax:84,ay:352,
+    mode:'loop',fps:6,scale:1.7,ax:84,ay:352,
     fax:[83.1,82.4,84.1,84.7,82.7,83.6,83.3,84.9],
     fay:[351,351,351,351,351,351,351,351]
   },
   tree_medium_sway:{
     src:'environment/broadleaf_tree_canopy_sheet.webp',fw:168,fh:378,cols:8,n:8,row0:0,
-    mode:'loop',fps:6,scale:2.5,ax:84,ay:331,
+    mode:'loop',fps:6,scale:1.3,ax:84,ay:331,
     fax:[80.4,82.2,81.0,82.0,79.7,81.5,80.8,82.2],
     fay:[330,330,330,330,330,329,330,330]
   },
   tree_large_sway:{
     src:'environment/deciduous_tree_sheet.webp',fw:168,fh:756,cols:8,n:8,row0:0,
-    mode:'loop',fps:6,scale:2.0,ax:84,ay:492,
+    mode:'loop',fps:6,scale:1.7,ax:84,ay:492,
     fax:[80.2,80.5,78.5,78.8,80.0,80.5,79.4,77.6],
     fay:[491,491,491,491,491,491,491,491]
   }
+});
+
+// World Tree and guardian trees: 8 measured columns x 4 visual rows on the source sheet.
+// Row 0 = dormant canopy, row 1 = awakened glowing trunk. Each frame is 168x189.
+Object.assign(PW_ATLAS.anims,{
+  world_tree_idle:{src:'environment/glowing_tree_and_foliage_sheet.webp',fw:168,fh:189,cols:8,n:8,row0:0,mode:'loop',fps:5,scale:.85,ax:84,ay:184,fax:[83.5,84,83.5,83.5,83.5,84,83.5,84],fay:[184,184,184,184,184,184,184,184]},
+  world_tree_awake:{src:'environment/glowing_tree_and_foliage_sheet.webp',fw:168,fh:189,cols:8,n:8,row0:1,mode:'loop',fps:6,scale:.85,ax:84,ay:184,fax:[83.5,84,84,83.5,83.5,84,83.5,84],fay:[184,184,184,184,184,184,184,184]}
 });
 
 Object.assign(PW_ATLAS.anims,{
@@ -395,10 +402,25 @@ Object.assign(PW_ATLAS.stills,{
   ore_crystal_stage_1:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:516,sy:629,sw:121,sh:111,w:121,h:111,ax:60.5,ay:111,scale:1},
   ore_crystal_stage_2:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:713,sy:659,sw:127,sh:72,w:127,h:72,ax:63.5,ay:72,scale:1},
   ore_crystal_stage_3:{src:'resources/rock_ore_and_crystal_sheet.webp',sx:939,sy:655,sw:82,sh:74,w:82,h:74,ax:41,ay:74,scale:1},
-  bush_berry:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:290,sy:20,sw:95,sh:96,w:95,h:96,ax:47.5,ay:96,scale:1.15},
-  bush_berry_depleted:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:1194,sy:72,sw:66,sh:43,w:66,h:43,ax:33,ay:43,scale:1.05}
+  bush_berry_depleted:{src:'environment/tree_top_variants_sheet.webp',sx:346,sy:452,sw:147,sh:146,w:147,h:146,ax:73.5,ay:146,scale:1.05}
 });
-PW_ATLAS.sheets=Array.from(new Set([...(PW_ATLAS.sheets||[]),'player/player_character_sheet_04.webp','player/player_character_sheet_02.webp','player/player_character_sheet_08.webp','player/player_character_sheet_09.webp','environment/ground_terrain_tiles.webp','environment/water_terrain_tiles.webp','npc/npc_character_sheet_01.webp','npc/npc_character_sheet_02.webp','npc/npc_character_sheet_03.webp','npc/npc_character_sheet_04.webp','npc/npc_character_sheet_05.webp','npc/npc_character_sheet_06.webp','npc/npc_character_sheet_07.webp','environment/plant_and_shrub_variants_sheet.webp','resources/rock_ore_and_crystal_sheet.webp']));
+// Berry bush: actual berry-bearing tree-top strip (8 columns, 168px cell width).
+// Opaque bounds are y=161..307 and per-frame x bounds are measured from alpha components.
+PW_ATLAS.anims.bush_berry_sway={src:'environment/tree_top_variants_sheet.webp',fw:168,fh:378,cols:8,n:8,row0:0,mode:'loop',fps:5,scale:1.45,ax:84,ay:307,fax:[83.5,83.5,83.5,83.5,84,84,83,83],fay:[307,307,307,307,307,307,307,307]};
+
+// Static flora crops measured from alpha bounds on plant_and_shrub_variants_sheet.webp.
+Object.assign(PW_ATLAS.stills,{
+  flora_fern_small:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:92,sy:49,sw:52,sh:64,w:52,h:64,ax:26,ay:64,scale:1},
+  flora_fern_large:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:290,sy:19,sw:95,sh:97,w:95,h:97,ax:47.5,ay:97,scale:1},
+  flora_yellow_flower:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:290,sy:138,sw:95,sh:106,w:95,h:106,ax:47.5,ay:106,scale:1},
+  flora_purple_flower:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:512,sy:137,sw:96,sh:107,w:96,h:107,ax:48,ay:107,scale:1},
+  flora_wildflowers:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:291,sy:268,sw:95,sh:99,w:95,h:99,ax:47.5,ay:99,scale:1},
+  flora_mushroom_red:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:739,sy:390,sw:91,sh:103,w:91,h:103,ax:45.5,ay:103,scale:1},
+  flora_mushroom_brown:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:739,sy:517,sw:90,sh:100,w:90,h:100,ax:45,ay:100,scale:1},
+  flora_mushroom_glow:{src:'environment/plant_and_shrub_variants_sheet.webp',sx:736,sy:636,sw:97,sh:105,w:97,h:105,ax:48.5,ay:105,scale:1}
+});
+
+PW_ATLAS.sheets=Array.from(new Set([...(PW_ATLAS.sheets||[]),'player/player_character_sheet_04.webp','player/player_character_sheet_02.webp','player/player_character_sheet_08.webp','player/player_character_sheet_09.webp','environment/ground_terrain_tiles.webp','environment/water_terrain_tiles.webp','npc/npc_character_sheet_01.webp','npc/npc_character_sheet_02.webp','npc/npc_character_sheet_03.webp','npc/npc_character_sheet_04.webp','npc/npc_character_sheet_05.webp','npc/npc_character_sheet_06.webp','npc/npc_character_sheet_07.webp','environment/plant_and_shrub_variants_sheet.webp','environment/tree_top_variants_sheet.webp','environment/conifer_tree_sheet.webp','environment/broadleaf_tree_canopy_sheet.webp','environment/deciduous_tree_sheet.webp','environment/glowing_tree_and_foliage_sheet.webp','resources/rock_ore_and_crystal_sheet.webp']));
 
 // Ground/water families selected by visible material bands in the source sheets.
 PW_ATLAS.terrain={
