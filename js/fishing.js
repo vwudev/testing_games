@@ -460,13 +460,13 @@ class FishingSystem{
       ?(api.screenPos(this.bobber.x,this.bobber.y).x<api.screenPos(player.x,player.y).x)
       :(player.sideDir==='left');
 
-    if(this.state==='CAST'&&AS&&AS.anim('player_fish_rod')){
-      const fps=AS.anim('player_fish_rod').e.n/CAST_TIME;
-      return{id:'player_fish_rod',once:true,t:this.stateElapsed,fps,flip};
+    if(this.state==='CAST'&&AS&&AS.anim('player_fish_cast')){
+      const fps=AS.anim('player_fish_cast').e.n/CAST_TIME;
+      return{id:'player_fish_cast',once:true,t:this.stateElapsed,fps,flip,scale:0.1,clock:'elapsed'};
     }
-    if(AS&&AS.anim('player_idle_staff')){
-      const fps=this.state==='FIGHT'?14:8;
-      return{id:'player_idle_staff',once:false,fps,flip};
+    if(AS&&AS.anim('player_fish_loop')){
+      const fps=this.state==='FIGHT'?10:7;
+      return{id:'player_fish_loop',once:false,t:this.stateElapsed,fps,flip,scale:0.1,clock:'elapsed'};
     }
     return null;
   }
@@ -484,7 +484,7 @@ class FishingSystem{
     const frame=animAsset&&SP?SP.frame(animId,frameTime,pa&&pa.fps?pa.fps:undefined):null;
     const tip=frame?detectFrameTip(animId,frame.i):null;
     if(tip&&animAsset){
-      const scale=1/(animAsset.e.scale||1);
+      const scale=(pa&&pa.scale?pa.scale:0.1)/(animAsset.e.scale||1);
       const mirror=animAsset.e.faces==='left'?!flip:flip;   // sheets tagged faces:'left' are mirrored the other way round (see sprites.js)
       return{
         x:pp.x+(mirror?animAsset.e.ax-tip.x:tip.x-animAsset.e.ax)*scale,

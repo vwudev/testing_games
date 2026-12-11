@@ -70,21 +70,21 @@ function poly(points,fill,stroke=C.outline,c=ctx){
   if(stroke){c.strokeStyle=stroke;c.lineWidth=1;c.stroke();}
 }
 
+function terrainVariant(type,x,y){
+  const sets=window.PW_ATLAS&&window.PW_ATLAS.terrain;
+  if(!sets)return null;
+  const list=sets[type]||sets.grass;
+  return list&&list.length?list[(hash(x,y)>>>0)%list.length]:null;
+}
 function tile(t,c=ctx,x,y){
   if(x===undefined){const p=screenPos(t.x,t.y);x=Math.round(p.x);y=Math.round(p.y);}
-  const edge=t.x===MAP-1||t.y===MAP-1;
-  const ok=edge?SP.still(c,'tile_block',x,y):SP.still(c,'tile_grass',x,y,{flip:(hash(t.x,t.y)&1)===1});
+  const kind=t.type==='water'?'water':(t.type==='stone'?'stone':(t.type==='dirt'?'dirt':(t.type==='grass2'?'grass2':'grass')));
+  const id=terrainVariant(kind,t.x,t.y);
+  // Tile crop is anchored at the measured visual top-face centre; 0.62 maps the 103px crop width to ~64px world pitch.
+  const ok=id&&SP.still(c,id,x,y,{scale:0.62,flip:(hash(t.x,t.y)&1)===1});
   if(!ok){
-    poly([[x,y-16],[x+32,y],[x,y+16],[x-32,y]],t.type==='dirt'?C.dirt:C.grass,C.outline,c);
-    c.fillStyle=t.type==='dirt'?C.dirtDark:C.grassLight;
-    c.fillRect(x-16,y-4,3,2);
-    return;
-  }
-  if(t.type==='dirt'){
-    c.save();c.globalAlpha=.72;
-    poly([[x,y-15],[x+30,y],[x,y+15],[x-30,y]],C.dirt,null,c);
-    c.restore();
-    c.fillStyle=C.dirtDark;c.fillRect(x-1,y+8,3,2);
+    poly([[x,y-16],[x+32,y],[x,y+16],[x-32,y]],t.type==='dirt'?C.dirt:(t.type==='water'?'#247ba0':C.grass),C.outline,c);
+    c.fillStyle=t.type==='dirt'?C.dirtDark:C.grassLight;c.fillRect(x-16,y-4,3,2);
   }
 }
 
@@ -114,7 +114,6 @@ function getOrBuildChunk(cx,cy){
 
   for(const t of tiles){
     const p=iso(t.x,t.y);
-    if(t.type==='water'){if(t.x===MAP-1)SP.still(c,'tile_block',p.x,p.y);continue;}
     tile(t,c,p.x,p.y);
   }
   ch={cv,ox,oy,w,h,dpr};
@@ -310,12 +309,17 @@ function drawFarmPlot(fp){
 // up_right, right, down_right); each row contains eight frames.
 // The sheet is drawn at 0.25 scale and uses the measured per-frame foot pivots.
 const ONCE_FPS_MIN=10,ONCE_FPS_MAX=24,SPRINT_ANIM_RATE=1.5;
-const ACTION_ANIM={tree:'player_chop',rock:'player_mine',crystal:'player_mine'};
+const ACTION_ANIM={tree:{left:'player_chop_left',right:'player_chop_right'},rock:{left:'player_mine_left',right:'player_mine_right'},crystal:{left:'player_mine_left',right:'player_mine_right'},bush:{left:'player_gather_berry',right:'player_gather_berry'}};
 const PLAYER_ANIM={idleDown:'player_idle_down',idleUp:'player_idle_up',walkDown:'player_walk_down',walkUp:'player_walk_up',walkSide:'player_walk_side',
   runDown:'player_carry_walk_down',runUp:'player_gather_up',greeting:'player_greeting',gathering:'player_gathering',attack:'player_attack_sword'};
 function playerAnim(){
   const fishAnim=PW.fishing&&PW.fishing.system?PW.fishing.system.getAtlasAnim(player):null;
   if(fishAnim)return fishAnim;
+
+  // ATK is a visual sword action only; it does not apply combat damage.
+  if(player.attackAnim){
+    return {id:PLAYER_ANIM.attack,once:true,t:player.attackAnim.time,fps:16,scale:0.125,flip:player.attackAnim.flip||false};
+  }
 
   const a=player.action,PA=PLAYER_ANIM;
   const isLeft=(player.face==='left'||(player.face!=='right'&&player.sideDir==='left'));
@@ -326,11 +330,11 @@ function playerAnim(){
     id=PA.greeting;
     o.flip=isLeft;
   }else if(a){
-    const actKey=ACTION_ANIM[a.target&&a.target.kind];
+    const actKey=a.anim;
     id=(actKey&&AS.anim(actKey))?actKey:PA.gathering;
     if(id===actKey){
-      o.once=true;o.t=a.time;o.fps=Math.max(ONCE_FPS_MIN,Math.min(ONCE_FPS_MAX,AS.anim(id).e.n/Math.max(.05,a.total)));
-      o.flip=a.flip;
+      o.once=true;o.t=a.time;o.fps=AS.anim(id).e.fps||Math.max(ONCE_FPS_MIN,Math.min(ONCE_FPS_MAX,AS.anim(id).e.n/Math.max(.05,a.total)));
+      o.scale=64/AS.anim(id).e.fw;o.flip=!!a.flip;
     }else{
       o.flip=isLeft;
     }
@@ -352,7 +356,7 @@ function drawPlayer(){
   const p=screenPos(player.x,player.y),pa=playerAnim(),id=pa.id;
   SP.shadow(ctx,p.x,p.y,15);
   if(id!==player.animId){player.animId=id;player.animT0=elapsed;}
-  const t=pa.idle?0:(pa.once?pa.t:(player.wphase||0));
+  const t=pa.idle?0:(pa.clock==='elapsed'?pa.t:(pa.once?pa.t:(player.wphase||0)));
   if(!SP.anim(ctx,id,t,p.x,p.y,{flip:pa.flip,fps:pa.fps,scale:pa.scale})){
     const sh=SHIRTS[game.profile.shirt]||SHIRTS[0];
     character(player.x,player.y,player.face,player.walk>0,sh.main,sh.dark);
@@ -595,6 +599,7 @@ addEventListener('keydown',e=>{
   if(!e.repeat){
     if(k>='1'&&k<='8')selectSlot(parseInt(k,10)-1);
     if(k==='e'||k===' ')interact();
+    if(k==='k')triggerPlayerAttack();
     if(k==='r'&&fishSys&&fishSys.state==='IDLE')fishSys.cycleSpot(player);
     if(k==='i'||k==='tab')toggleBag();
     if(k==='q')toggleQuestModal();
@@ -749,15 +754,16 @@ function interact(){
   if(t.lines){toast(t.lines[t.idx%t.lines.length],3500);t.idx++;fx.push({x:t.x,y:t.y-1.2,t:0});return;}
   if(t.charges<=0)return;
 
-  const actKey=ACTION_ANIM[t.kind];
-  const anim=(actKey&&AS.anim(actKey))?actKey:null;
+  const actPair=ACTION_ANIM[t.kind];
   let flip=player.sideDir==='left';
-  if(anim){
+  if(actPair){
     const dx=((t.x-t.y)-(player.x-player.y))*32;
     if(dx<-4){flip=true;player.sideDir='left';player.face='left';}
     else if(dx>4){flip=false;player.sideDir='right';player.face='right';}
   }
-  player.action={target:t,time:0,total:t.action*toolMult(t.kind),label:VERB[t.kind]||'Working…',tick:-1,anim,flip};
+  const anim=actPair?(flip?actPair.left:actPair.right):null;
+  const validAnim=(anim&&AS.anim(anim))?anim:null;
+  player.action={target:t,time:0,total:t.action*toolMult(t.kind),label:VERB[t.kind]||'Working…',tick:-1,anim:validAnim,flip};
 }
 
 function completeAction(a){
@@ -812,6 +818,10 @@ function update(dt){
 }
 
 function simulate(dt){
+  if(player.attackAnim){
+    player.attackAnim.time+=dt;
+    if(player.attackAnim.time>=player.attackAnim.total)player.attackAnim=null;
+  }
   if(player.tonic>0){const b=Math.ceil(player.tonic);player.tonic=Math.max(0,player.tonic-dt);if(Math.ceil(player.tonic)!==b)updateQuestHud();if(player.tonic===0)toast('The tonic wears off.');}
   const inDng=PW.dungeon&&PW.dungeon.active;
   let nearWater=false;
@@ -971,6 +981,15 @@ function damagePlayer(amt,source){
     updateHpHud();
     if(PW.dungeon&&PW.dungeon.active)PW.dungeon.DungeonManager.exitDungeon(true);
   }
+}
+
+function triggerPlayerAttack(){
+  if(!game.started||paused()||player.dialogue||player.action||player.hp<=0)return;
+  if(fishSys&&fishSys.state!=='IDLE')return;
+  const a=AS.anim('player_attack_sword');
+  if(!a){toast('Sword animation is not loaded.',1600,true);return;}
+  player.attackAnim={time:0,total:a.e.n/(a.e.fps||16),flip:player.face==='left'||player.sideDir==='left'};
+  AU.sfx('ui');
 }
 
 function getAttackPower(){
@@ -1296,6 +1315,7 @@ stick.addEventListener('pointermove',e=>{if(e.pointerId===stickPointer)setStick(
 function releaseStick(e){if(e.pointerId===stickPointer){stickPointer=null;touchVec={x:0,y:0};knob.style.left='50%';knob.style.top='50%';}}
 stick.addEventListener('pointerup',releaseStick);stick.addEventListener('pointercancel',releaseStick);
 $('act').addEventListener('pointerdown',e=>{e.preventDefault();interact();});
+$('atk').addEventListener('pointerdown',e=>{e.preventDefault();triggerPlayerAttack();});
 $('bag').addEventListener('pointerdown',e=>{e.preventDefault();toggleBag();});
 let lastTap=0;
 canvas.addEventListener('pointerdown',e=>{if(!isCoarse)return;const now=Date.now();if(now-lastTap<280)interact();lastTap=now;});
@@ -1416,7 +1436,7 @@ function applySave(c){
   const away=Math.min(MAX_OFFLINE,Math.max(0,(Date.now()-c.savedAt)/1000));let regrown=0;
   for(const r of WM.resources)if(r.charges===0){r.respawn-=away;if(r.respawn<=0){r.charges=r.max;r.respawn=0;regrown++;}}
   let x=c.player.x,y=c.player.y;if(WM.blockedAt(x,y)){x=SPAWN.x;y=SPAWN.y;}
-  player.x=x;player.y=y;player.face=c.player.face;player.sideDir=c.player.face==='left'?'left':'right';player.walk=0;player.action=null;player.dialogue=false;player.target=null;
+  player.x=x;player.y=y;player.face=c.player.face;player.sideDir=c.player.face==='left'?'left':'right';player.walk=0;player.action=null;player.attackAnim=null;player.dialogue=false;player.target=null;
   cancelFishing(null);
   $('dialogue').style.display='none';closeCraft0();bagOpen=false;questOpen=false;botsOpen=false;fishRevOpen=false;
   $('inventory').style.display='none';$('questModal').hidden=true;$('botsModal').hidden=true;$('fishReviewModal').hidden=true;
@@ -1433,7 +1453,7 @@ function startNew(name,shirt){
   player.hp=100;player.maxHp=100;updateHpHud();
   for(const k of Object.keys(player.inventory))delete player.inventory[k];
   player.hotbar=['fishing_rod','berries',null,null,null,null,null,null];
-  Object.assign(player,{x:SPAWN.x,y:SPAWN.y,face:'down',sideDir:'right',walk:0,action:null,dialogue:false,target:null});
+  Object.assign(player,{x:SPAWN.x,y:SPAWN.y,face:'down',sideDir:'right',walk:0,action:null,attackAnim:null,dialogue:false,target:null});
   cancelFishing(null);
   $('dialogue').style.display='none';closeCraft0();bagOpen=false;questOpen=false;botsOpen=false;fishRevOpen=false;
   $('inventory').style.display='none';$('questModal').hidden=true;$('botsModal').hidden=true;$('fishReviewModal').hidden=true;
@@ -1570,7 +1590,7 @@ readSettings();showTitleMain();renderHotbar();
 
 if(new URLSearchParams(location.search).has('test')){
   window.__pixelWorld={
-    playerAnim,ACTION_ANIM,nearest,game,player,checksum,pack,snapshot,parseSave,autosave,SEED,MAP,
+    playerAnim,ACTION_ANIM,triggerPlayerAttack,nearest,game,player,checksum,pack,snapshot,parseSave,autosave,SEED,MAP,
     get resources(){return WM.resources;},get farmPlots(){return WM.farmPlots;},teleport(x,y){player.x=x;player.y=y;},
     blockedAt:(x,y)=>WM.blockedAt(x,y),PW,cam,
     get structs(){return WM.structs;},get deer(){return WM.deer;},get fx(){return fx;},inWater,onBridge,BRIDGES,
