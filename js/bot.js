@@ -519,33 +519,37 @@ class BotManager{
 
     // same sheets as the player (assets/sheets/player_*.webp); flip = "look LEFT", sprites.js mirrors faces:'left' sheets
     const isLeft=(bot.face==='left'||(bot.face!=='right'&&bot.sideDir==='left'));
-    let id='player_idle_down',flip=false,vert=false,idle=false;
+    let id='player_idle_down',flip=false,vert=false,idle=false,renderScale=0.25;
 
     if(bot.state==='CHAT'){
-      id='player_greeting';
+      id='player_walk_down';
       flip=isLeft;
+      idle=true;
     }else if(bot.state==='ACTION'){
-      const map={tree:'player_chop',rock:'player_mine',crystal:'player_mine',bush:'player_gathering'};
-      const cand=map[bot.actionKind]||'player_gathering';
-      id=AS&&AS.anim(cand)?cand:'player_gathering';
+      const map={tree:isLeft?'player_chop_left':'player_chop_right',rock:isLeft?'player_mine_left':'player_mine_right',crystal:isLeft?'player_mine_left':'player_mine_right',bush:'player_gather_berry'};
+      const cand=map[bot.actionKind]||'player_gather_berry';
+      id=AS&&AS.anim(cand)?cand:'player_walk_down';
+      renderScale=AS&&AS.anim(id)?64/AS.anim(id).e.fw:0.25;
       flip=isLeft;
     }else if(bot.state==='FISHING'){
-      id='player_idle_staff';
+      id='player_fish_loop';
+      renderScale=AS&&AS.anim(id)?64/AS.anim(id).e.fw:0.25;
       flip=isLeft;
     }else if(bot.walk>0){
-      if(bot.face==='up'){id='player_walk_up';vert=true;}
-      else if(bot.face==='down'){id='player_walk_down';vert=true;}
-      else{id='player_walk_side';flip=isLeft;}
-    }else if(bot.face==='left'||bot.face==='right'){
-      id='player_walk_side';flip=isLeft;idle=true;        // sideways idle: hold frame 0
+      const dir8=bot.dir8|| (bot.face==='up'?'up':bot.face==='down'?'down':isLeft?'left':'right');
+      id='player_walk_'+dir8;
+      vert=true;
+      renderScale=0.25;
     }else{
-      id=bot.face==='up'?'player_idle_up':'player_idle_down';
+      const dir8=bot.dir8|| (bot.face==='up'?'up':bot.face==='down'?'down':isLeft?'left':'right');
+      id='player_idle_'+dir8;
+      renderScale=0.25;
     }
 
     if(id!==bot.animId){bot.animId=id;bot.animT0=elapsed;}
     const t=idle?0:(vert?bot.wphase:elapsed-bot.animT0);
 
-    if(!SP.anim(ctx,id,t,p.x,p.y,{flip})){
+    if(!SP.anim(ctx,id,t,p.x,p.y,{flip,scale:renderScale})){
       const cx=Math.round(p.x),b=Math.round(p.y),bob=bot.walk>0?Math.floor(elapsed*10)%2:0;
       ctx.fillStyle=bot.shirt.dark;
       ctx.fillRect(cx-4,b-13-bob,3,12);ctx.fillRect(cx+1,b-13+bob,3,12);

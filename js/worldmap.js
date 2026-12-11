@@ -94,6 +94,7 @@ class WorldMap{
     this.farmPlots=[];
     this.structs=[];
     this.deer=[];
+    this.animals=[];
     this.flies=[];
     this.colGrid=null;
     this.resGrid=null;
@@ -262,7 +263,7 @@ class WorldMap{
   }
 
   placeScenery(rng,callbacks){
-    this.structs=[];this.deer=[];this.flies=[];
+    this.structs=[];this.deer=[];this.animals=[];this.flies=[];
     const add=s=>{
       this.structs.push(s);
       this.decor=this.decor.filter(d=>Math.hypot(d.x-s.x,d.y-s.y)>(s.clear||2));
@@ -316,6 +317,54 @@ class WorldMap{
     deerHomes.forEach(([hx,hy],n)=>{
       this.deer.push({x:hx,y:hy,hx,hy,state:'idle',timer:1+rng()*3,tx:hx,ty:hy,flip:false,id:n,rng:randGen(SEED+77+n)});
     });
+
+    // Land fauna are spread evenly across four forest sectors; only boars are hostile.
+    const landSectors=[
+      {x0:7,x1:37,y0:8,y1:36}, {x0:63,x1:93,y0:8,y1:36},
+      {x0:7,x1:37,y0:64,y1:93}, {x0:63,x1:93,y0:64,y1:93}
+    ];
+    let animalId=0;const faunaPlaced=[];
+    const freeFaunaSpot=(x0,x1,y0,y1,minD)=>{
+      for(let tries=0;tries<500;tries++){
+        const x=x0+Math.floor(rng()*(x1-x0)),y=y0+Math.floor(rng()*(y1-y0));
+        if(!this.clearOf(x,y,minD))continue;
+        if(faunaPlaced.some(q=>Math.hypot(q.x-x,q.y-y)<minD))continue;
+        const pt={x,y};faunaPlaced.push(pt);return pt;
+      }
+      return null;
+    };
+    const addLandAnimal=(species,sectorIndex,count,hostile=false)=>{
+      const z=landSectors[sectorIndex];
+      for(let k=0;k<count;k++){
+        const pt=freeFaunaSpot(z.x0,z.x1,z.y0,z.y1,hostile?5.5:2.8);
+        if(!pt)continue;
+        this.animals.push({...pt,id:animalId++,species,hostile,state:'idle',timer:1+rng()*4,
+          tx:pt.x,ty:pt.y,homeX:pt.x,homeY:pt.y,flip:false,attackCd:rng()*.5,attackT:0,
+          vx:(rng()-.5)*.5,vy:(rng()-.5)*.5,rng:randGen(SEED+9100+animalId)});
+      }
+    };
+    // Four solitary boars: one per forest sector, never a clustered pack.
+    landSectors.forEach((_,i)=>addLandAnimal('boar',i,1,true));
+    landSectors.forEach((_,i)=>addLandAnimal('rabbit',i,3));
+    landSectors.forEach((_,i)=>addLandAnimal('fox',i,1));
+    landSectors.forEach((_,i)=>addLandAnimal('chicken',i,2));
+
+    // Fish spawn only on water tiles, balanced between the west and east lakes.
+    const fishKinds=['fish_green','fish_blue','fish_silver','fish_gold','aquatic_01','aquatic_02'];
+    let fishId=0;
+    for(let lake=0;lake<2;lake++){
+      const cx=lake===0?21:79,cy=50;
+      let made=0,tries=0;
+      while(made<10&&tries++<1200){
+        const a=rng()*Math.PI*2,rad=Math.sqrt(rng())*7.7;
+        const fx=cx+Math.cos(a)*rad,fy=cy+Math.sin(a)*rad*1.05;
+        if(!inWater(fx,fy))continue;
+        const kind=fishKinds[(made+lake*3)%fishKinds.length];
+        this.animals.push({id:animalId++,species:kind,x:fx,y:fy,state:'swim',flip:rng()<.5,
+          vx:(rng()-.5)*.55,vy:(rng()-.5)*.35,timer:2+rng()*4,rng:randGen(SEED+12000+fishId++)});
+        made++;
+      }
+    }
 
     const b=this.resources.find(r=>r.kind==='bush');
     if(b)this.flies.push({x:b.x,y:b.y});
@@ -472,7 +521,7 @@ class WorldMap{
     else n.face=sx<0?'left':'right';
   }
 
-  update(dt,player){
+  update(dt,player,onPlayerDamage){
     for(const r of this.resources){
       if(r.charges===0&&r.respawn>0){
         r.respawn-=dt;
@@ -487,6 +536,58 @@ class WorldMap{
     }
     this.updatePatrolNpc(this.femaleNpc,dt,player);
     this.updatePatrolNpc(this.maleNpc,dt,player);
+
+    for(const a of this.animals){
+      a.timer-=dt;
+      if(a.attackCd>0)a.attackCd=Math.max(0,a.attackCd-dt);
+      if(a.attackT>0)a.attackT=Math.max(0,a.attackT-dt);
+      if(a.species==='boar'){
+        // A boar acquires the player only inside a 2x2-tile square (±2 tiles on each axis).
+        const inAggro=Math.abs(player.x-a.x)<=2&&Math.abs(player.y-a.y)<=2;
+        const dx=player.x-a.x,dy=player.y-a.y,dist=Math.hypot(dx,dy);
+        if(inAggro&&a.attackT<=0){
+          if(dist<=.78){
+            if(a.state!=='attack')a.attackT=.42;
+            a.state='attack';
+            if(a.attackCd<=0){a.attackCd=1.45;if(typeof onPlayerDamage==='function')onPlayerDamage(8,'Wild boar');}
+          }else{
+            a.state='charge';
+            const step=1.65*dt,nx=a.x+dx/Math.max(.001,dist)*step,ny=a.y+dy/Math.max(.001,dist)*step;
+            if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(dx-dy)<0;}
+          }
+        }else if(!inAggro&&a.state!=='attack'){
+          if(a.state==='charge'){a.state='idle';a.timer=1.2;}
+          if(a.state==='idle'&&a.timer<=0){
+            const r=a.rng,ang=r()*Math.PI*2,rad=1+r()*2;
+            a.tx=Math.max(5,Math.min(MAP-5,a.homeX+Math.cos(ang)*rad));
+            a.ty=Math.max(5,Math.min(MAP-5,a.homeY+Math.sin(ang)*rad));a.state='walk';a.timer=5;
+          }
+          if(a.state==='walk'){
+            const wx=a.tx-a.x,wy=a.ty-a.y,wl=Math.hypot(wx,wy);
+            if(wl<.15||a.timer<=0){a.state='idle';a.timer=2+a.rng()*3;}
+            else{const nx=a.x+wx/wl*.55*dt,ny=a.y+wy/wl*.55*dt;if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(wx-wy)<0;}}
+          }
+        }
+        if(a.state==='attack'&&a.attackT<=0)a.state='idle';
+      }else if(a.species.startsWith('fish_')||a.species.startsWith('aquatic_')){
+        // Aquatic fauna are constrained to water on every simulation step.
+        if(a.timer<=0){a.timer=2+a.rng()*4;a.vx=(a.rng()-.5)*.7;a.vy=(a.rng()-.5)*.45;}
+        let nx=a.x+a.vx*dt,ny=a.y+a.vy*dt;
+        if(!inWater(nx,ny)){a.vx=-a.vx;a.vy=-a.vy;nx=a.x+a.vx*dt;ny=a.y+a.vy*dt;}
+        if(inWater(nx,ny)){a.x=nx;a.y=ny;}
+        a.flip=a.vx<0;
+      }else{
+        // Peaceful wildlife wanders; when approached it flees instead of attacking.
+        const pdx=a.x-player.x,pdy=a.y-player.y,near=Math.abs(pdx)<=2.5&&Math.abs(pdy)<=2.5;
+        if(near){const l=Math.max(.001,Math.hypot(pdx,pdy)),nx=a.x+pdx/l*1.05*dt,ny=a.y+pdy/l*1.05*dt;
+          if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(pdx-pdy)<0;}a.state='walk';a.timer=1;
+        }else{
+          if(a.timer<=0){const r=a.rng,ang=r()*Math.PI*2,rad=.6+r()*2.2;a.tx=a.homeX+Math.cos(ang)*rad;a.ty=a.homeY+Math.sin(ang)*rad;a.timer=3+r()*4;a.state='walk';}
+          if(a.state==='walk'){const dx=a.tx-a.x,dy=a.ty-a.y,l=Math.hypot(dx,dy);if(l<.12){a.state='idle';}
+            else{const nx=a.x+dx/l*.48*dt,ny=a.y+dy/l*.48*dt;if(!this.blockedAt(nx,ny)){a.x=nx;a.y=ny;a.flip=(dx-dy)<0;}}}
+        }
+      }
+    }
 
     for(const d of this.deer){
       d.timer-=dt;

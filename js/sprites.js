@@ -42,10 +42,12 @@ S.anim=function(ctx,id,t,x,y,o){
   ctx.translate(Math.round(x),Math.round(y));
   // o.flip = 'game wants the character looking LEFT'. Legacy sheets look right; sheets tagged faces:'left' (player_walk_side, chop, mine, ...) are mirrored the other way round.
   if(e.faces==='left'?!o.flip:o.flip)ctx.scale(-1,1);
-  const sx=col*e.fw,sy=row*e.fh;
-  if(sx<0||sy<0||sx+e.fw>f.a.im.naturalWidth||sy+e.fh>f.a.im.naturalHeight){ctx.restore();return false;}
+  const fr=e.frames&&e.frames[f.i];
+  const sx=fr?fr[0]:col*e.fw,sy=fr?fr[1]:row*e.fh,sw=fr?fr[2]:e.fw,sh=fr?fr[3]:e.fh;
+  const drawAx=fr?fr[4]:axf,drawAy=fr?fr[5]:ayf;
+  if(sx<0||sy<0||sw<=0||sh<=0||sx+sw>f.a.im.naturalWidth||sy+sh>f.a.im.naturalHeight){ctx.restore();return false;}
   ctx.imageSmoothingEnabled=false;
-  ctx.drawImage(f.a.im,sx,sy,e.fw,e.fh,-axf*k,-ayf*k,e.fw*k,e.fh*k);ctx.restore();return true;
+  ctx.drawImage(f.a.im,sx,sy,sw,sh,-drawAx*k,-drawAy*k,sw*k,sh*k);ctx.restore();return true;
 };
 S.shadow=function(ctx,x,y,rx,a){ctx.save();ctx.globalAlpha=a==null?.28:a;ctx.fillStyle='#0b1410';ctx.beginPath();ctx.ellipse(Math.round(x),Math.round(y),rx,rx*.4,0,0,6.2832);ctx.fill();ctx.restore();};
 S.glow=function(ctx,x,y,r,a,col){const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,col||'rgba(255,170,70,1)');g.addColorStop(1,'rgba(255,120,30,0)');ctx.save();ctx.globalCompositeOperation='lighter';ctx.globalAlpha=a;ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2);ctx.restore();};

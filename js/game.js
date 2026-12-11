@@ -352,8 +352,7 @@ function playerAnim(){
     // vector map below and match the atlas IDs exactly.
     const validDirs=['down','down_left','left','up_left','up','up_right','right','down_right'];
     const dir=validDirs.includes(player.dir8)?player.dir8:'down';
-    id='player_walk_'+dir;
-    o.idle=player.walk<=0;
+    id=(player.walk<=0?'player_idle_':'player_walk_')+dir;
     o.scale=0.25;
   }
   o.id=id;
@@ -373,7 +372,8 @@ function drawPlayer(){
 
 function drawNpc(){
   const p=screenPos(npc.x,npc.y);SP.shadow(ctx,p.x,p.y,15);
-  if(!SP.anim(ctx,'moss_idle',elapsed,p.x,p.y))character(npc.x,npc.y,'down',false,C.wood,C.woodDark);
+  const mossKey=npc.talking?'moss_talk_down':'moss_idle';
+  if(!SP.anim(ctx,mossKey,elapsed,p.x,p.y))character(npc.x,npc.y,'down',false,C.wood,C.woodDark);
   ctx.font='bold 9px ui-monospace,monospace';ctx.textAlign='center';ctx.lineWidth=3;ctx.strokeStyle=C.outline;
   ctx.strokeText(npc.name,Math.round(p.x),Math.round(p.y)-66);ctx.fillStyle='#a7f3d0';ctx.fillText(npc.name,Math.round(p.x),Math.round(p.y)-66);ctx.textAlign='left';
 }
@@ -388,7 +388,7 @@ function drawAngler(){
 // 4-Directional Animated Female NPC (npc_female_idle_*, npc_female_walk_*, npc_female_run_*)
 function drawFemaleNpc(){
   const p=screenPos(femaleNpc.x,femaleNpc.y);SP.shadow(ctx,p.x,p.y,15);
-  const mode=femaleNpc.walk>0?(femaleNpc.running?'run':'walk'):'idle';
+  const mode=(femaleNpc.talkTimer>0)?'talk':(femaleNpc.walk>0?(femaleNpc.running?'run':'walk'):'idle');
   const dir=femaleNpc.face||'down';
   const animKey=`npc_female_${mode}_${dir}`;
   if(!SP.anim(ctx,animKey,elapsed,p.x,p.y,{phase:0.2}))
@@ -400,7 +400,7 @@ function drawFemaleNpc(){
 // 4-Directional Animated Male NPC (npc_male_idle_*, npc_male_walk_*, npc_male_run_*)
 function drawMaleNpc(){
   const p=screenPos(maleNpc.x,maleNpc.y);SP.shadow(ctx,p.x,p.y,15);
-  const mode=maleNpc.walk>0?(maleNpc.running?'run':'walk'):'idle';
+  const mode=(maleNpc.talkTimer>0)?'talk':(maleNpc.walk>0?(maleNpc.running?'run':'walk'):'idle');
   const dir=maleNpc.face||'down';
   const animKey=`npc_male_${mode}_${dir}`;
   if(!SP.anim(ctx,animKey,elapsed,p.x,p.y,{phase:0.7}))
@@ -411,8 +411,18 @@ function drawMaleNpc(){
 
 function drawDeer(d){
   const p=screenPos(d.x,d.y);SP.shadow(ctx,p.x,p.y,16);
-  const id=d.state==='walk'?'deer_walk':'deer_idle';
-  SP.anim(ctx,id,elapsed,p.x,p.y,{phase:d.id*1.7,flip:d.flip});
+  SP.anim(ctx,'animal_deer_walk',elapsed,p.x,p.y,{phase:d.id*1.7,flip:d.flip,scale:.28});
+}
+
+function drawAnimal(a){
+  const p=screenPos(a.x,a.y),fish=a.species.startsWith('fish_')||a.species.startsWith('aquatic_');
+  const id=a.species==='boar'?(a.state==='attack'?'animal_boar_attack':a.state==='charge'?'animal_boar_charge':a.state==='walk'?'animal_boar_walk':'animal_boar_idle'):fish?`animal_${a.species}_swim`:`animal_${a.species}_walk`;
+  const radius=fish?10:a.species==='boar'?24:a.species==='deer'?18:13;
+  SP.shadow(ctx,p.x,p.y,radius,fish?.10:.22);
+  const scale=fish?.22:a.species==='boar'?.42:a.species==='rabbit'?.26:a.species==='fox'?.30:a.species==='chicken'?.32:.28;
+  const animTime=a.state==='attack'?Math.max(0,.42-a.attackT):elapsed;
+  if(!SP.anim(ctx,id,animTime,p.x,p.y,{phase:a.id*.73,flip:!!a.flip,scale}))return;
+  if(a.hostile&&a.state==='charge')SP.glow(ctx,p.x,p.y-18,18,.08,'rgba(248,90,60,1)');
 }
 
 // Campfire Animation (campfire) + Fence Set (fence_set) + Structures
@@ -530,7 +540,8 @@ function draw(){
     for(let i=0;i<WM.decor.length;i++){const o=WM.decor[i];if(onScreen(o.x,o.y))renderQueue.push({d:o.x+o.y,t:0,o});}
     for(let i=0;i<WM.resources.length;i++){const o=WM.resources[i];if(onScreen(o.x,o.y))renderQueue.push({d:o.x+o.y,t:1,o});}
     for(let i=0;i<WM.structs.length;i++){const s=WM.structs[i];if(onScreen(s.x,s.y))renderQueue.push({d:s.x+s.y+(s.bias||0),t:2,o:s});}
-    for(let i=0;i<WM.deer.length;i++){const d=WM.deer[i];if(onScreen(d.x,d.y))renderQueue.push({d:d.x+d.y,t:3,o:d});}
+    for(let i=0;i<WM.deer.length;i++){const d=WM.deer[i];if(onScreen(d.x,d.y))renderQueue.push({d:d.x+d.y,t:3,o:d,animalType:'deer'});}
+    for(let i=0;i<WM.animals.length;i++){const a=WM.animals[i];if(onScreen(a.x,a.y))renderQueue.push({d:a.x+a.y,t:3,o:a,animalType:'fauna'});}
     if(PW.bots){
       const bots=PW.bots.bots;
       for(let i=0;i<bots.length;i++){const b=bots[i];if(onScreen(b.x,b.y))renderQueue.push({d:b.x+b.y,t:6,o:b});}
@@ -557,7 +568,7 @@ function draw(){
           else drawBush(o);
           break;
         case 2:drawStruct(o);break;
-        case 3:drawDeer(o);break;
+        case 3:if(item.animalType==='fauna')drawAnimal(o);else drawDeer(o);break;
         case 4:drawNpc();break;
         case 5:drawPlayer();break;
         case 6:PW.bots.drawBot(ctx,o);break;
@@ -802,7 +813,7 @@ function update(dt){
       game.stats.playSeconds+=dt;
       simulate(dt);
       if(PW.dungeon&&PW.dungeon.active)PW.dungeon.DungeonManager.update(dt,player);
-      else WM.update(dt,player);
+      else WM.update(dt,player,damagePlayer);
       if(PW.bots)PW.bots.update(dt);
       updateFishing(dt);
       for(const f of fx)f.t+=dt;
@@ -1112,7 +1123,7 @@ function openDialogue(speaker,lines,end){
 function advanceDialogue(){
   dialogueIndex++;AU.sfx('ui');
   if(dialogueIndex>=dlg.lines.length){
-    player.dialogue=false;$('dialogue').style.display='none';
+    player.dialogue=false;npc.talking=false;anglerNpc.talking=false;$('dialogue').style.display='none';
     const e=dlg.end;dlg={lines:[],end:null};if(e)e();
   }else $('line').textContent=dlg.lines[dialogueIndex];
 }
@@ -1180,6 +1191,7 @@ function takeItems(cost){for(const [k,v] of Object.entries(cost)){player.invento
 const hasItems=cost=>Object.entries(cost).every(([k,v])=>have(k)>=v);
 
 function elderTalk(){
+  npc.talking=true;
   const q=game.progress.quest,n=npc.name;
   if(q===0)return openDialogue(n,npc.lines,()=>{setQuest(1);toast('New quest: Forest Supplies',3000);AU.sfx('quest');});
   if(q===1){
@@ -1214,6 +1226,7 @@ function elderTalk(){
 }
 
 function anglerTalk(){
+  anglerNpc.talking=true;
   openDialogue(anglerNpc.name,anglerNpc.lines);
 }
 
